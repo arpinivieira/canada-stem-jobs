@@ -1,0 +1,14 @@
+{
+  "name": "canada-stem-jobs",
+  "description": "Canadian STEM jobs (non-software), refreshed daily, with a resume-matching skill.",
+  "owner": {
+    "name": "Mariana Arpini Vieira"
+  },
+  "plugins": [
+    {
+      "name": "canada-stem-jobs",
+      "source": "./plugin",
+      "description": "Match your resume to open Canadian science and engineering jobs. Your resume stays on your computer."
+    }
+  ]
+}

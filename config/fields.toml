@@ -1,0 +1,101 @@
+# STEM fields this repo tracks, and how a job title is sorted into them.
+#
+# `titles`   regular expressions matched against the lower-cased job title.
+#            A job can land in more than one field (a "chemical engineer" is
+#            both chemistry and engineering).
+# `keywords` searches sent to each job source. Keep them specific: a bare
+#            "engineer" or "technician" returns thousands of unrelated jobs.
+#
+# Pure software / IT roles are left out on purpose: plenty of other lists
+# cover them, and they would bury the science and engineering roles.
+
+[exclude]
+titles = [
+  'software', 'developer', 'programmer', '\bweb\b', 'full.?stack', 'front.?end', 'back.?end',
+  'devops', '\bit\b', 'information technology', 'computer (systems|network)', 'network (engineer|administrator|technician)',
+  'cyber', 'network', 'security analyst', 'database administrator', 'salesforce', '\bsap\b', '\berp\b', 'cloud', 'data engineer',
+  'machine learning engineer', 'tester', 'help ?desk',
+  # Trades and operator roles that share words with science titles
+  'operator', 'labou?rer', 'driver', 'cleaner', 'warehouse', 'helper', 'cook', 'mechanic',
+  'stationary engineer', 'power engineer', 'locomotive', 'marine engineer', 'sound engineer', 'audio',
+  'dependency', 'addiction', 'automotive', 'vehicle', 'hvac', 'refrigeration', 'appliance',
+  'beauty', 'hair', 'nail', 'esthetic', 'dental', 'pharmacy (technician|assistant)', 'veterinary',
+]
+
+[[field]]
+slug = "chemistry-materials"
+name = "Chemistry & materials"
+titles = [
+  'chemist', 'chemical (technologist|technician|analyst|engineer)', 'chemistry', 'polymer', 'materials? (scientist|engineer|technologist|specialist|characterization)',
+  'metallurg', 'corrosion', 'formulat', 'spectroscop', 'crystallograph', 'electrochem', 'coatings?', 'ceramic', 'battery',
+]
+keywords = [
+  "chemist", "chemical technologist", "chemical technician", "analytical chemist", "materials scientist",
+  "materials engineer", "metallurgist", "polymer", "formulation", "corrosion", "chemical engineer",
+]
+
+[[field]]
+slug = "life-sciences"
+name = "Life sciences & biotech"
+titles = [
+  'biolog', 'microbiolog', 'biochem', 'biotech', 'molecular', 'genetic', 'genomic', 'immunolog', 'cell culture',
+  'bioinformatic', 'pharmacolog', 'toxicolog', 'life scien', 'medical laborator', 'clinical laborator',
+  'histolog', 'cytolog', 'virolog', 'bioprocess', 'biomedical',
+]
+keywords = [
+  "biologist", "microbiologist", "biochemist", "biotechnologist", "molecular biology", "medical laboratory technologist",
+  "laboratory technologist", "bioinformatics", "toxicologist", "biomedical engineer",
+]
+
+[[field]]
+slug = "environmental-earth"
+name = "Environmental & earth sciences"
+titles = [
+  'environment', 'geolog', 'geophysic', 'geoscien', 'geochem', 'hydrolog', 'hydrogeolog', 'ecolog', 'forest', 'soil',
+  'agronom', 'agrolog', 'meteorolog', 'climat', 'water quality', 'wildlife', 'fisheries', 'conservation', 'reclamation',
+  'remediation', 'oceanograph', 'limnolog',
+]
+keywords = [
+  "environmental scientist", "environmental technician", "environmental technologist", "environmental engineer",
+  "environmental consultant", "geologist", "geophysicist", "hydrogeologist", "ecologist", "agrologist",
+  "forester", "soil scientist", "water quality", "reclamation",
+]
+
+[[field]]
+slug = "engineering"
+name = "Engineering (non-software)"
+titles = [
+  'engineer(?!ing (assistant|clerk))', 'engineering (technician|technologist)', '(civil|mechanical|electrical|electronics|instrumentation|process|mining|petroleum|industrial|manufacturing|aerospace) technolog',
+]
+keywords = [
+  "civil engineer", "mechanical engineer", "electrical engineer", "chemical engineer", "process engineer",
+  "mining engineer", "petroleum engineer", "industrial engineer", "manufacturing engineer", "aerospace engineer",
+  "geotechnical engineer", "structural engineer", "engineering technologist", "engineering technician",
+]
+
+[[field]]
+slug = "physics-lab-qc"
+name = "Physics, lab & quality"
+titles = [
+  'physicist', 'physics', 'optic', 'photonic', 'laser', 'nuclear', 'radiation', 'metrolog', 'calibration',
+  'quality (control|assurance)', '\bq[ac]\b', 'laborator', '\blab\b', 'instrument(ation)? (technician|technologist|specialist)',
+  'non.?destructive', '\bndt\b', 'materials? testing', 'assayer',
+]
+keywords = [
+  "physicist", "quality control technician", "quality control analyst", "quality assurance specialist",
+  "laboratory technician", "laboratory analyst", "laboratory assistant", "lab technician",
+  "instrumentation technician", "metrology", "non-destructive testing", "materials testing technician",
+]
+
+[[field]]
+slug = "data-research"
+name = "Science data & research"
+titles = [
+  'data (analyst|scientist)', 'statistic', 'biostatistic', 'epidemiolog', '\bgis\b', 'geomatic', 'research (associate|assistant|coordinator|scientist|analyst|officer|technician|manager|engineer)',
+  'scientist', 'applications? (scientist|specialist|chemist)', 'regulatory affairs', 'clinical research', 'r ?& ?d',
+  'postdoc', 'research fellow', 'mathematician',
+]
+keywords = [
+  "data analyst", "data scientist", "statistician", "epidemiologist", "GIS analyst", "research associate",
+  "research coordinator", "research scientist", "application scientist", "regulatory affairs", "clinical research",
+]

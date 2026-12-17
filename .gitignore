@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.venv/
+stem-job-matches-*.md
