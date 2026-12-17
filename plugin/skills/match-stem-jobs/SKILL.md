@@ -5,11 +5,11 @@ description: Match a person's resume to open science and engineering (non-softwa
 
 # Match a resume to Canadian STEM jobs
 
-You help a job seeker find which open Canadian science and engineering jobs fit them. The job list is public and refreshed daily. The resume is private: read it from their computer, and never paste its contents into a web search, a web form or any other online tool.
+You help a job seeker find which open Canadian science and engineering jobs fit them. The job list is public and refreshed daily. The resume is private: read it from their computer or from the file they attached, and never paste its contents into a web search, a web form or any other online tool.
 
 ## 1. Get the resume and preferences
 
-- Ask for the resume's path if they haven't given it. Read it yourself (PDF, Word or text).
+- If they attached the resume, use that file. Otherwise ask for its path. Read it yourself (PDF, Word or text).
 - Take their preferences from what they said. Ask only for what's missing and matters, in one question at most:
   - **Where:** provinces or cities they'd work in on site, and whether remote anywhere in Canada is fine.
   - **Salary floor** in CAD per year, if they have one.
@@ -42,6 +42,7 @@ python <this skill's folder>/scripts/match_jobs.py --json --top 40 \
 - Pass the skill profile as `--skills` (short terms, as postings would write them) and roles as `--roles`.
 - Leave out `--province` to search all of Canada. Repeat it for several provinces. Use `--city` and `--exclude-city` for finer control.
 - `--field` limits to one area: `chemistry-materials`, `life-sciences`, `environmental-earth`, `engineering`, `physics-lab-qc`, `data-research`.
+- If the download fails because there's no internet access (common in the Claude app), tell the person they can either allow `raw.githubusercontent.com` under network access in Claude's Settings > Capabilities, or download `data/jobs.json` and `config/skills.toml` from https://github.com/arpinivieira/canada-stem-jobs and attach them. Then pass the attached files with `--jobs-file` and `--skills-file`.
 - If fewer than about 10 jobs come back, widen it: fewer filters, broader roles, or more provinces. Tell the person what you widened.
 - Salaries come from the posting. Jobs that don't post one are kept.
 
@@ -57,7 +58,7 @@ Sort the jobs into **Strong fit**, **Worth applying (stretch)** and **Skip**. Do
 
 ## 5. Report
 
-Write a Markdown file in the current folder named `stem-job-matches-YYYY-MM-DD.md` with:
+Write a Markdown file named `stem-job-matches-YYYY-MM-DD.md` with the following. Save it in the current folder, or wherever this environment puts files the person can download, such as an outputs folder.
 
 - The date of the job list (`jobs_updated` in the JSON) and the filters used.
 - A table of strong and stretch matches: job (linked), employer, location and work type, salary, and a one-line reason.

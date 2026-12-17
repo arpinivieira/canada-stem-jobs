@@ -41,12 +41,19 @@ def find_local(name: str) -> Path | None:
     return None
 
 
-def load_text(name: str) -> str:
+def load_text(name: str, override: Path | None = None) -> str:
+    if override:
+        return override.read_text(encoding='utf-8')
     local = find_local(name)
     if local and not os.environ.get('STEM_JOBS_REMOTE'):
         return local.read_text(encoding='utf-8')
-    with urllib.request.urlopen(RAW + name, timeout=60) as resp:
-        return resp.read().decode('utf-8')
+    try:
+        with urllib.request.urlopen(RAW + name, timeout=60) as resp:
+            return resp.read().decode('utf-8')
+    except OSError as err:
+        sys.exit(f'Could not download {RAW + name} ({err}). If this runs without internet access, download '
+                 f'data/jobs.json and config/skills.toml from https://github.com/{REPO} and pass them with '
+                 f'--jobs-file and --skills-file.')
 
 
 def read_resume(path: Path) -> str:
@@ -98,11 +105,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--exclude', help='drop jobs whose title or description mentions any of these, comma-separated')
     ap.add_argument('--exclude-city', action='append', default=[], help='drop jobs in these cities (repeatable)')
     ap.add_argument('--top', type=int, default=25)
+    ap.add_argument('--jobs-file', type=Path, help='a downloaded data/jobs.json, for use without internet access')
+    ap.add_argument('--skills-file', type=Path, help='a downloaded config/skills.toml, for use without internet access')
     ap.add_argument('--json', action='store_true', help='print JSON with descriptions, for an AI to read')
     args = ap.parse_args(argv)
 
-    data = json.loads(load_text('data/jobs.json'))
-    patterns, weight = skill_patterns(load_text('config/skills.toml'))
+    data = json.loads(load_text('data/jobs.json', args.jobs_file))
+    patterns, weight = skill_patterns(load_text('config/skills.toml', args.skills_file))
 
     resume = read_resume(args.resume) if args.resume else ''
     have = {label for label, p in patterns.items() if p.search(resume)}

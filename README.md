@@ -176,6 +176,17 @@ In Claude Code (terminal, desktop app or IDE), run:
 
 Then ask: *"Match my resume at ~/Documents/resume.pdf to Canadian STEM jobs in Alberta, remote OK, at least $60k."*
 
+### In the Claude app (claude.ai, desktop or mobile)
+
+1. Download [`match-stem-jobs.zip`](https://github.com/arpinivieira/canada-stem-jobs/raw/main/claude-app/match-stem-jobs.zip). Don't unzip it.
+2. In Claude, open **Settings > Capabilities** and turn on code execution.
+3. Go to **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick the ZIP.
+4. Start a chat, attach your resume, and ask: *"Which Canadian STEM jobs fit my resume? Alberta or remote, at least $60k."*
+
+The skill downloads today's job list from this repo. If Claude says it can't reach the internet, you have two options. You can allow `raw.githubusercontent.com` under network access in **Settings > Capabilities**. Or you can download [`data/jobs.json`](data/jobs.json) and [`config/skills.toml`](config/skills.toml) from this repo and attach them to the chat along with your resume.
+
+In the Claude app your resume goes to Claude like any other file you attach. The skill itself doesn't send it anywhere else.
+
 For other AI tools that read Agent Skills, such as Codex, Gemini CLI and Cursor, copy the [`plugin/skills/match-stem-jobs`](plugin/skills/match-stem-jobs) folder into your tool's skills folder. That's `~/.claude/skills/`, `~/.codex/skills/` or `.agents/skills/` in a project, for example.
 
 If you don't use an AI tool, clone the repo and run the keyword matcher yourself. All it needs is Python 3.11 or newer:
