@@ -34,10 +34,12 @@ Run the bundled script to filter and pre-rank the list. It downloads the latest 
 
 ```
 python <this skill's folder>/scripts/match_jobs.py --json --top 40 \
-  --skills "XRD, SEM, HPLC, Python, GMP, polymers, method development" \
-  --roles "chemist, materials scientist, QC analyst, application scientist" \
-  --province AB --remote --min-salary 55000 --exclude "24/7, rotating shift"
+  --skills "<skills from step 2, comma-separated>" \
+  --roles "<target job titles, comma-separated>" \
+  [--province <XX>] [--remote] [--min-salary <CAD per year>] [--exclude "<terms to avoid>"]
 ```
+
+Fill it in from this person's resume and preferences, never from the examples here. For a field biologist in BC who wants remote work too, for example, it might be `--skills "field sampling, GIS, R, species identification" --roles "biologist, environmental technician" --province BC --remote`.
 
 - Pass the skill profile as `--skills` (short terms, as postings would write them) and roles as `--roles`.
 - Leave out `--province` to search all of Canada. Repeat it for several provinces. Use `--city` and `--exclude-city` for finer control.

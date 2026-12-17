@@ -109,12 +109,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--skills-file', type=Path, help='a downloaded config/skills.toml, for use without internet access')
     ap.add_argument('--json', action='store_true', help='print JSON with descriptions, for an AI to read')
     args = ap.parse_args(argv)
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')  # Windows consoles default to a narrower code page
 
     data = json.loads(load_text('data/jobs.json', args.jobs_file))
     patterns, weight = skill_patterns(load_text('config/skills.toml', args.skills_file))
 
     resume = read_resume(args.resume) if args.resume else ''
-    have = {label for label, p in patterns.items() if p.search(resume)}
+    # Skills typed with --skills count as the person's skills too, so jobs asking for them aren't marked missing.
+    have = {label for label, p in patterns.items() if p.search(resume + '\n' + (args.skills or '').replace(',', '\n'))}
     extra = [term_pattern(t) for t in split_terms(args.skills)]
     extra_names = split_terms(args.skills)
     roles = [term_pattern(t) for t in split_terms(args.roles)]
@@ -149,10 +152,11 @@ def main(argv: list[str] | None = None) -> int:
         missing = sorted(job_skills - have)
         matched_extra = [n for n, p in zip(extra_names, extra) if p.search(text)]
         role_hit = any(p.search(job['title']) for p in roles)
-        score = 5 * role_hit + sum(weight[m] for m in matched) + 1.5 * len(matched_extra) \
-            - 0.25 * sum(weight[m] for m in missing)
-        if score <= 0:
+        if not (role_hit or matched or matched_extra):
             continue
+        # A gap lowers the rank a little but never hides a job whose title or skills match.
+        penalty = min(0.25 * sum(weight.get(m, 1.0) for m in missing), 3.0)
+        score = 5 * role_hit + sum(weight.get(m, 1.0) for m in matched) + 1.5 * len(matched_extra) - penalty
         results.append({'score': round(score, 2), 'role_match': role_hit, 'matched_skills': matched + matched_extra,
                         'missing_skills': missing, **job})
 
