@@ -1,8 +1,8 @@
 # Chemistry & materials jobs in Canada
 
-27 open postings, updated 2026-12-16. Grouped by province, newest first. [Back to all fields](../README.md)
+28 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (8)](#ontario) · [Quebec (8)](#quebec) · [Alberta (4)](#alberta) · [British Columbia (4)](#british-columbia) · [Manitoba (2)](#manitoba) · [Nova Scotia (1)](#nova-scotia)
+[Ontario (8)](#ontario) · [Quebec (8)](#quebec) · [Alberta (5)](#alberta) · [British Columbia (4)](#british-columbia) · [Manitoba (2)](#manitoba) · [Nova Scotia (1)](#nova-scotia)
 
 ## Ontario
 
@@ -24,7 +24,7 @@
 | [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50865774) | Mosaic Flavors - Saveurs Mosaique | Dollard-des-Ormeaux, QC | ~$60k/yr | 2026-12-04 |
 | [chemical coating engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50864582) | LORCHEM INTERNATIONAL INC. | Vaudreuil-Dorion, QC | ~$67k/yr | 2026-12-04 |
 | [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50845319) | EUROFINS ENVIRONEX | Québec, QC (on the road) | ~$58k/yr | 2026-12-01 |
-| [chemical technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841569) | LABORATOIRES KABS INC. | Saint-Hubert, QC | $21.63 hourly | 2026-11-30 |
+| [chemical technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841569) | LABORATOIRES KABS INC. | Saint-Hubert, QC | ~$42k/yr | 2026-11-30 |
 | [quality control technician - chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50761065) | Canlak | Daveluyville, QC | $25.00 to $37.00 hourly | 2026-11-19 |
 | [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50753246) | Blue Solutions Canada Inc | Boucherville, QC | $36.00 hourly | 2026-11-18 |
 | [biochemistry laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50714791) | Les Pêcheries Marinard | Gaspé, QC | $30.00 hourly | 2026-11-12 |
@@ -34,6 +34,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [External Corrosion Threat Lead - US East System](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Calgary-Alberta/External-Corrosion-Threat-Lead---US-East-System_JR-11487-1) | TC Energy | Calgary, AB | – | 2026-12-07 |
 | [analytical chemistry technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50879347) | Isobrine Solutions Inc | Edmonton, AB | ~$39k/yr | 2026-12-07 |
 | [laboratory assistant - applied chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50876746) | TC Scientific Inc. | Edmonton, AB | ~$40k/yr | 2026-12-07 |
 | [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | $151,748.00 to $234,970.00 annually (to be negotiated) | 2026-10-27 |

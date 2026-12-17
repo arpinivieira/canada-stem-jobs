@@ -1,0 +1,66 @@
+# Employer career sites read directly, because many science employers post
+# only there and not on Job Bank. Every posting still has to pass the title
+# rules in fields.toml, so only STEM roles are kept.
+#
+# Add an employer:
+#   Workday       the career site's address looks like
+#                 https://<tenant>.<instance>.myworkdayjobs.com/<site>
+#   SuccessFactors  the career site has /search/ and /job/ pages
+#                 (set `location` to narrow a big national site)
+#
+# Sites that only load jobs through a path their robots.txt blocks (for
+# example Nutrien's) are left out on purpose.
+
+[[employer]]
+slug = "dow"
+name = "Dow"
+system = "workday"
+tenant = "dow"
+instance = "wd1"
+site = "ExternalCareers"
+
+[[employer]]
+slug = "suncor"
+name = "Suncor"
+system = "workday"
+tenant = "suncor"
+instance = "wd1"
+site = "Suncor_External"
+
+[[employer]]
+slug = "cenovus"
+name = "Cenovus"
+system = "workday"
+tenant = "cenovus"
+instance = "wd3"
+site = "careers"
+
+[[employer]]
+slug = "shell"
+name = "Shell"
+system = "workday"
+tenant = "shell"
+instance = "wd3"
+site = "ShellCareers"
+
+[[employer]]
+slug = "tc-energy"
+name = "TC Energy"
+system = "workday"
+tenant = "tcenergy"
+instance = "wd3"
+site = "CAREER_SITE_TC"
+
+[[employer]]
+slug = "enbridge"
+name = "Enbridge"
+system = "workday"
+tenant = "enbridge"
+instance = "wd3"
+site = "enbridge_careers"
+
+[[employer]]
+slug = "gov-alberta"
+name = "Government of Alberta"
+system = "successfactors"
+url = "https://jobpostings.alberta.ca"

@@ -1,8 +1,8 @@
 # Life sciences & biotech jobs in Canada
 
-70 open postings, updated 2026-12-16. Grouped by province, newest first. [Back to all fields](../README.md)
+68 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Saskatchewan (16)](#saskatchewan) · [New Brunswick (14)](#new-brunswick) · [Newfoundland and Labrador (14)](#newfoundland-and-labrador) · [Ontario (8)](#ontario) · [Various locations (5)](#various-locations) · [Quebec (5)](#quebec) · [Alberta (4)](#alberta) · [British Columbia (3)](#british-columbia) · [Nova Scotia (1)](#nova-scotia)
+[Saskatchewan (15)](#saskatchewan) · [Newfoundland and Labrador (14)](#newfoundland-and-labrador) · [New Brunswick (13)](#new-brunswick) · [Ontario (8)](#ontario) · [Various locations (5)](#various-locations) · [Quebec (5)](#quebec) · [Alberta (4)](#alberta) · [British Columbia (3)](#british-columbia) · [Nova Scotia (1)](#nova-scotia)
 
 ## Saskatchewan
 
@@ -20,29 +20,9 @@
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50896741) | St. Paul's Hospital | Saskatoon, SK | ~$46k/yr | 2026-12-10 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50896740) | Saskatchewan Health Authority | Regina, SK | ~$75k/yr | 2026-12-10 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50882802) | Saskatchewan Health Authority | La Loche, SK | ~$54k/yr | 2026-12-08 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930856) | Saskatchewan Health Authority | Weyburn, SK | Pay Band 16 $38.25 to $40.96 (3 step range) | 2026-12-03 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930804) | Saskatchewan Health Authority | Prince Albert, SK | ~$75k/yr | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930893) | ST. JOSEPH'S HOSPITAL OF ESTEVAN | Estevan, SK | Pay Band 16 $38.25 to $40.96 (3 step range) | 2026-11-30 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930893) | ST. JOSEPH'S HOSPITAL OF ESTEVAN | Estevan, SK | ~$75k/yr | 2026-11-30 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930823) | Saskatchewan Health Authority | Yorkton, SK | Pay Band 16 $38.25 to $40.96 (3 step range) | 2026-11-17 |
-
-## New Brunswick
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935364) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-16 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935350) | Vitalité Health Network | Edmundston, NB | ~$69k/yr | 2026-12-16 |
-| [medical laboratory technologist, anatomical pathology](https://www.jobbank.gc.ca/jobsearch/jobposting/50929326) | Vitalité Health Network | Bathurst, NB | ~$84k/yr | 2026-12-15 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50904289) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-11 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50894889) | Horizon Health Network | Saint John, NB | ~$54k/yr | 2026-12-10 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894877) | Horizon Health Network | Sackville, NB | ~$69k/yr | 2026-12-10 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894688) | Horizon Health Network | Waterville, NB | ~$69k/yr | 2026-12-10 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889714) | Vitalité Health Network | Moncton, NB | ~$54k/yr | 2026-12-09 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889699) | Vitalité Health Network | Campbellton, NB | ~$54k/yr | 2026-12-09 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856083) | Horizon Health Network | Saint John, NB | ~$69k/yr | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856068) | Horizon Health Network | Saint John, NB | ~$90k/yr | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856062) | Horizon Health Network | Miramichi, NB | $35.64 to $44.52 hourly | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50790913) | Vitalité Health Network | Moncton, NB | $35.64 to $44.52 hourly | 2026-11-24 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50752575) | Vitalité Health Network | Campbellton, NB | $35.64 to $44.52 hourly | 2026-11-18 |
 
 ## Newfoundland and Labrador
 
@@ -63,6 +43,24 @@
 | [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50785475) | NL Health Services | Placentia, NL | $32.16 to $40.20 hourly | 2026-11-23 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50785422) | NL Health Services | Grand Falls-Windsor, NL | $23.11 to $27.07 hourly | 2026-11-23 |
 
+## New Brunswick
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935364) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-16 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935350) | Vitalité Health Network | Edmundston, NB | ~$69k/yr | 2026-12-16 |
+| [medical laboratory technologist, anatomical pathology](https://www.jobbank.gc.ca/jobsearch/jobposting/50929326) | Vitalité Health Network | Bathurst, NB | ~$84k/yr | 2026-12-15 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50904289) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-11 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50894889) | Horizon Health Network | Saint John, NB | ~$54k/yr | 2026-12-10 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894877) | Horizon Health Network | Sackville, NB | ~$69k/yr | 2026-12-10 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894688) | Horizon Health Network | Waterville, NB | ~$69k/yr | 2026-12-10 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889714) | Vitalité Health Network | Moncton, NB | ~$54k/yr | 2026-12-09 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889699) | Vitalité Health Network | Campbellton, NB | ~$54k/yr | 2026-12-09 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856083) | Horizon Health Network | Saint John, NB | ~$69k/yr | 2026-12-03 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856068) | Horizon Health Network | Saint John, NB | ~$90k/yr | 2026-12-03 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50790913) | Vitalité Health Network | Moncton, NB | $35.64 to $44.52 hourly | 2026-11-24 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50752575) | Vitalité Health Network | Campbellton, NB | $35.64 to $44.52 hourly | 2026-11-18 |
+
 ## Ontario
 
 | Job | Employer | Location | Salary | Posted |
@@ -82,7 +80,7 @@
 | --- | --- | --- | --- | --- |
 | [cytotechnologist - medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50900546) | Horizon Health Network | Various locations | ~$58k/yr | 2026-12-11 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50892227) | Island Health | Various locations | ~$85k/yr | 2026-12-09 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50837038) | Horizon Health Network | Various locations | $25.13 to $49.00 hourly | 2026-11-30 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50837038) | Horizon Health Network | Various locations | ~$49k/yr | 2026-11-30 |
 | [tissue technologist - medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50790908) | Vitalité Health Network | Various locations | $29.72 to $50.24 hourly | 2026-11-24 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50649240) | Réseau de santé Vitalité | Various locations | $35.64 hourly | 2026-11-03 |
 
@@ -111,7 +109,7 @@
 | --- | --- | --- | --- | --- |
 | [biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50892629) | University of British Columbia | Vancouver, BC | ~$64k/yr | 2026-12-09 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50852176) | BC Neuroimmunology Laboratory | Vancouver, BC | ~$38k/yr | 2026-12-02 |
-| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841510) | Chu Cho Environmental | Prince George, BC | $38.00 to $45.00 hourly | 2026-11-30 |
+| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841510) | Chu Cho Environmental | Prince George, BC | ~$74k/yr | 2026-11-30 |
 
 ## Nova Scotia
 

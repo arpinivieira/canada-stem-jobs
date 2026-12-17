@@ -1,8 +1,8 @@
 # Physics, lab & quality jobs in Canada
 
-132 open postings, updated 2026-12-16. Grouped by province, newest first. [Back to all fields](../README.md)
+131 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (28)](#ontario) · [Saskatchewan (26)](#saskatchewan) · [Quebec (21)](#quebec) · [New Brunswick (18)](#new-brunswick) · [Newfoundland and Labrador (18)](#newfoundland-and-labrador) · [Various locations (8)](#various-locations) · [British Columbia (6)](#british-columbia) · [Alberta (4)](#alberta) · [Manitoba (2)](#manitoba) · [Nova Scotia (1)](#nova-scotia)
+[Ontario (28)](#ontario) · [Saskatchewan (24)](#saskatchewan) · [Quebec (21)](#quebec) · [Newfoundland and Labrador (18)](#newfoundland-and-labrador) · [New Brunswick (17)](#new-brunswick) · [Various locations (8)](#various-locations) · [Alberta (6)](#alberta) · [British Columbia (6)](#british-columbia) · [Manitoba (2)](#manitoba) · [Nova Scotia (1)](#nova-scotia)
 
 ## Ontario
 
@@ -60,11 +60,9 @@
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50896741) | St. Paul's Hospital | Saskatoon, SK | ~$46k/yr | 2026-12-10 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50896740) | Saskatchewan Health Authority | Regina, SK | ~$75k/yr | 2026-12-10 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50882802) | Saskatchewan Health Authority | La Loche, SK | ~$54k/yr | 2026-12-08 |
-| [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930807) | Saskatchewan Health Authority | Foam Lake, SK | Pay Band 14 $33.74 to $36.11 (3 step range) | 2026-12-07 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930856) | Saskatchewan Health Authority | Weyburn, SK | Pay Band 16 $38.25 to $40.96 (3 step range) | 2026-12-03 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930804) | Saskatchewan Health Authority | Prince Albert, SK | ~$75k/yr | 2026-12-03 |
 | [production and quality control technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856687) | Souris Valley Industries (1977) Ltd. | Weyburn, SK | ~$47k/yr | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930893) | ST. JOSEPH'S HOSPITAL OF ESTEVAN | Estevan, SK | Pay Band 16 $38.25 to $40.96 (3 step range) | 2026-11-30 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930893) | ST. JOSEPH'S HOSPITAL OF ESTEVAN | Estevan, SK | ~$75k/yr | 2026-11-30 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930809) | Saskatchewan Health Authority | Watrous, SK | Pay Band 14 $33.74 to $36.11 (3 step range) | 2026-11-23 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930823) | Saskatchewan Health Authority | Yorkton, SK | Pay Band 16 $38.25 to $40.96 (3 step range) | 2026-11-17 |
 
@@ -94,29 +92,6 @@
 | [quality assurance (qa) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50691697) | Groupe Castech/Plessitech Inc. | Thetford Mines, QC | $31.00 hourly | 2026-11-09 |
 | [chemical laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50592084) | Isologic Innovative Radiopharmaceuticals | Québec, QC | $57,000.00 to $60,000.00 annually (to be negotiated) | 2026-10-27 |
 
-## New Brunswick
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935364) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-16 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935350) | Vitalité Health Network | Edmundston, NB | ~$69k/yr | 2026-12-16 |
-| [medical laboratory technologist, anatomical pathology](https://www.jobbank.gc.ca/jobsearch/jobposting/50929326) | Vitalité Health Network | Bathurst, NB | ~$84k/yr | 2026-12-15 |
-| [radiation oncologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50917870) | Vitalité Health Network | Moncton, NB | ~$126k/yr | 2026-12-13 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50904289) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-11 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50894889) | Horizon Health Network | Saint John, NB | ~$54k/yr | 2026-12-10 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894877) | Horizon Health Network | Sackville, NB | ~$69k/yr | 2026-12-10 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894688) | Horizon Health Network | Waterville, NB | ~$69k/yr | 2026-12-10 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889714) | Vitalité Health Network | Moncton, NB | ~$54k/yr | 2026-12-09 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889699) | Vitalité Health Network | Campbellton, NB | ~$54k/yr | 2026-12-09 |
-| [non-destructive testing maintenance (NDT) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50875798) | CFM | Saint John, NB | ~$39k/yr | 2026-12-06 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856083) | Horizon Health Network | Saint John, NB | ~$69k/yr | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856068) | Horizon Health Network | Saint John, NB | ~$90k/yr | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856062) | Horizon Health Network | Miramichi, NB | $35.64 to $44.52 hourly | 2026-12-03 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50790913) | Vitalité Health Network | Moncton, NB | $35.64 to $44.52 hourly | 2026-11-24 |
-| [electrical and electronics quality control technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50785496) | Trans-United Consultants Ltd. | St. Stephen, NB | $40.00 hourly | 2026-11-23 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50752575) | Vitalité Health Network | Campbellton, NB | $35.64 to $44.52 hourly | 2026-11-18 |
-| [nuclear engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50747031) | NB Power | Belledune, NB | $34.70 to $57.72 hourly | 2026-11-17 |
-
 ## Newfoundland and Labrador
 
 | Job | Employer | Location | Salary | Posted |
@@ -140,18 +115,51 @@
 | [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50785475) | NL Health Services | Placentia, NL | $32.16 to $40.20 hourly | 2026-11-23 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50785422) | NL Health Services | Grand Falls-Windsor, NL | $23.11 to $27.07 hourly | 2026-11-23 |
 
+## New Brunswick
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935364) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-16 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50935350) | Vitalité Health Network | Edmundston, NB | ~$69k/yr | 2026-12-16 |
+| [medical laboratory technologist, anatomical pathology](https://www.jobbank.gc.ca/jobsearch/jobposting/50929326) | Vitalité Health Network | Bathurst, NB | ~$84k/yr | 2026-12-15 |
+| [radiation oncologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50917870) | Vitalité Health Network | Moncton, NB | ~$126k/yr | 2026-12-13 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50904289) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-11 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50894889) | Horizon Health Network | Saint John, NB | ~$54k/yr | 2026-12-10 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894877) | Horizon Health Network | Sackville, NB | ~$69k/yr | 2026-12-10 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894688) | Horizon Health Network | Waterville, NB | ~$69k/yr | 2026-12-10 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889714) | Vitalité Health Network | Moncton, NB | ~$54k/yr | 2026-12-09 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50889699) | Vitalité Health Network | Campbellton, NB | ~$54k/yr | 2026-12-09 |
+| [non-destructive testing maintenance (NDT) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50875798) | CFM | Saint John, NB | ~$39k/yr | 2026-12-06 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856083) | Horizon Health Network | Saint John, NB | ~$69k/yr | 2026-12-03 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856068) | Horizon Health Network | Saint John, NB | ~$90k/yr | 2026-12-03 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50790913) | Vitalité Health Network | Moncton, NB | $35.64 to $44.52 hourly | 2026-11-24 |
+| [electrical and electronics quality control technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50785496) | Trans-United Consultants Ltd. | St. Stephen, NB | $40.00 hourly | 2026-11-23 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50752575) | Vitalité Health Network | Campbellton, NB | $35.64 to $44.52 hourly | 2026-11-18 |
+| [nuclear engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50747031) | NB Power | Belledune, NB | $34.70 to $57.72 hourly | 2026-11-17 |
+
 ## Various locations
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
 | [cytotechnologist - medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50900546) | Horizon Health Network | Various locations | ~$58k/yr | 2026-12-11 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50892227) | Island Health | Various locations | ~$85k/yr | 2026-12-09 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50837038) | Horizon Health Network | Various locations | $25.13 to $49.00 hourly | 2026-11-30 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50837038) | Horizon Health Network | Various locations | ~$49k/yr | 2026-11-30 |
 | [tissue technologist - medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50790908) | Vitalité Health Network | Various locations | $29.72 to $50.24 hourly | 2026-11-24 |
 | [quality assurance technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50751655) | Bunge North America | – | $28.02 | 2026-11-17 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50649240) | Réseau de santé Vitalité | Various locations | $35.64 hourly | 2026-11-03 |
 | [physicist](https://www.jobbank.gc.ca/jobsearch/jobposting/50635473) | Nord Quantique | Various locations | $115,000.00 to $135,000.00 annually (to be negotiated) | 2026-11-02 |
 | [physicist](https://www.jobbank.gc.ca/jobsearch/jobposting/50635472) | Nord Quantique | Various locations | $150,000.00 to $180,000.00 annually (to be negotiated) | 2026-11-02 |
+
+## Alberta
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [food processing quality control technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50936310) | OTI Food Products LTD | Acme, AB | ~$79k/yr | 2026-12-16 |
+| [Quality Assurance Team Lead](https://jobpostings.alberta.ca/job/Calgary-Quality-Assurance-Team-Lead/608907317/) | Government of Alberta | Calgary, AB (remote) | ~$82k/yr | 2026-12-11 |
+| [food processing quality control technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50889974) | Golden Happiness Bakery Ltd | Calgary, AB | ~$37k/yr | 2026-12-09 |
+| [laboratory assistant - applied chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50876746) | TC Scientific Inc. | Edmonton, AB | ~$40k/yr | 2026-12-07 |
+| [Child Intervention Practice Specialist, Quality Assurance & Continuous Improvement](https://jobpostings.alberta.ca/job/Fort-McMurray-Child-Intervention-Practice-Specialist%2C-Quality-Assurance-&amp;-Continuous-Improvement/608623017/) | Government of Alberta | Fort McMurray, AB | ~$85k/yr | 2026-12-02 |
+| [quality control technologist (except chemical)](https://www.jobbank.gc.ca/jobsearch/jobposting/50844585) | PCL Construction | Fort McMurray, AB | ~$39k/yr | 2026-11-30 |
 
 ## British Columbia
 
@@ -164,21 +172,12 @@
 | [materials testing technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50771138) | GeoPacific Consultants B.C. Ltd | Revelstoke, BC | $39.15 hourly | 2026-11-20 |
 | [quality control technologist - industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50702395) | Point Hope Maritime Ltd. | Victoria, BC | $40.00 hourly | 2026-11-10 |
 
-## Alberta
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [food processing quality control technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50936310) | OTI Food Products LTD | Acme, AB | ~$79k/yr | 2026-12-16 |
-| [food processing quality control technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50889974) | Golden Happiness Bakery Ltd | Calgary, AB | ~$37k/yr | 2026-12-09 |
-| [laboratory assistant - applied chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50876746) | TC Scientific Inc. | Edmonton, AB | ~$40k/yr | 2026-12-07 |
-| [quality control technologist (except chemical)](https://www.jobbank.gc.ca/jobsearch/jobposting/50844585) | PCL Construction | Fort McMurray, AB | $20.00 to $48.00 hourly | 2026-11-30 |
-
 ## Manitoba
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
 | [instrumentation technician – field](https://www.jobbank.gc.ca/jobsearch/jobposting/50892921) | Longhorn Energy & Transportation | Virden, MB | ~$110k/yr | 2026-12-09 |
-| [quality assurance technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50849575) | Smart Box Packaging Inc. | Winnipeg, MB | $33.00 hourly | 2026-12-01 |
+| [quality assurance technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50849575) | Smart Box Packaging Inc. | Winnipeg, MB | ~$69k/yr | 2026-12-01 |
 
 ## Nova Scotia
 

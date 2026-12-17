@@ -1,8 +1,8 @@
 # Environmental & earth sciences jobs in Canada
 
-70 open postings, updated 2026-12-16. Grouped by province, newest first. [Back to all fields](../README.md)
+75 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (20)](#ontario) · [British Columbia (9)](#british-columbia) · [New Brunswick (9)](#new-brunswick) · [Quebec (9)](#quebec) · [Nova Scotia (6)](#nova-scotia) · [Alberta (5)](#alberta) · [Saskatchewan (5)](#saskatchewan) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (1)](#various-locations)
+[Ontario (20)](#ontario) · [Alberta (11)](#alberta) · [British Columbia (9)](#british-columbia) · [New Brunswick (9)](#new-brunswick) · [Quebec (9)](#quebec) · [Nova Scotia (5)](#nova-scotia) · [Saskatchewan (5)](#saskatchewan) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (1)](#various-locations)
 
 ## Ontario
 
@@ -17,7 +17,7 @@
 | [environmental technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50900257) | RWDI | Windsor, ON | ~$55k/yr | 2026-12-03 |
 | [environmental technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50900227) | RWDI | Sarnia, ON | ~$55k/yr | 2026-12-03 |
 | [environmental technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50900049) | RWDI | London, ON | ~$55k/yr | 2026-12-03 |
-| [environmental geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50833896) | GEMTEC Consulting Engineers and Scientists Limited | Mississauga, ON | $30.77 to $100.00 hourly | 2026-11-29 |
+| [environmental geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50833896) | GEMTEC Consulting Engineers and Scientists Limited | Mississauga, ON | ~$60k/yr | 2026-11-29 |
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50833895) | GEMTEC Consulting Engineers and Scientists Limited | Clarington, ON | $32.00 to $72.12 hourly | 2026-11-29 |
 | [ecologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50803228) | MTE Consultants Inc. | Kitchener, ON | $32.92 to $41.03 hourly | 2026-11-25 |
 | [environmental health and safety coordinator - workplace](https://www.jobbank.gc.ca/jobsearch/jobposting/50802696) | Hydro Tech Inc. | Sault Ste. Marie, ON (hybrid) | $62,000.00 to $75,000.00 annually (to be negotiated) | 2026-11-25 |
@@ -29,6 +29,22 @@
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50767747) | PCL Construction | Oakville, ON | $85,000.00 to $110,000.00 annually | 2026-11-19 |
 | [ecologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50747745) | Azimuth Environmental Consulting, Inc. | Barrie, ON | $60,000.00 to $80,000.00 annually | 2026-11-17 |
 
+## Alberta
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50932184) | Bowron Environmental Group Ltd. | Calgary, AB | ~$58k/yr | 2026-12-15 |
+| [Junior Forest Ranger (JFR) Crew Leaders and Sub Leaders](https://jobpostings.alberta.ca/job/Various-Junior-Forest-Ranger-%28JFR%29-Crew-Leaders-and-Sub-Leaders/609017517/) | Government of Alberta | Various, AB | ~$50k/yr | 2026-12-15 |
+| [Forest Officer](https://jobpostings.alberta.ca/job/Calgary-Forest-Officer/608971517/) | Government of Alberta | Calgary, AB | ~$64k/yr | 2026-12-14 |
+| [Forest Officer](https://jobpostings.alberta.ca/job/Peace-River-Forest-Officer/608883617/) | Government of Alberta | Peace River, AB | ~$64k/yr | 2026-12-10 |
+| [Safety & Environment Training Advisor](https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Edmonton-AB-CAN/Safety---Environment-Training-Advisor_74059-1) | Enbridge | Edmonton, AB (remote) | – | 2026-12-10 |
+| [environmental project manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50881401) | Canacre | Calgary, AB | ~$75k/yr | 2026-12-08 |
+| [Senior Forester, Forest Management Policy](https://jobpostings.alberta.ca/job/Edmonton-Senior-Forester%2C-Forest-Management-Policy/608784617/) | Government of Alberta | Edmonton, AB | ~$88k/yr | 2026-12-08 |
+| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50872372) | EllisDon | Fort Saskatchewan, AB | ~$55k/yr | 2026-12-05 |
+| [Forest Officer](https://jobpostings.alberta.ca/job/Footner-Lake-Forest-Officer/608498717/) | Government of Alberta | Footner Lake, AB | ~$64k/yr | 2026-11-30 |
+| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50796107) | EllisDon | Edmonton, AB | $28.00 to $58.00 hourly | 2026-11-21 |
+| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50871841) | City of Calgary | Calgary, AB | $28.00 to $58.00 hourly | 2026-11-19 |
+
 ## British Columbia
 
 | Job | Employer | Location | Salary | Posted |
@@ -36,8 +52,8 @@
 | [environmental program coordinator](https://www.jobbank.gc.ca/jobsearch/jobposting/50922471) | Township of Langley | Langley, BC | ~$105k/yr | 2026-12-14 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50893850) | EllisDon | Surrey, BC | ~$80k/yr | 2026-12-10 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50867579) | EllisDon | Prince George, BC | ~$80k/yr | 2026-12-05 |
-| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841510) | Chu Cho Environmental | Prince George, BC | $38.00 to $45.00 hourly | 2026-11-30 |
-| [urban forester](https://www.jobbank.gc.ca/jobsearch/jobposting/50838639) | City of Kelowna | Kelowna, BC | $26.65 hourly | 2026-11-30 |
+| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841510) | Chu Cho Environmental | Prince George, BC | ~$74k/yr | 2026-11-30 |
+| [urban forester](https://www.jobbank.gc.ca/jobsearch/jobposting/50838639) | City of Kelowna | Kelowna, BC | ~$52k/yr | 2026-11-30 |
 | [environmental health inspector](https://www.jobbank.gc.ca/jobsearch/jobposting/50819663) | Bell Canada | Merritt, BC | $27.00 to $61.54 hourly | 2026-11-28 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50811546) | EllisDon | Kelowna, BC | $80,000.00 to $95,000.00 annually | 2026-11-26 |
 | [environmental program manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50808801) | District of Saanich | Saanich, BC | $122,670.00 annually | 2026-11-26 |
@@ -78,19 +94,8 @@
 | [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50918430) | Englobe Corp. | Dartmouth, NS | ~$68k/yr | 2026-12-13 |
 | [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50868279) | Nova Scotia Power Inc. | Sydney, NS | ~$52k/yr | 2026-12-05 |
 | [inspector, environmental health](https://www.jobbank.gc.ca/jobsearch/jobposting/50856184) | Public Service Commission, Government of Nova Scotia | Kentville, NS | ~$57k/yr | 2026-12-03 |
-| [environmental officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50852071) | The Government of Nova Scotia | Kentville, NS | $2,944.94 to $3,420.52 biweekly | 2026-12-02 |
 | [environmental group director](https://www.jobbank.gc.ca/jobsearch/jobposting/50807966) | Confederacy of Mi?kmaw Nations | Truro, NS | $79,643.00 to $89,587.00 annually | 2026-11-26 |
 | [environmental biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50807509) | Englobe Corp. | Dartmouth, NS | $25.71 to $66.67 hourly | 2026-11-26 |
-
-## Alberta
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50932184) | Bowron Environmental Group Ltd. | Calgary, AB | ~$58k/yr | 2026-12-15 |
-| [environmental project manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50881401) | Canacre | Calgary, AB | ~$75k/yr | 2026-12-08 |
-| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50872372) | EllisDon | Fort Saskatchewan, AB | ~$55k/yr | 2026-12-05 |
-| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50796107) | EllisDon | Edmonton, AB | $28.00 to $58.00 hourly | 2026-11-21 |
-| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50871841) | City of Calgary | Calgary, AB | $28.00 to $58.00 hourly | 2026-11-19 |
 
 ## Saskatchewan
 
@@ -107,8 +112,8 @@
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
 | [environmental program manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50860332) | City of Portage la Prairie | Portage la Prairie, MB | ~$101k/yr | 2026-12-03 |
-| [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50920177) | 1911 Gold Corporation | Bissett, MB | $34.63 to $100.00 hourly | 2026-11-30 |
-| [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50920129) | 1911 Gold Corporation | Bissett, MB | $34.63 to $100.00 hourly | 2026-11-30 |
+| [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50920177) | 1911 Gold Corporation | Bissett, MB | ~$68k/yr | 2026-11-30 |
+| [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50920129) | 1911 Gold Corporation | Bissett, MB | ~$68k/yr | 2026-11-30 |
 
 ## Newfoundland and Labrador
 
