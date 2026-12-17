@@ -1,16 +1,18 @@
 # Canadian STEM Jobs
 
-Open science and engineering jobs across Canada, refreshed every day. Software and IT roles are left out on purpose: plenty of lists already cover them, and they bury everything else.
+Open science and engineering jobs across Canada, updated every day. I left out software and IT roles on purpose. Plenty of lists already cover them, and they'd crowd out everything else here.
 
-**Fields:** chemistry & materials · life sciences & biotech · environmental & earth sciences · engineering (non-software) · physics, lab & quality · science data & research
+The jobs are sorted into six fields: chemistry and materials, life sciences and biotech, environmental and earth sciences, engineering (non-software), physics, lab and quality, and science data and research.
 
-**Match your resume:** install the [AI skill](#match-your-resume-with-your-own-ai) and ask your AI which of these jobs fit you. Your resume stays on your computer.
+You can also [match your resume](#match-your-resume-with-your-own-ai) against the list with your own AI tool, and your resume stays on your computer.
 
 ## How it works
 
-A [GitHub Action](.github/workflows/update.yml) runs every morning. It searches [Job Bank Canada](https://www.jobbank.gc.ca), the federal government's public job board, with about 70 science and engineering searches. It keeps postings whose title falls into one of the fields above, reads each new posting for its details, and drops postings that have closed. Everything it finds is in [`data/jobs.json`](data/jobs.json) and [`data/jobs.csv`](data/jobs.csv).
+Every morning a [GitHub Action](.github/workflows/update.yml) runs about 70 science and engineering searches on [Job Bank Canada](https://www.jobbank.gc.ca), the federal government's public job board. It also checks the career sites of employers who post only there. So far that's the Government of Alberta, Dow, Suncor, Cenovus, Shell, TC Energy and Enbridge, listed in [`config/employers.toml`](config/employers.toml).
 
-Each job links to its original posting. Apply there, and check the details before you do: titles are sorted automatically, and a few will land in the wrong place.
+It keeps the postings whose title fits one of the six fields, reads each new one for its details, and drops the ones that have closed. Everything it finds goes into [`data/jobs.json`](data/jobs.json) and [`data/jobs.csv`](data/jobs.csv).
+
+Each job links to the original posting, so apply there. Check the details first: the sorting is automatic, and a few jobs will end up in the wrong field.
 
 <!-- JOBS:START -->
 
@@ -163,9 +165,9 @@ By province: Ontario 158 · Quebec 104 · Alberta 60 · British Columbia 53 · N
 
 ## Match your resume with your own AI
 
-The `match-stem-jobs` skill reads your resume, works out your underlying skills (techniques, instruments, software, quality systems, research experience), and ranks today's jobs by how well they fit. For each match it explains why, and which requirements you'd still need to cover. It runs inside your own AI tool, so your resume is never uploaded anywhere by this project.
+The `match-stem-jobs` skill reads your resume and works out the skills underneath it: techniques, instruments, software, quality systems and research experience. Then it ranks today's jobs by fit, and for each match tells you why it fits and which requirements you'd still need to cover. It runs inside your own AI tool, so this project never uploads your resume anywhere.
 
-**Claude Code** (terminal, desktop app or IDE):
+In Claude Code (terminal, desktop app or IDE), run:
 
 ```
 /plugin marketplace add arpinivieira/canada-stem-jobs
@@ -174,9 +176,9 @@ The `match-stem-jobs` skill reads your resume, works out your underlying skills 
 
 Then ask: *"Match my resume at ~/Documents/resume.pdf to Canadian STEM jobs in Alberta, remote OK, at least $60k."*
 
-**Other AI tools that read Agent Skills** (Codex, Gemini CLI, Cursor and others): copy the folder [`plugin/skills/match-stem-jobs`](plugin/skills/match-stem-jobs) into your tool's skills folder, for example `~/.claude/skills/`, `~/.codex/skills/` or `.agents/skills/` in a project.
+For other AI tools that read Agent Skills, such as Codex, Gemini CLI and Cursor, copy the [`plugin/skills/match-stem-jobs`](plugin/skills/match-stem-jobs) folder into your tool's skills folder. That's `~/.claude/skills/`, `~/.codex/skills/` or `.agents/skills/` in a project, for example.
 
-**No AI tool?** Clone the repo and run the keyword matcher directly. It needs only Python 3.11+:
+If you don't use an AI tool, clone the repo and run the keyword matcher yourself. All it needs is Python 3.11 or newer:
 
 ```
 python plugin/skills/match-stem-jobs/scripts/match_jobs.py --resume my-resume.txt --province AB --remote --min-salary 60000
@@ -191,12 +193,21 @@ python -m stemjobs.update --keywords 3 --max-details 20   # quick test run
 python -m unittest                                        # tests
 ```
 
-No packages to install. The fields and their title rules are in [`config/fields.toml`](config/fields.toml), and the skill list is in [`config/skills.toml`](config/skills.toml). Adding a field, a search or a skill is a one-line change.
+There's nothing to install. The fields and their title rules live in [`config/fields.toml`](config/fields.toml), and the skill list in [`config/skills.toml`](config/skills.toml). Adding a field, a search or a skill takes one line.
+
+## Make your own copy
+
+If you'd like a version for another field, province or set of employers, make your own copy and change it there. Nothing you do in your copy changes this repo.
+
+1. Click **Use this template** (a clean copy) or **Fork** (a copy that stays linked, so you can suggest changes back) at the top of this page.
+2. In your copy, edit the files in [`config/`](config): `fields.toml` for the fields and searches, `employers.toml` for career sites, and `skills.toml` for the skills the matcher knows.
+3. Turn on the daily update in your copy: open the **Actions** tab and enable workflows. Forks start with scheduled workflows switched off.
+4. Point the matcher at your copy by setting `STEM_JOBS_REPO=your-name/your-repo` before running it, or edit `REPO` at the top of [`match_jobs.py`](plugin/skills/match-stem-jobs/scripts/match_jobs.py).
 
 ## Contributing
 
-Spotted a job in the wrong field, a missing kind of role, or a source worth adding (a university, lab or employer career site)? Open an issue or a pull request.
+If you spot a job in the wrong field, a kind of role that's missing, or a university, lab or employer career site worth adding, open an issue or a pull request.
 
 ## Data and licence
 
-Job postings come from Job Bank Canada and belong to their employers; this repo only lists them and links back. Requests respect Job Bank's robots.txt crawl delay. Code is under the [MIT licence](LICENSE).
+The postings come from Job Bank Canada and the employers' own career sites, and they belong to the employers. This repo only lists them and links back. Every request follows each site's robots.txt rules, including Job Bank's crawl delay. The code is under the [MIT licence](LICENSE).
