@@ -1,8 +1,8 @@
 # Physics, lab & quality jobs in Canada
 
-131 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
+133 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (28)](#ontario) · [Saskatchewan (24)](#saskatchewan) · [Quebec (21)](#quebec) · [Newfoundland and Labrador (18)](#newfoundland-and-labrador) · [New Brunswick (17)](#new-brunswick) · [Various locations (8)](#various-locations) · [Alberta (6)](#alberta) · [British Columbia (6)](#british-columbia) · [Manitoba (2)](#manitoba) · [Nova Scotia (1)](#nova-scotia)
+[Ontario (29)](#ontario) · [Saskatchewan (24)](#saskatchewan) · [Quebec (22)](#quebec) · [Newfoundland and Labrador (18)](#newfoundland-and-labrador) · [New Brunswick (17)](#new-brunswick) · [Various locations (8)](#various-locations) · [Alberta (6)](#alberta) · [British Columbia (6)](#british-columbia) · [Manitoba (2)](#manitoba) · [Nova Scotia (1)](#nova-scotia)
 
 ## Ontario
 
@@ -36,6 +36,7 @@
 | [quality control technician - chemical processing](https://www.jobbank.gc.ca/jobsearch/jobposting/50593443) | Nostrum Biopharm Inc. | St. Thomas, ON | $37.18 hourly | 2026-10-27 |
 | [chemical processing quality control technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50541728) | Canlak Inc | Markham, ON | $26.00 to $37.00 hourly (to be negotiated) | 2026-10-20 |
 | [quality control technician (except chemical)](https://www.jobbank.gc.ca/jobsearch/jobposting/50532354) | Lempiala Sand & Gravel Limited | Thunder Bay, ON | $33.67 hourly | 2026-10-19 |
+| [Project Director / Nuclear, Industrial](https://jobs.smartrecruiters.com/Chandos/744000150782650) | Chandos Construction | Ottawa, ON | – | 2026-09-21 |
 
 ## Saskatchewan
 
@@ -73,6 +74,7 @@
 | [food processing quality control technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50931455) | Bertrand, deslauriers avocats inc. | Massueville, QC | ~$62k/yr | 2026-12-15 |
 | [quality assurance (qa) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50902466) | FDC Aéro Composites | Saint-Jean-sur-Richelieu, QC | ~$69k/yr | 2026-12-11 |
 | [chemical laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50901027) | MNK Recherches Inc. | Montréal, QC | ~$55k/yr | 2026-12-11 |
+| [Technologue Metrologie](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-Metrologie_REQ38394) | Teledyne | Bromont, QC | – | 2026-12-09 |
 | [medical laboratory technologist – core laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50890368) | Biospective Inc. | Montréal, QC | ~$48k/yr | 2026-12-09 |
 | [quality control technician (except chemical)](https://www.jobbank.gc.ca/jobsearch/jobposting/50883807) | Agrilait s.e.c. | L'Isle-aux-Grues, QC | ~$42k/yr | 2026-12-08 |
 | [physicist](https://www.jobbank.gc.ca/jobsearch/jobposting/50880829) | Nord Quantique | Sherbrooke, QC (hybrid) | ~$123k/yr | 2026-12-07 |

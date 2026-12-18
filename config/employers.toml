@@ -7,6 +7,8 @@
 #                 https://<tenant>.<instance>.myworkdayjobs.com/<site>
 #   SuccessFactors  the career site has /search/ and /job/ pages
 #                 (set `location` to narrow a big national site)
+#   SmartRecruiters `company` is the name in careers.smartrecruiters.com/<company>
+#   xmlfeed       an XML job feed the employer publishes for job boards (`url`)
 #
 # Sites that only load jobs through a path their robots.txt blocks (for
 # example Nutrien's) are left out on purpose.
@@ -64,3 +66,25 @@ slug = "gov-alberta"
 name = "Government of Alberta"
 system = "successfactors"
 url = "https://jobpostings.alberta.ca"
+
+# Edmonton Research Park employers with a readable job source.
+[[employer]]
+slug = "alberta-innovates"
+name = "Alberta Innovates"
+system = "xmlfeed"
+url = "https://careers.albertainnovates.ca/jobs.xml"   # the feed it publishes for job boards
+province = "AB"
+
+[[employer]]
+slug = "teledyne"
+name = "Teledyne"
+system = "workday"
+tenant = "flir"
+instance = "wd1"
+site = "flircareers"
+
+[[employer]]
+slug = "chandos"
+name = "Chandos Construction"
+system = "smartrecruiters"
+company = "Chandos"

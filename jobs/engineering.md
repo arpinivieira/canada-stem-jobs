@@ -1,8 +1,8 @@
 # Engineering (non-software) jobs in Canada
 
-335 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
+339 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (98)](#ontario) · [Quebec (68)](#quebec) · [Alberta (59)](#alberta) · [British Columbia (35)](#british-columbia) · [New Brunswick (21)](#new-brunswick) · [Nova Scotia (21)](#nova-scotia) · [Newfoundland and Labrador (13)](#newfoundland-and-labrador) · [Saskatchewan (12)](#saskatchewan) · [Various locations (3)](#various-locations) · [Manitoba (3)](#manitoba) · [Prince Edward Island (1)](#prince-edward-island) · [Yukon (1)](#yukon)
+[Ontario (98)](#ontario) · [Quebec (70)](#quebec) · [Alberta (60)](#alberta) · [British Columbia (36)](#british-columbia) · [New Brunswick (21)](#new-brunswick) · [Nova Scotia (21)](#nova-scotia) · [Newfoundland and Labrador (13)](#newfoundland-and-labrador) · [Saskatchewan (12)](#saskatchewan) · [Various locations (3)](#various-locations) · [Manitoba (3)](#manitoba) · [Prince Edward Island (1)](#prince-edward-island) · [Yukon (1)](#yukon)
 
 ## Ontario
 
@@ -138,8 +138,10 @@
 | [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50853989) | Volts Energies | Laval, QC | ~$55k/yr | 2026-12-02 |
 | [automation engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50853961) | Dominic Quirion | Saint-Georges, QC | ~$70k/yr | 2026-12-02 |
 | [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50850076) | Les Entreprises C. Sauvé Inc. | Coteau-du-Lac, QC | ~$58k/yr | 2026-12-02 |
+| [Engineering Technician](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Laval-QB/Electronic-Technician_REQ32413) | Teledyne | Laval, QC | – | 2026-12-01 |
 | [engineering design and drafting technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50847512) | Théta groupe conseils | Longueuil, QC | ~$97500k/yr | 2026-12-01 |
 | [industrial safety engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50845603) | Groupe Sector Canada Incorporation | Montréal, QC (hybrid) | ~$70k/yr | 2026-12-01 |
+| [Mask Data Preparation Engineer/Professional](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Mask-Data-Preparation-Engineer-Professional_REQ33264-1) | Teledyne | Bromont, QC | – | 2026-11-27 |
 | [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50809267) | SII Canada | Montréal, QC | $75,000.00 to $85,000.00 annually (to be negotiated) | 2026-11-26 |
 | [chief electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50799452) | Consulab Educatech inc. | Québec, QC | $43.00 to $58.00 hourly | 2026-11-25 |
 | [industrial engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50794858) | PCP Aluminium | La Baie, QC | $25.00 hourly | 2026-11-24 |
@@ -184,6 +186,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Supplier Quality Engineer](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Supplier-Quality-Engineer_REQ32950) | Teledyne | Edmonton, AB | – | 2026-12-16 |
 | [geotechnical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50936125) | Englobe Corp. | Calgary, AB | ~$63k/yr | 2026-12-16 |
 | [dams engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50936115) | Englobe Corp. | Calgary, AB | ~$66k/yr | 2026-12-16 |
 | [consulting industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50934916) | PCL Construction | Edmonton, AB | ~$45k/yr | 2026-12-15 |
@@ -254,6 +257,7 @@
 | [structural engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50931134) | Bluerock Engineering Ltd. | Kimberley, BC | ~$100k/yr | 2026-12-14 |
 | [project engineer, construction](https://www.jobbank.gc.ca/jobsearch/jobposting/50903196) | City of Vancouver | Vancouver, BC | ~$103k/yr | 2026-12-11 |
 | [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50903186) | Metro Vancouver | Burnaby, BC | ~$139k/yr | 2026-12-11 |
+| [Principal FPGA Engineer](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Richmond-BC/Principal-FPGA-Engineer_REQ36558-1) | Teledyne | Richmond, BC | – | 2026-12-10 |
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50894962) | Kinitics Automation | Vancouver, BC | ~$90k/yr | 2026-12-10 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50893850) | EllisDon | Surrey, BC | ~$80k/yr | 2026-12-10 |
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50891698) | Kinitics Automation Limited | Vancouver, BC | ~$90k/yr | 2026-12-09 |

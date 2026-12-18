@@ -77,6 +77,10 @@ def parse_place(text: str | None) -> tuple[str | None, str | None]:
     """'Fort Saskatchewan (AB, CAN)', 'Calgary, Alberta, Canada', 'Edmonton, AB' -> (city, 'AB')."""
     if not text:
         return None, None
+    if text.strip().upper() in PROVINCES:  # just a province, such as 'AB'
+        return None, text.strip().upper()
+    text = re.sub(r'^\s*Canada\s*-\s*', '', text)  # 'Canada - Edmonton, AB'
+    text = re.sub(r',\s*QB\b', ', QC', text)  # a common typo for Quebec
     m = re.match(r'\s*CA-([A-Z]{2})-(.+)', text)  # 'CA-AB-Calgary'
     if m and m.group(1) in PROVINCES:
         return m.group(2).strip(), m.group(1)
@@ -251,6 +255,110 @@ def successfactors_details(job: dict) -> dict:
     return out
 
 
+# --- SmartRecruiters (public postings API) --------------------------------
+
+SR_API = 'https://api.smartrecruiters.com/v1/companies'
+
+
+def smartrecruiters_jobs(emp: dict, today: date) -> list[dict]:
+    company = emp['company']
+    jobs, offset = [], 0
+    while True:
+        page = json.loads(_request(f'{SR_API}/{company}/postings?' + urlencode({'limit': 100, 'offset': offset})))
+        posts = page.get('content', [])
+        for p in posts:
+            loc = p.get('location') or {}
+            if (loc.get('country') or '').lower() != 'ca':
+                continue
+            city, prov = parse_place(f"{loc.get('city') or ''}, {loc.get('region') or ''}")
+            jobs.append({
+                'id': f"{emp['slug']}-{p['id']}",
+                'source': emp['name'],
+                'url': f"https://jobs.smartrecruiters.com/{company}/{p['id']}",
+                'api_url': p.get('ref') or f"{SR_API}/{company}/postings/{p['id']}",
+                'title': p.get('name', ''),
+                'employer': emp['name'],
+                'city': city or loc.get('city'),
+                'province': prov,
+                'posted': (p.get('releasedDate') or '')[:10] or None,
+                'work_location': 'remote' if loc.get('remote') else 'hybrid' if loc.get('hybrid') else None,
+            })
+        offset += len(posts)
+        if not posts or offset >= page.get('totalFound', 0):
+            break
+    return jobs
+
+
+def smartrecruiters_details(job: dict) -> dict:
+    info = json.loads(_request(job['api_url']))
+    sections = ((info.get('jobAd') or {}).get('sections') or {})
+    desc = _text(' '.join((sections.get(k) or {}).get('text', '') for k in
+                          ('jobDescription', 'qualifications', 'additionalInformation')))
+    out = {'description': desc, 'employment_terms': (info.get('typeOfEmployment') or {}).get('label')}
+    out.update(salary_from_text(desc))
+    return out
+
+
+# --- XML job feeds published for job boards (Indeed format) ---------------
+
+_FEEDS: dict[str, list[dict]] = {}
+
+
+def _feed(url: str) -> list[dict]:
+    if url not in _FEEDS:
+        xml = _request(url)
+        items = []
+        for block in re.findall(r'<job>(.*?)</job>', xml, re.S):
+            def tag(name, block=block):
+                m = re.search(rf'<{name}>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</{name}>', block, re.S)
+                return m.group(1).strip() if m else ''
+            items.append({k: tag(k) for k in ('referencenumber', 'title', 'company', 'url', 'date', 'city',
+                                               'state', 'country', 'jobtype', 'description')})
+        _FEEDS[url] = items
+    return _FEEDS[url]
+
+
+def xmlfeed_jobs(emp: dict, today: date) -> list[dict]:
+    jobs = []
+    for item in _feed(emp['url']):
+        if item['country'] and item['country'].upper() not in ('CA', 'CANADA'):
+            continue
+        desc = _text(item['description'])
+        place = ', '.join(x for x in (item['city'], item['state']) if x)
+        city, prov = parse_place(place)
+        if not city:  # feeds often put the real place in the text ("Location: Edmonton or Calgary")
+            where = re.search(r'Location:\s*([^\n.]{2,60})', desc)
+            if where:
+                city = where.group(1).strip()
+        jobs.append({
+            'id': f"{emp['slug']}-{item['referencenumber'] or item['url'].rsplit('/', 1)[-1]}",
+            'source': emp['name'],
+            'url': item['url'],
+            'api_url': emp['url'],
+            'title': _text(item['title']),
+            'employer': item['company'] or emp['name'],
+            'city': city,
+            'province': prov or emp.get('province'),
+            'posted': item['date'][:10] or None,
+        })
+    return jobs
+
+
+def xmlfeed_details(job: dict) -> dict:
+    ref = job['id'].split('-', 1)[1] if '-' in job['id'] else ''
+    for item in _feed(job['api_url']):
+        if item['referencenumber'] == ref or item['url'] == job['url']:
+            desc = _text(item['description'])
+            model = re.search(r'Work (?:Model|Location|Arrangement)\s*:\s*([^\n]+)', desc, re.I)
+            out = {'description': desc, 'employment_terms': item['jobtype'] or None,
+                   'work_location': _remote(model.group(1)) if model else None}
+            out.update(salary_from_text(desc))
+            return out
+    err = OSError('posting no longer in the feed')
+    err.code = 410
+    raise err
+
+
 # --- Salary from free text ------------------------------------------------
 
 _MONEY = r'\$\s?([\d,]+(?:\.\d+)?)\s*[kK]?'
@@ -278,4 +386,6 @@ def salary_from_text(text: str) -> dict:
 SYSTEMS = {
     'workday': (workday_jobs, workday_details),
     'successfactors': (successfactors_jobs, successfactors_details),
+    'smartrecruiters': (smartrecruiters_jobs, smartrecruiters_details),
+    'xmlfeed': (xmlfeed_jobs, xmlfeed_details),
 }

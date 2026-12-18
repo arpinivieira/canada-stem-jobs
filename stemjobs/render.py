@@ -2,11 +2,12 @@
 from __future__ import annotations
 
 import re
+import tomllib
 from collections import Counter
 from datetime import date
 
 from .classify import PROVINCES
-from .config import ROOT, fields
+from .config import CONFIG, ROOT, fields
 
 README = ROOT / 'README.md'
 JOBS_DIR = ROOT / 'jobs'
@@ -70,11 +71,44 @@ def readme_section(all_fields, jobs: list[dict], today: date) -> str:
     for f in all_fields:
         lines.append(f'| {f.name} | {len(by_field[f.slug])} | [jobs/{f.slug}.md](jobs/{f.slug}.md) |')
     lines += ['', 'By province: ' + ' · '.join(f'{PROVINCES.get(p, "Various locations")} {n}' for p, n in provinces.most_common())]
+    lines += ['', 'In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-research-park.md), '
+              'with links to every company\'s careers page.']
     for f in all_fields:
         lines += ['', f'### {f.name}', ''] + _table(_newest(by_field[f.slug])[:README_ROWS])
         lines += ['', f'[All {len(by_field[f.slug])} {f.name.lower()} jobs →](jobs/{f.slug}.md)']
     lines += ['', END]
     return '\n'.join(lines)
+
+
+def research_park_page(jobs: list[dict], today: date) -> str:
+    """Open jobs at Edmonton Research Park employers, plus every company's careers page."""
+    companies = tomllib.loads((CONFIG / 'research_park.toml').read_text(encoding='utf-8'))['company']
+    mine, seen = [], set()
+    for c in companies:
+        pattern = re.compile(c['match'], re.I)
+        for j in jobs:
+            if j['id'] in seen or not pattern.search(j.get('employer') or ''):
+                continue
+            if c.get('edmonton_only') and (j.get('city') or '').lower() != 'edmonton':
+                continue
+            seen.add(j['id'])
+            mine.append(j)
+    lines = ['# Edmonton Research Park jobs', '',
+             f'Updated {today.isoformat()}. [Back to all fields](../README.md)', '',
+             'The [Edmonton Research Park](https://edmontonresearchpark.com/) in south Edmonton has more than 50 '
+             'science and technology companies. This page lists the open science and engineering jobs this project '
+             'found at them. Most of these companies are small and post jobs only on their own website, so check '
+             'their careers pages below too.', '',
+             f'## Open jobs ({len(mine)})', '']
+    lines += _table(_newest(mine)) if mine else ['None found today. Check the careers pages below.']
+    lines += ['', '## Companies in the park', '', '| Company | Careers page |', '|---|---|']
+    for c in sorted(companies, key=lambda c: c['name'].lower()):
+        careers = f"[Careers]({c['careers']})" if c.get('careers') else f"[Website]({c['website']})"
+        lines.append(f"| [{_cell(c['name'])}]({c['website']}) | {careers} |")
+    lines += ['', 'Company list from the park\'s own '
+              '[directory](https://edmontonresearchpark.com/our-community/companies/). '
+              'To add or fix a company, edit [`config/research_park.toml`](../config/research_park.toml).']
+    return '\n'.join(lines) + '\n'
 
 
 def render_all(jobs: list[dict], today: date) -> None:
@@ -83,6 +117,7 @@ def render_all(jobs: list[dict], today: date) -> None:
     for f in all_fields:
         mine = [j for j in jobs if f.slug in j['fields']]
         (JOBS_DIR / f'{f.slug}.md').write_text(field_page(f, mine, today), encoding='utf-8')
+    (JOBS_DIR / 'edmonton-research-park.md').write_text(research_park_page(jobs, today), encoding='utf-8')
     text = README.read_text(encoding='utf-8') if README.exists() else f'{START}\n{END}\n'
     section = readme_section(all_fields, jobs, today)
     if START in text and END in text:

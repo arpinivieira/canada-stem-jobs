@@ -1,0 +1,199 @@
+# Companies in the Edmonton Research Park, from the park's own directory:
+# https://edmontonresearchpark.com/our-community/companies/
+#
+# jobs/edmonton-research-park.md lists open jobs from these employers, found by
+# matching `match` (a regex) against each job's employer name. Set
+# `edmonton_only = true` for companies with sites elsewhere too.
+# Most small companies post jobs only on their own web page, so the page also
+# links to every company's careers page.
+
+[[company]]
+name = "ABSA (Alberta Boilers Safety Association)"
+website = "https://www.absa.ca/"
+careers = "https://www.absa.ca/jobs/"
+match = '\babsa\b|alberta boilers'
+
+[[company]]
+name = "Alberta Innovates"
+website = "https://albertainnovates.ca/"
+careers = "https://careers.albertainnovates.ca/"
+match = 'alberta innovates'
+
+[[company]]
+name = "Applied Pharmaceutical Innovation (API)"
+website = "https://appliedpharma.ca/"
+careers = "https://appliedpharma.ca/contact/careers/"
+match = 'applied pharmaceutical innovation'
+
+[[company]]
+name = "AQ Materials"
+website = "https://www.aqmaterials.com/"
+careers = "https://www.aqmaterials.com/careers"
+match = '\baq ?materials\b|\baqm\b'
+
+[[company]]
+name = "ASTech"
+website = "https://astech.ca/"
+match = '\bastech\b'
+
+[[company]]
+name = "Bio-Stream"
+website = "https://www.bio-stream.ca/"
+match = 'bio-?stream'
+
+[[company]]
+name = "CFER Technologies"
+website = "https://www.cfertech.com/"
+match = '\bcfer\b'
+
+[[company]]
+name = "Chandos Construction"
+website = "https://www.chandos.com/"
+careers = "https://careers.smartrecruiters.com/Chandos"
+match = 'chandos'
+edmonton_only = true
+
+[[company]]
+name = "Clinisys"
+website = "https://clinisys.ca/"
+careers = "https://clinisys.ca/about-us/careers/"
+match = 'clinisys'
+edmonton_only = true
+
+[[company]]
+name = "Cyanic Automation"
+website = "https://www.cyanicautomation.com/"
+match = 'cyanic'
+
+[[company]]
+name = "Doceo"
+website = "https://doceo.ai/"
+match = '\bdoceo\b'
+
+[[company]]
+name = "EChem ISO"
+website = "https://echem.ca/"
+match = '\bechem\b'
+
+[[company]]
+name = "Effica Health"
+website = "https://www.efficahealth.com/"
+careers = "https://www.efficahealth.com/join"
+match = 'effica'
+
+[[company]]
+name = "Frontech"
+website = "https://www.frontech.ca/"
+careers = "https://www.frontech.ca/careers.php"
+match = 'frontech'
+
+[[company]]
+name = "Graphene Leaders Canada"
+website = "https://grapheneleaderscanada.com/"
+match = 'graphene leaders'
+
+[[company]]
+name = "Headcount"
+website = "https://headcount.com/"
+match = '\bheadcount\b'
+
+[[company]]
+name = "Hermay Labs"
+website = "https://hermaylabs.com/"
+match = 'hermay'
+
+[[company]]
+name = "IM Biotechnologies"
+website = "https://www.imbiotechnologies.com/"
+careers = "https://www.imbiotechnologies.com/careers/"
+match = 'im biotechnologies'
+
+[[company]]
+name = "InnoTech Alberta"
+website = "https://innotechalberta.ca/"
+careers = "https://careers.albertainnovates.ca/"
+match = 'innotech'
+
+[[company]]
+name = "Innovotech"
+website = "https://innovotech.ca/"
+careers = "https://innovotech.ca/company/careers/"
+match = 'innovotech'
+
+[[company]]
+name = "KMT Hepatech"
+website = "https://kmthepatech.com/"
+match = 'hepatech'
+
+[[company]]
+name = "Logican"
+website = "https://www.logican.com/"
+match = 'logican'
+
+[[company]]
+name = "Metabolomic Technologies"
+website = "https://www.mtidx.com/"
+match = 'metabolomic technologies'
+
+[[company]]
+name = "NanoSpeed Diagnostics"
+website = "https://nanospeed.ca/"
+match = 'nanospeed'
+
+[[company]]
+name = "Nanostics"
+website = "https://www.nanosticsdx.com/"
+match = 'nanostics'
+
+[[company]]
+name = "Nova Medical Testing"
+website = "https://novamt.com/"
+match = 'nova medical testing'
+
+[[company]]
+name = "nTwist"
+website = "https://ntwist.com/"
+careers = "https://ntwist.com/careers"
+match = 'ntwist'
+
+[[company]]
+name = "Quantiam Technologies"
+website = "https://www.quantiam.com/"
+careers = "https://www.quantiam.com/careers"
+match = 'quantiam'
+
+[[company]]
+name = "SBI Bioenergy"
+website = "https://www.sbibioenergy.com/"
+careers = "https://www.sbibioenergy.com/about/careers"
+match = 'sbi bio'
+
+[[company]]
+name = "SVChemBioTech"
+website = "https://www.svchembiotech.com/"
+careers = "https://www.svchembiotech.com/careers"
+match = 'svchem'
+
+[[company]]
+name = "Syncrude (Suncor) Research Centre"
+website = "https://www.suncor.com/en-ca/what-we-do/oil-sands/syncrude"
+careers = "https://suncor.wd1.myworkdayjobs.com/Suncor_External"
+match = 'syncrude|suncor'
+edmonton_only = true
+
+[[company]]
+name = "Teledyne MEMS"
+website = "https://www.teledynemems.com/"
+careers = "https://www.teledynemems.com/company/careers/"
+match = 'teledyne|micralyne'
+edmonton_only = true
+
+[[company]]
+name = "Technology Alberta"
+website = "https://technologyalberta.com/"
+match = 'technology alberta'
+
+[[company]]
+name = "UMAY"
+website = "https://umay.rest/"
+match = '\bumay\b'

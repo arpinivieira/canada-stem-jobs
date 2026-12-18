@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "count": 577,
+ "count": 583,
  "fields": {
   "chemistry-materials": "Chemistry & materials",
   "life-sciences": "Life sciences & biotech",
@@ -26,6 +26,33 @@
    "system": "workday",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
+  },
+  {
+   "id": "teledyne-REQ32950",
+   "source": "Teledyne",
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Supplier-Quality-Engineer_REQ32950",
+   "api_url": "https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/job/Canada---Edmonton-AB/Supplier-Quality-Engineer_REQ32950",
+   "title": "Supplier Quality Engineer",
+   "employer": "Teledyne",
+   "city": "Edmonton",
+   "province": "AB",
+   "posted": "2026-12-16",
+   "fields": [
+    "engineering"
+   ],
+   "system": "workday",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "employment_terms": "Full time",
+   "description": "Be visionary \n Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. ​ \n We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins.\n Job Description \n Join Teledyne as a Supplier Quality Engineer – Edmonton ! \n From space to healthcare, your work will power innovation everywhere ! \n At Teledyne MEMS, we’re shaping the future of microelectromechanical systems that power everything from biomedical breakthroughs to space exploration and AI innovation. As part of Teledyne Technologies—a global leader in enabling technologies for industrial growth markets—we combine precision engineering with cutting-edge science to deliver solutions that matter. If you’re curious, adaptable, and ready to work on technology that impacts the world, this role is for you.\n The Supplier Quality Engineer (SQE) is responsible for ensuring that all purchased materials and components meet quality standards and regulatory requirements. This role works closely with suppliers to drive continuous improvement, resolve quality issues, and maintain compliance with company specifications.\n What you will do: \n Supplier Quality Management - Develop and maintain supplier quality standards and ensure compliance with company requirements.\n Audits & Assessments - Conduct supplier audits and evaluations to verify adherence to quality systems and regulatory standards.\n Issue Resolution- Investigate and resolve supplier-related quality issues, including root cause analysis and corrective actions.\n Continuous Improvement- Collaborate with suppliers to implement process improvements and reduce defects.\n Documentation & Reporting- Maintain accurate records of supplier performance, audits, and corrective actions.\n Cross-Functional Collaboration- Work with procurement, engineering, and production teams to align quality requirements and resolve issues.\n New Supplier Qualification - Support onboarding and qualification of new suppliers, including capability assessments.\n Metrics & Monitoring - Track and report supplier quality metrics (e.g., defect rates, on-time delivery, audit scores).\n Travel required - 50%\n What you need : \n Bachelor’s Degree in Engineering, Quality, Supply Chain or related field.\n 5+ years of experience in supplier quality or manufacturing quality engineering.\n Knowledge of quality standards (ISO 9001, AS9100, etc.) and regulatory requirements.\n Strong analytical and problem-solving skills.\n Proficiency in quality tools (FMEA, PPAP, SPC, Root Cause Analysis).\n Excellent communication and negotiation skills.\n What we offer \n Work on technologies that impact space, healthcare, and AI.\n Collaborative, inclusive team environment.\n Opportunities for growth and skill development.\n Competitive compensation and benefits.\n Global company with local impact.\n Stability and innovation in one workplace.\n Teledyne and all of our employees are committed to conducting business with the highest ethical standards. We require all employees to comply with all applicable laws, regulations, rules and regulatory orders. Our reputation for honesty, integrity and high ethics is as important to us as our reputation for making innovative sensing solutions. \n . ​",
+   "skills": [
+    "ISO 17025 / 9001",
+    "SOPs & documentation",
+    "Root cause / CAPA",
+    "Six Sigma / lean",
+    "Research & experimental design"
+   ],
+   "annual_salary_min": null
   },
   {
    "id": "suncor-R0019038",
@@ -3822,6 +3849,30 @@
    "annual_salary_min": null
   },
   {
+   "id": "teledyne-REQ36558-1",
+   "source": "Teledyne",
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Richmond-BC/Principal-FPGA-Engineer_REQ36558-1",
+   "api_url": "https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/job/Canada---Richmond-BC/Principal-FPGA-Engineer_REQ36558-1",
+   "title": "Principal FPGA Engineer",
+   "employer": "Teledyne",
+   "city": "Richmond",
+   "province": "BC",
+   "posted": "2026-12-10",
+   "fields": [
+    "engineering"
+   ],
+   "system": "workday",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "employment_terms": "Full time",
+   "description": "Be visionary \n Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. ​ \n We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins.\n Job Description \n Principal FPGA Engineer – Advanced Industrial Imaging Systems\n Join a Teledyne Vision Solutions engineering team focused on high-performance industrial camera technology. In this role, you will shape the FPGA architecture strategy behind next-generation imaging products, balancing performance, cost, reliability, and scalability.\n If you enjoy leading technical direction, mentoring engineers, and solving complex digital design challenges, this is an opportunity to influence products from concept through production while collaborating with FPGA, firmware, hardware, and product teams across multiple sites.\n What you’ll do\n Define FPGA architecture strategy across industrial camera platforms.\n Lead and mentor a team of FPGA designers, providing technical guidance and coaching.\n Establish RTL standards, design methodologies, and reusable IP practices.\n Drive FPGA security features including bitstream protection and secure update support.\n Select FPGA devices and manage resource budgets to optimize cost, power, and longevity.\n Serve as the final technical authority for FPGA architecture decisions and firmware integration.\n Conduct design reviews covering RTL, schematics, pin assignments, memory maps, and interfaces.\n Lead FPGA build, release, automation, and regression infrastructure.\n Collaborate with product, manufacturing, supply chain, and engineering teams across sites.\n Evaluate emerging FPGA technologies, tools, and design approaches.\n What you need\n Required: Strong technical leadership, mentoring, and cross-functional collaboration skills.\n Required: Extensive FPGA development experience using VHDL and/or Verilog/System Verilog.\n Required: Expertise in simulation, synthesis, timing closure, CDC analysis, constraints, and verification.\n Required: Experience with AMD/Xilinx, Intel/Altera, or Microchip FPGA platforms and toolchains.\n Required: Proven FPGA/firmware integration experience including processors, memory controllers, and register maps.\n Required: Hands-on hardware bring-up and lab debugging experience.\n Required: Bachelor’s degree in Electrical Engineering or Computer Engineering.\n Advantage: Advanced degree and experience in machine vision, imaging, camera systems, or high-speed digital design.\n What we offer\n Opportunity to influence the architecture of advanced imaging products.\n Deep technical challenges spanning FPGA, firmware, and hardware.\n Collaboration across a global engineering community.\n A culture of knowledge sharing and technical excellence.\n Exposure to emerging FPGA technologies and design methodologies.\n Long-term engineering impact within Teledyne Technologies.\n What happens next \n Applications are reviewed by the recruiting and hiring team, followed by a recruiter conversation and interviews with technical and business stakeholders. Timelines may vary.\n Teledyne is an equal opportunity employer committed to building innovative technology through collaboration, integrity, and technical excellence. \n Salary Range: \n$114,200.00-$152,300.000 \n The anticipated salary range listed for this role is only an estimate. Actual compensation for successful candidates is carefully determined based on several factors including, but not limited to, location, local regulations (such as minimum wage), education/training, work experience, key skills, and type of position.\n Teledyne and all of our employees are committed to conducting business with the highest ethical standards. We require all employees to comply with all applicable laws, regulations, rules and regulatory orders. Our reputation for honesty, integrity and high ethics is as important to us as our reputation for making innovative sensing solutions.",
+   "skills": [
+    "Research & experimental design",
+    "Teaching & training"
+   ],
+   "annual_salary_min": null
+  },
+  {
    "id": "jobbank-50930776",
    "source": "Job Bank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50930776",
@@ -4711,6 +4762,29 @@
     "Professional designation"
    ],
    "annual_salary_min": 10000
+  },
+  {
+   "id": "teledyne-REQ38394",
+   "source": "Teledyne",
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-Metrologie_REQ38394",
+   "api_url": "https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/job/Canada---Bromont-QC-TDY/Technologue-Metrologie_REQ38394",
+   "title": "Technologue Metrologie",
+   "employer": "Teledyne",
+   "city": "Bromont",
+   "province": "QC",
+   "posted": "2026-12-09",
+   "fields": [
+    "physics-lab-qc"
+   ],
+   "system": "workday",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "employment_terms": "Full time",
+   "description": "Be visionary \n Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. ​ \n We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins.\n Job Description \n Joignez-vous à l’équipe photochimie de Teledyne et mettez votre expertise technique au cœur de nos activités de métrologie. Vous contribuerez directement à la qualité de nos produits tout en participant au développement de nouvelles recettes et à l’intégration de nouveaux équipements. =\n Si vous aimez comprendre, mesurer, optimiser et collaborer avec différentes équipes, ce rôle vous permettra d’avoir un impact concret au quotidien.\n Ce que vous ferez\n Assurer le soutien des lots en métrologie et contribuer à la qualité des produits.\n Créer et optimiser des programmes de mesure sur différents équipements, notamment F40, CD-SEM et ACV4.\n Maintenir à jour les études GAGE R&R.\n Effectuer et assurer le suivi des étalonnages des équipements de métrologie.\n Participer au développement de nouvelles recettes de mesure.\n Contribuer à l’intégration de nouveaux équipements.\n Collaborer étroitement avec l’équipe photochimie et les autres groupes.\n Ce qu’il vous faut\n Requis : DEC ou expérience pertinente dans le domaine des semiconducteurs.\n Requis : Bonne compréhension du contrôle statistique des procédés.\n Requis : Autonomie, débrouillardise et sens de l’initiative.\n Requis : Bon sens de l’organisation.\n Requis : Capacité à travailler efficacement en équipe et à collaborer avec différents groupes. \n Le poste convient à une personne à l’aise dans un environnement de travail dynamique, lui permettant d’alterner entre le travail à l’ordinateur, la position assise ou debout et les déplacements. Une bonne capacité à organiser son travail, à gérer plusieurs dossiers simultanément, à établir ses priorités et à s’adapter aux besoins évolutifs des fonctions est également requise.\n Ce que nous offrons\n Un environnement technologique stimulant.\n Un rôle concret au cœur des activités de métrologie.\n Des occasions de contribuer à l’intégration de nouveaux équipements et méthodes.\n Une collaboration avec des équipes techniques multidisciplinaires. \n Et ensuite?\n Après l’analyse de votre candidature, les profils retenus pourront être contactés pour un premier échange avec le recrutement, suivi d’entrevues avec l’équipe. Les délais peuvent varier selon le processus.\n Afin de se conformer aux règles de sécurité exigées, une vérification de la citoyenneté sera effectuée. \n Teledyne and all of our employees are committed to conducting business with the highest ethical standards. We require all employees to comply with all applicable laws, regulations, rules and regulatory orders. Our reputation for honesty, integrity and high ethics is as important to us as our reputation for making innovative sensing solutions. \n . ​",
+   "skills": [
+    "Research & experimental design"
+   ],
+   "annual_salary_min": null
   },
   {
    "id": "jobbank-50935169",
@@ -8692,6 +8766,32 @@
    "annual_salary_min": null
   },
   {
+   "id": "teledyne-REQ32413",
+   "source": "Teledyne",
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Laval-QB/Electronic-Technician_REQ32413",
+   "api_url": "https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/job/Canada---Laval-QB/Electronic-Technician_REQ32413",
+   "title": "Engineering Technician",
+   "employer": "Teledyne",
+   "city": "Laval",
+   "province": "QC",
+   "posted": "2026-12-01",
+   "fields": [
+    "engineering"
+   ],
+   "system": "workday",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "employment_terms": "Full time",
+   "description": "Be visionary \n Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. ​ \n We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins.\n Job Description \n Technicien(ne) en ingénierie – Systèmes radar | Engineering Technician – Radar Systems\n Joignez-vous à Teledyne FLIR, une division de Teledyne Technologies spécialisée dans les technologies avancées de détection et d’imagerie. Vous travaillerez directement avec des ingénieurs en matériel, RF et systèmes pour transformer des concepts et des schémas en systèmes radar fonctionnels, du prototype jusqu’aux essais sur le terrain.\n Join Teledyne FLIR, part of Teledyne Technologies, serving advanced sensing and imaging markets. You’ll work hands-on with hardware, RF, and systems engineers to turn engineering concepts and schematics into working radar systems, from prototype development through field testing. If you enjoy building, testing, troubleshooting, and improving real hardware, this role puts you close to the engineering.\n Ce que vous ferez | What you’ll do\n Monter des bancs d’essai et réaliser des essais radar en laboratoire, en chambre d’essai et à l’extérieur.\n Soutenir le prototypage, l’intégration, la caractérisation et le dépannage de systèmes radar.\n Fabriquer et modifier des gabarits, des faisceaux de câbles, des câbles et des assemblages électroniques.\n Produire et mettre à jour des dessins CAO, des schémas de câblage, des nomenclatures et la documentation technique.\n Maintenir les bibliothèques de composants et soutenir le contrôle des configurations.\n Effectuer des réparations, des reprises et des mesures sur des composants et assemblages électroniques.\n Diagnostiquer les problèmes matériels à l’aide de schémas, de documentation technique et d’équipement de test.\n Build test setups and conduct radar testing in lab, chamber, and outdoor environments.\n Support prototyping, integration, characterization, and troubleshooting of radar systems.\n Build and modify jigs, wiring harnesses, cables, and electronic assemblies.\n Produce and maintain CAD drawings, wiring diagrams, BOMs, and technical documentation.\n Maintain component libraries and support configuration control.\n Perform electronic repair, rework, and measurement.\n Diagnose hardware issues using schematics, technical documentation, and test equipment.\n Profil recherché | What you need\n Requis | Required: Excellentes compétences en dépannage, résolution de problèmes et grande rigueur. | Strong troubleshooting, problem-solving, and attention to detail.\n Requis | Required: Expérience pratique en électronique, RF, assemblage électronique et composants à pas fin/CMS. | Hands-on experience with electronics, RF, electronic assemblies, and fine-pitch/SMT components.\n Requis | Required: Au moins 3 ans d’expérience dans un rôle de technicien(ne) en ingénierie, en électronique ou dans un domaine technique connexe. | 3+ years of experience in an engineering technician, electronics technician, or related technical role.\n Requis | Required: Expérience dans la construction, l’intégration et l’essai de systèmes, de prototypes ou d’assemblages électroniques. | Experience building, integrating, and testing systems, prototypes, or electronic assemblies.\n Requis | Required: Expérience avec les outils de CAO et Microsoft Office. | Experience with CAD tools and Microsoft Office.\n Requis | Required: DEC en électronique, technologie du génie électrique ou formation collégiale équivalente. | College diploma in electronics, electrical engineering technology, or equivalent.\n Requis | Required: Bilinguisme français/anglais. | Bilingual French/English.\n Atout | Advantage: Connaissance de SAP et expérience dans un environnement d’ingénierie dynamique où les priorités évoluent rapidement. | Familiarity with SAP and experience in a fast-paced engineering environment with changing priorities.\n Ce que nous offrons | What we offer\n La possibilité de contribuer concrètement à des programmes radar essentiels à la mission. | Contribute directly to mission-critical radar programs.\n Une participation pratique au développement, du prototype jusqu’aux essais terrain. | Hands-on involvement from prototype development through field testing.\n Une collaboration étroite avec des spécialistes en matériel, RF et systèmes. | Close collaboration with hardware, RF, and systems specialists.\n La profondeur technique, la stabilité et les possibilités d’une organisation mondiale. | Technical depth, stability, and opportunities within a global organization.\n Prochaines étapes | What happens next\n Analyse des candidatures → présélection par un recruteur → entrevues. Les délais peuvent varier.\n Application review → recruiter screen → interviews. Timelines may vary.\n L’admissibilité au Programme des marchandises contrôlées du Canada et la conformité aux réglementations américaines applicables en matière d’exportation sont requises, de même qu’une autorisation légale de travailler au Canada. | Eligibility for the Canadian Controlled Goods Program and compliance with applicable U.S. export regulations are required, along with legal authorization to work in Canada. \n Teledyne and all of our employees are committed to conducting business with the highest ethical standards. We require all employees to comply with all applicable laws, regulations, rules and regulatory orders. Our reputation for honesty, integrity and high ethics is as important to us as our reputation for making innovative sensing solutions. \n . ​",
+   "skills": [
+    "CAD",
+    "SOPs & documentation",
+    "Research & experimental design",
+    "Instrument maintenance"
+   ],
+   "annual_salary_min": null
+  },
+  {
    "id": "jobbank-50920296",
    "source": "Job Bank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50920296",
@@ -9746,6 +9846,30 @@
    ],
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
+  },
+  {
+   "id": "teledyne-REQ33264-1",
+   "source": "Teledyne",
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Mask-Data-Preparation-Engineer-Professional_REQ33264-1",
+   "api_url": "https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/job/Canada---Bromont-QC-TDY/Mask-Data-Preparation-Engineer-Professional_REQ33264-1",
+   "title": "Mask Data Preparation Engineer/Professional",
+   "employer": "Teledyne",
+   "city": "Bromont",
+   "province": "QC",
+   "posted": "2026-11-27",
+   "fields": [
+    "engineering"
+   ],
+   "system": "workday",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "employment_terms": "Full time",
+   "description": "Be visionary \n Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. ​ \n We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins.\n Job Description \n Transformez des designs en technologies réelles\n Ce que vous ferez\n Transformer les fichiers de conception en données prêtes pour la fabrication des photomasques\n Préparer et assembler les layouts de masques et de tranches\n Appliquer les ajustements de procédés et valider la qualité des données\n Définir et valider les spécifications et stratégies de vérification des masques\n Intégrer les structures d’alignement, de test et de métrologie\n Collaborer étroitement avec les équipes de conception, lithographie et fabrication\n Travailler avec des fournisseurs externes et, à l’occasion, des clients\n Automatiser et améliorer les flux de préparation des données\n Maintenir et qualifier les outils logiciels spécialisés\n Ce que vous apportez\n Solides compétences en layout et préparation de données (requis) \n Bonne compréhension des contraintes de lithographie et de fabrication (requis) \n Expérience en programmation ou scripts (Linux / Windows) (requis) \n Excellentes aptitudes en communication et collaboration (requis) \n Expérience en microélectronique ou semi‑conducteurs (atout) \n Expérience en interaction client (atout) \n Diplôme universitaire en ingénierie ou sciences physiques (requis) \n Membre de l’OIQ (atout) \n Le poste convient à une personne à l’aise dans un environnement de travail dynamique, lui permettant d’alterner entre le travail à l’ordinateur, la position assise ou debout et les déplacements. Une bonne capacité à organiser son travail, à gérer plusieurs dossiers simultanément, à établir ses priorités et à s’adapter aux besoins évolutifs des fonctions est également requise.\n Ce que nous offrons\n Une gamme d'avantages sociaux complète incluant la contribution de l'employeur au régime de retraite\n Des projets technologiques de calibre mondial\n Un employeur stable, axé sur le long terme\n Des infrastructures de R&D et de fabrication de pointe à Bromont\n Un environnement multidisciplinaire et collaboratif\n Une rémunération et des avantages concurrentiels\n Une culture d’innovation, de respect et d’amélioration continue\n En plus de la vérification de citoyenneté, ce poste requiert l’admissibilité à une enquête de sécurité et l’accès à des marchandises contrôlées. \n Where Chip Designs Become Reality\n What you’ll do\n Turn chip design files into data ready for photomask manufacturing\n Prepare and assemble mask and wafer layouts used in production\n Apply process adjustments and verify data quality before release\n Define and validate mask specifications and verification strategies\n Integrate alignment, test, and measurement structures into layouts\n Work closely with design, lithography, process, and manufacturing teams\n Collaborate with external mask suppliers and, at times, customers\n Automate and improve data preparation workflows\n Maintain and qualify specialized software tools\n What you need\n Strong layout and data‑preparation skills (required) \n Ability to understand lithography and manufacturing constraints (required) \n Programming or scripting experience in a Linux/Windows environment (required) \n Clear communication and collaboration skills (required) \n Experience in semiconductor or micro‑electronics environments (advantage) \n Customer interaction experience (advantage) \n University degree in engineering or physical sciences (required) \n Membership in the Ordre des ingénieurs du Québec (advantage) \n What we offer\n Competitive compensation and benefits including employer participation to the RRSP\n Work on world‑class semiconductor and imaging technologies\n A stable, long‑term employer with global reach\n Access to advanced manufacturing and R&D infrastructure in Bromont\n Collaboration with multidisciplinary experts\n A culture focused on innovation, respect, and continuous improvement\n In addition of citizenship verification, this role requires eligibility for security clearance and access to controlled goods under applicable regulations. \n #MEMS\n Teledyne and all of our employees are committed to conducting business with the highest ethical standards. We require all employees to comply with all applicable laws, regulations, rules and regulatory orders. Our reputation for honesty, integrity and high ethics is as important to us as our reputation for making innovative sensing solutions. \n . ​",
+   "skills": [
+    "Six Sigma / lean",
+    "Research & experimental design"
+   ],
+   "annual_salary_min": null
   },
   {
    "id": "suncor-R0018785",
@@ -13554,6 +13678,28 @@
    ],
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
+  },
+  {
+   "id": "chandos-744000150782650",
+   "source": "Chandos Construction",
+   "url": "https://jobs.smartrecruiters.com/Chandos/744000150782650",
+   "api_url": "https://api.smartrecruiters.com/v1/companies/Chandos/postings/744000150782650",
+   "title": "Project Director | Nuclear, Industrial",
+   "employer": "Chandos Construction",
+   "city": "Ottawa",
+   "province": "ON",
+   "posted": "2026-09-21",
+   "work_location": null,
+   "fields": [
+    "physics-lab-qc"
+   ],
+   "system": "smartrecruiters",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "employment_terms": "Full-time",
+   "description": "Location : Relocation to Upper Ottawa Valley\n Work Model : A visible, hands-on presence on site is essential. This role requires a leader who is prepared to be where decisions are made, constraints are removed, and progress is driven.\n Only applicants who meet all minimum qualifications will be considered. \n The Opportunity \n A leadership role where execution discipline, ownership, and team performance define success.\n Chandos is seeking a Senior Project Director to lead major scope. This role is suited to a general contractor  leader who drives predictable, disciplined delivery on complex, high-stakes projects and is most effective close to the work.\n Role Overview \n The Senior Project Director is accountable for driving consistent, predictable outcomes across scope, schedule, cost, quality, procurement, and risk.\n You will lead through others, setting the tone for execution, building clarity in complex environments, and creating the conditions for high performance across the team. This includes establishing strong delivery rhythms, ensuring alignment across stakeholders, and maintaining control as project conditions evolve.\n What You’ll Own \n End-to-end delivery across schedule, cost, quality, and risk\n Subtrade strategy, contracts, and commercial performance\n Clear execution rhythm: planning, tracking, and accountability\n A high-performing team with strong alignment and follow-through\n Trusted stakeholder relationships built on transparency and results\n Minimum Qualifications (Non Negotiable) \n Experience delivering nuclear projects or similarly industrial regulated environments\n 10+ years in industrial construction with senior leadership responsibility\n Proven track record on $500M+ projects from a general contractor perspective, including operating at a Project Director or equivalent level of accountability\n This role is intended for individuals already operating at a project director level, not those seeking their first opportunity at this scope\n Strong commercial acumen (contracts, risk, forecasting, margin)\n Degree in Construction, Engineering, or equivalent experience\n What Sets You Apart \n You have delivered large projects where control and predictability were imperatives\n You build teams that perform better because you’re there\n You bring clarity to complex environments and make decisions that hold\n You surface issues early with solutions, not noise\n You are comfortable being visible, accountable, and on site when it matters\n Chandos is an equal opportunity employer and we are committed to a diverse, equitable, and inclusive culture and this includes our recruitment and hiring process. \n We recognize that our differences are our greatest strengths. We uncover talent. We nurture talent. And then we give people the tools they need to use their talent to create a positive impact.\n We are 100% employee owned . Every person who works for Chandos can become an owner. There is only  one class  of units at Chandos, because we believe everyone should be  treated equal . We talk about being an  entrepreneurial-minded  organization and you can be sure we mean it!\n Competitive wages \n Well rounded employer paid benefits program  including health, dental, vision care and employee assistance program\n RRSP matching program  to aid and prepare employees for long-term financial security\n Educational assistance  for employees who wish to pursue job-performance enhancing education\n Recognition and annual salary reviews program \n Leadership conferences  that allow employees to connect and collaborate\n Regular company-wide engagement  opportunities\n Vacancy Status \n We are actively recruiting for this position.\n AI Disclosure Statement: Chandos is committed to transparent recruitment. Our internal team does not use artificial intelligence (AI) to screen, assess, or select applicants, although we do use AI tools for administrative interview transcription and AI tools may be integrated or embedded in third-party platforms and software. Some of Chandos' external staffing partners may use AI to screen, assess, or select candidates during their initial workflows. All final hiring decisions at Chandos are made personally by our hiring team.\n Compensation Transparency \n Expected salary band for this role is (depending on experience):  $175,000 to 225,000+. \n The base salary range for this role is listed above and may vary based on your experience. This position also includes a competitive bonus program. Throughout the interview process, we’ll discuss your background to determine the best alignment for your experience level.",
+   "skills": [],
+   "annual_salary_min": null
   }
  ]
 }

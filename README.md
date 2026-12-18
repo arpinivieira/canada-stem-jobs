@@ -16,18 +16,20 @@ Each job links to the original posting, so apply there. Check the details first:
 
 <!-- JOBS:START -->
 
-**577 open postings** · updated 2026-12-17
+**583 open postings** · updated 2026-12-17
 
 | Field | Open jobs | Full list |
 | --- | --- | --- |
 | Chemistry & materials | 28 | [jobs/chemistry-materials.md](jobs/chemistry-materials.md) |
 | Life sciences & biotech | 68 | [jobs/life-sciences.md](jobs/life-sciences.md) |
 | Environmental & earth sciences | 75 | [jobs/environmental-earth.md](jobs/environmental-earth.md) |
-| Engineering (non-software) | 335 | [jobs/engineering.md](jobs/engineering.md) |
-| Physics, lab & quality | 131 | [jobs/physics-lab-qc.md](jobs/physics-lab-qc.md) |
+| Engineering (non-software) | 339 | [jobs/engineering.md](jobs/engineering.md) |
+| Physics, lab & quality | 133 | [jobs/physics-lab-qc.md](jobs/physics-lab-qc.md) |
 | Science data & research | 29 | [jobs/data-research.md](jobs/data-research.md) |
 
-By province: Ontario 161 · Quebec 104 · Alberta 86 · British Columbia 53 · New Brunswick 48 · Saskatchewan 41 · Newfoundland and Labrador 33 · Nova Scotia 27 · Various locations 11 · Manitoba 10 · Prince Edward Island 2 · Yukon 1
+By province: Ontario 162 · Quebec 107 · Alberta 87 · British Columbia 54 · New Brunswick 48 · Saskatchewan 41 · Newfoundland and Labrador 33 · Nova Scotia 27 · Various locations 11 · Manitoba 10 · Prince Edward Island 2 · Yukon 1
+
+In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-research-park.md), with links to every company's careers page.
 
 ### Chemistry & materials
 
@@ -99,6 +101,7 @@ By province: Ontario 161 · Quebec 104 · Alberta 86 · British Columbia 53 · N
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Supplier Quality Engineer](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Supplier-Quality-Engineer_REQ32950) | Teledyne | Edmonton, AB | – | 2026-12-16 |
 | [Sr Reliability Engineer](https://suncor.wd1.myworkdayjobs.com/Suncor_External/job/Sarnia-ON-CAN/Sr-Reliability-Engineer_R0019038) | Suncor | Sarnia, ON | – | 2026-12-16 |
 | [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50936127) | Englobe Corp. | Greater Sudbury, ON | ~$66k/yr | 2026-12-16 |
 | [geotechnical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50936125) | Englobe Corp. | Calgary, AB | ~$63k/yr | 2026-12-16 |
@@ -113,9 +116,8 @@ By province: Ontario 161 · Quebec 104 · Alberta 86 · British Columbia 53 · N
 | [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50934501) | TULLOCH | Sault Ste. Marie, ON | ~$62k/yr | 2026-12-15 |
 | [chief process engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50933961) | Egar Tool & Die | Milton, ON | ~$108k/yr | 2026-12-15 |
 | [procurement engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50933290) | Khrome Produit-Transport | Drummondville, QC | ~$75k/yr | 2026-12-15 |
-| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50933256) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | 2026-12-15 |
 
-[All 335 engineering (non-software) jobs →](jobs/engineering.md)
+[All 339 engineering (non-software) jobs →](jobs/engineering.md)
 
 ### Physics, lab & quality
 
@@ -137,7 +139,7 @@ By province: Ontario 161 · Quebec 104 · Alberta 86 · British Columbia 53 · N
 | [quality assurance technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50925199) | Celestra Health Systems | Kanata, ON | ~$73k/yr | 2026-12-14 |
 | [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50921658) | NL Health Services | Grand Falls-Windsor, NL | ~$63k/yr | 2026-12-14 |
 
-[All 131 physics, lab & quality jobs →](jobs/physics-lab-qc.md)
+[All 133 physics, lab & quality jobs →](jobs/physics-lab-qc.md)
 
 ### Science data & research
 
