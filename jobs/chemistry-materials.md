@@ -1,8 +1,23 @@
 # Chemistry & materials jobs in Canada
 
-28 open postings, updated 2026-12-17. Grouped by province, newest first. [Back to all fields](../README.md)
+30 open postings, updated 2026-12-18. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (8)](#ontario) · [Quebec (8)](#quebec) · [Alberta (5)](#alberta) · [British Columbia (4)](#british-columbia) · [Manitoba (2)](#manitoba) · [Nova Scotia (1)](#nova-scotia)
+[Quebec (10)](#quebec) · [Ontario (7)](#ontario) · [Alberta (5)](#alberta) · [British Columbia (5)](#british-columbia) · [Manitoba (3)](#manitoba)
+
+## Quebec
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [quality control chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943765) | Laboratoire Expert Inc | Rouyn-Noranda, QC | ~$70k/yr | 2026-12-17 |
+| [chemistry researcher](https://www.jobbank.gc.ca/jobsearch/jobposting/50943107) | NuChem Sciences Inc. | Lévis, QC | ~$55k/yr | 2026-12-17 |
+| [chemical technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942704) | Laboratoires KABS Inc. | Saint-Hubert, QC | ~$43k/yr | 2026-12-17 |
+| [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50865774) | Mosaic Flavors - Saveurs Mosaique | Dollard-des-Ormeaux, QC | ~$60k/yr | 2026-12-04 |
+| [chemical coating engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50864582) | LORCHEM INTERNATIONAL INC. | Vaudreuil-Dorion, QC | ~$67k/yr | 2026-12-04 |
+| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50845319) | EUROFINS ENVIRONEX | Québec, QC (on the road) | ~$58k/yr | 2026-12-01 |
+| [chemical technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841569) | LABORATOIRES KABS INC. | Saint-Hubert, QC | ~$42k/yr | 2026-11-30 |
+| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50753246) | Blue Solutions Canada Inc | Boucherville, QC | ~$70k/yr | 2026-11-18 |
+| [biochemistry laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50714791) | Les Pêcheries Marinard | Gaspé, QC | ~$55k/yr | 2026-11-12 |
+| [materials scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50548848) | Nord Quantique | Sherbrooke, QC | ~$114k/yr | 2026-10-21 |
 
 ## Ontario
 
@@ -11,24 +26,10 @@
 | [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50917897) | Mercor | Toronto, ON | ~$127k/yr | 2026-12-13 |
 | [chemical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50879524) | Asahi Refining Canada Limited | Brampton, ON | ~$90k/yr | 2026-12-07 |
 | [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50864972) | Future Transfer Co. Inc. | Tillsonburg, ON | ~$45k/yr | 2026-12-04 |
-| [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50814725) | Future Transfer Co. Inc. | Aylmer, ON | $22.00 to $23.00 hourly | 2026-11-27 |
-| [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50892017) | Canadian Analytical Laboratories | Mississauga, ON | $45,000.00 to $50,000.00 annually | 2026-11-26 |
-| [corrosion engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50803720) | ICE Dragon Corrosion Inc. | Ottawa, ON (hybrid) | $75,000.00 to $100,000.00 annually | 2026-11-25 |
-| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50765278) | Compound Metal Coatings Inc | Mississauga, ON | $37.00 hourly | 2026-11-19 |
-| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50675795) | Durabond Products Limited | Scarborough, ON | $37.00 hourly | 2026-11-06 |
-
-## Quebec
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50865774) | Mosaic Flavors - Saveurs Mosaique | Dollard-des-Ormeaux, QC | ~$60k/yr | 2026-12-04 |
-| [chemical coating engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50864582) | LORCHEM INTERNATIONAL INC. | Vaudreuil-Dorion, QC | ~$67k/yr | 2026-12-04 |
-| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50845319) | EUROFINS ENVIRONEX | Québec, QC (on the road) | ~$58k/yr | 2026-12-01 |
-| [chemical technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841569) | LABORATOIRES KABS INC. | Saint-Hubert, QC | ~$42k/yr | 2026-11-30 |
-| [quality control technician - chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50761065) | Canlak | Daveluyville, QC | $25.00 to $37.00 hourly | 2026-11-19 |
-| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50753246) | Blue Solutions Canada Inc | Boucherville, QC | $36.00 hourly | 2026-11-18 |
-| [biochemistry laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50714791) | Les Pêcheries Marinard | Gaspé, QC | $30.00 hourly | 2026-11-12 |
-| [materials scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50548848) | Nord Quantique | Sherbrooke, QC | $114,500.00 to $135,500.00 annually (to be negotiated) | 2026-10-21 |
+| [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50814725) | Future Transfer Co. Inc. | Aylmer, ON | ~$43k/yr | 2026-11-27 |
+| [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50892017) | Canadian Analytical Laboratories | Mississauga, ON | ~$45k/yr | 2026-11-26 |
+| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50765278) | Compound Metal Coatings Inc | Mississauga, ON | ~$67k/yr | 2026-11-19 |
+| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50675795) | Durabond Products Limited | Scarborough, ON | ~$63k/yr | 2026-11-06 |
 
 ## Alberta
 
@@ -37,27 +38,23 @@
 | [External Corrosion Threat Lead - US East System](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Calgary-Alberta/External-Corrosion-Threat-Lead---US-East-System_JR-11487-1) | TC Energy | Calgary, AB | – | 2026-12-07 |
 | [analytical chemistry technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50879347) | Isobrine Solutions Inc | Edmonton, AB | ~$39k/yr | 2026-12-07 |
 | [laboratory assistant - applied chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50876746) | TC Scientific Inc. | Edmonton, AB | ~$40k/yr | 2026-12-07 |
-| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | $151,748.00 to $234,970.00 annually (to be negotiated) | 2026-10-27 |
-| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50534968) | Alberta Precision Laboratories | Calgary, AB | $151,748.00 to $234,970.00 annually (to be negotiated) | 2026-10-19 |
+| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-27 |
+| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50534968) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-19 |
 
 ## British Columbia
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50947138) | Careers in Ag - Agricultural Manufacturers of Canada | Surrey, BC | ~$78k/yr | 2026-12-17 |
 | [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50922309) | Cloverdale Paint Inc. | Surrey, BC | ~$73k/yr | 2026-12-14 |
 | [analytical chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50897685) | Dr. Ma's Laboratories Inc. | Burnaby, BC | ~$75k/yr | 2026-12-10 |
 | [biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50892629) | University of British Columbia | Vancouver, BC | ~$64k/yr | 2026-12-09 |
-| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50769811) | OM Organics Inc | Invermere, BC | $30.00 hourly | 2026-11-20 |
+| [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50769811) | OM Organics Inc | Invermere, BC | ~$66k/yr | 2026-11-20 |
 
 ## Manitoba
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
-| [metallurgist](https://www.jobbank.gc.ca/jobsearch/jobposting/50786757) | Integra Casting Inc. | Winkler, MB | $17.00 to $40.00 hourly | 2026-11-23 |
-| [metallurgist](https://www.jobbank.gc.ca/jobsearch/jobposting/50712388) | Integra Castings Inc. | Winkler, MB | $17.80 to $40.00 hourly (to be negotiated) | 2026-11-12 |
-
-## Nova Scotia
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [corrosion engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50831924) | ICE Dragon Corrosion Inc. | Halifax, NS (hybrid) | $105,000.00 to $140,000.00 annually | 2026-11-19 |
+| [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50946943) | Careers in Ag - Agricultural Manufacturers of Canada | Winnipeg, MB | ~$50k/yr | 2026-12-17 |
+| [metallurgist](https://www.jobbank.gc.ca/jobsearch/jobposting/50786757) | Integra Casting Inc. | Winkler, MB | ~$33k/yr | 2026-11-23 |
+| [metallurgist](https://www.jobbank.gc.ca/jobsearch/jobposting/50712388) | Integra Castings Inc. | Winkler, MB | ~$37k/yr | 2026-11-12 |
