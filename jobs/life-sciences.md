@@ -1,13 +1,15 @@
 # Life sciences & biotech jobs in Canada
 
-82 open postings, updated 2026-12-18. Grouped by province, newest first. [Back to all fields](../README.md)
+81 open postings, updated 2026-12-19. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Saskatchewan (20)](#saskatchewan) · [New Brunswick (16)](#new-brunswick) · [Newfoundland and Labrador (14)](#newfoundland-and-labrador) · [Ontario (11)](#ontario) · [Alberta (6)](#alberta) · [Quebec (6)](#quebec) · [Various locations (5)](#various-locations) · [British Columbia (3)](#british-columbia) · [Nova Scotia (1)](#nova-scotia)
+[Saskatchewan (20)](#saskatchewan) · [New Brunswick (16)](#new-brunswick) · [Newfoundland and Labrador (15)](#newfoundland-and-labrador) · [Ontario (10)](#ontario) · [Quebec (7)](#quebec) · [Various locations (5)](#various-locations) · [Alberta (4)](#alberta) · [British Columbia (3)](#british-columbia) · [Nova Scotia (1)](#nova-scotia)
 
 ## Saskatchewan
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958780) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-18 |
+| [clinical genetics technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958629) | Saskatchewan Health Authority | Saskatoon, SK | ~$78k/yr | 2026-12-18 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50943594) | Saskatchewan Health Authority | Kamsack, SK | ~$46k/yr | 2026-12-17 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943485) | Saskatchewan Health Authority | Humboldt, SK | ~$75k/yr | 2026-12-17 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50943422) | Saskatchewan Health Authority | Paradise Hill, SK | ~$46k/yr | 2026-12-17 |
@@ -23,8 +25,6 @@
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50915658) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-12 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50915645) | Saskatchewan Health Authority | Moose Jaw, SK | ~$46k/yr | 2026-12-12 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50915613) | Saskatchewan Health Authority | La Ronge, SK | ~$54k/yr | 2026-12-12 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50902159) | Saskatchewan Health Authority | Wolseley, SK | ~$46k/yr | 2026-12-11 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50882802) | Saskatchewan Health Authority | La Loche, SK | ~$54k/yr | 2026-12-08 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943581) | Saskatchewan Health Authority | Meadow Lake, SK | ~$75k/yr | 2026-12-03 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930804) | Saskatchewan Health Authority | Prince Albert, SK | ~$75k/yr | 2026-12-03 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930893) | ST. JOSEPH'S HOSPITAL OF ESTEVAN | Estevan, SK | ~$75k/yr | 2026-11-30 |
@@ -54,6 +54,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50958998) | NL Health Services | Carbonear, NL | ~$63k/yr | 2026-12-18 |
 | [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50921658) | NL Health Services | Grand Falls-Windsor, NL | ~$63k/yr | 2026-12-14 |
 | [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50918454) | NL Health Services | Carbonear, NL | ~$63k/yr | 2026-12-13 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50915507) | NL Health Services | Corner Brook, NL | ~$63k/yr | 2026-12-12 |
@@ -78,23 +79,11 @@
 | [pharmacologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50918051) | Mercor | Toronto, ON | $120.00 to $170.00 daily | 2026-12-13 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50941047) | Rural Road Health Services | Ingersoll, ON | ~$76k/yr | 2026-12-10 |
 | [biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50952501) | Canacre | Markham, ON | ~$110k/yr | 2026-12-08 |
-| [biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50894941) | Canacre | Markham, ON | ~$110k/yr | 2026-12-08 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50877113) | South Bruce Grey Health Centre | Walkerton, ON | ~$76k/yr | 2026-12-07 |
 | [microbiological technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50853524) | BIOAMICUS LABORATORIES INC. | North York, ON | ~$67k/yr | 2026-12-02 |
 | [biomedical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50805892) | PCL Construction | Oakville, ON | ~$60k/yr | 2026-11-25 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50787357) | World Pharmacy | Thornhill, ON (on the road) | ~$277k/yr | 2026-11-23 |
 | [medical laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50770899) | FlowLabs | Windsor, ON | ~$45k/yr | 2026-11-20 |
-
-## Alberta
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [Research Biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942372) | Agriculture and Agri-Food Canada - Science and Technology Branch | Lethbridge, AB | ~$74k/yr | 2026-12-17 |
-| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50932184) | Bowron Environmental Group Ltd. | Calgary, AB | ~$58k/yr | 2026-12-15 |
-| [biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50954773) | Canacre | Calgary, AB | ~$110k/yr | 2026-12-08 |
-| [biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50889815) | Canacre | Calgary, AB | ~$110k/yr | 2026-12-08 |
-| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-27 |
-| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50534968) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-19 |
 
 ## Quebec
 
@@ -104,6 +93,7 @@
 | [biological scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942415) | Charles River Laboratories | Laval, QC | ~$75k/yr | 2026-12-17 |
 | [medical laboratory technologist – core laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50890368) | Biospective Inc. | Montréal, QC | ~$48k/yr | 2026-12-09 |
 | [microbiologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50884481) | Pathogenia Inc. | Dorval, QC | ~$60k/yr | 2026-12-08 |
+| [biological scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856776) | Charles River Laboratories | Senneville, QC (hybrid) | ~$75k/yr | 2026-12-03 |
 | [biochemistry laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50714791) | Les Pêcheries Marinard | Gaspé, QC | ~$55k/yr | 2026-11-12 |
 | [research biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50711422) | Université de Montréal | Montréal, QC (hybrid) | ~$73k/yr | 2026-11-12 |
 
@@ -116,6 +106,15 @@
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50837038) | Horizon Health Network | Various locations | ~$49k/yr | 2026-11-30 |
 | [tissue technologist - medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50790908) | Vitalité Health Network | Various locations | ~$58k/yr | 2026-11-24 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50649240) | Réseau de santé Vitalité | Various locations | ~$69k/yr | 2026-11-03 |
+
+## Alberta
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [Research Biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942372) | Agriculture and Agri-Food Canada - Science and Technology Branch | Lethbridge, AB | ~$74k/yr | 2026-12-17 |
+| [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50932184) | Bowron Environmental Group Ltd. | Calgary, AB | ~$58k/yr | 2026-12-15 |
+| [biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50954773) | Canacre | Calgary, AB | ~$110k/yr | 2026-12-08 |
+| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-27 |
 
 ## British Columbia
 

@@ -1,8 +1,8 @@
 # Chemistry & materials jobs in Canada
 
-30 open postings, updated 2026-12-18. Grouped by province, newest first. [Back to all fields](../README.md)
+29 open postings, updated 2026-12-19. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Quebec (10)](#quebec) · [Ontario (7)](#ontario) · [Alberta (5)](#alberta) · [British Columbia (5)](#british-columbia) · [Manitoba (3)](#manitoba)
+[Quebec (10)](#quebec) · [Ontario (7)](#ontario) · [British Columbia (5)](#british-columbia) · [Alberta (4)](#alberta) · [Manitoba (3)](#manitoba)
 
 ## Quebec
 
@@ -31,16 +31,6 @@
 | [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50765278) | Compound Metal Coatings Inc | Mississauga, ON | ~$67k/yr | 2026-11-19 |
 | [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50675795) | Durabond Products Limited | Scarborough, ON | ~$63k/yr | 2026-11-06 |
 
-## Alberta
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [External Corrosion Threat Lead - US East System](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Calgary-Alberta/External-Corrosion-Threat-Lead---US-East-System_JR-11487-1) | TC Energy | Calgary, AB | – | 2026-12-07 |
-| [analytical chemistry technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50879347) | Isobrine Solutions Inc | Edmonton, AB | ~$39k/yr | 2026-12-07 |
-| [laboratory assistant - applied chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50876746) | TC Scientific Inc. | Edmonton, AB | ~$40k/yr | 2026-12-07 |
-| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-27 |
-| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50534968) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-19 |
-
 ## British Columbia
 
 | Job | Employer | Location | Salary | Posted |
@@ -50,6 +40,15 @@
 | [analytical chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50897685) | Dr. Ma's Laboratories Inc. | Burnaby, BC | ~$75k/yr | 2026-12-10 |
 | [biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50892629) | University of British Columbia | Vancouver, BC | ~$64k/yr | 2026-12-09 |
 | [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50769811) | OM Organics Inc | Invermere, BC | ~$66k/yr | 2026-11-20 |
+
+## Alberta
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [External Corrosion Threat Lead - US East System](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Calgary-Alberta/External-Corrosion-Threat-Lead---US-East-System_JR-11487-1) | TC Energy | Calgary, AB | – | 2026-12-07 |
+| [analytical chemistry technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50879347) | Isobrine Solutions Inc | Edmonton, AB | ~$39k/yr | 2026-12-07 |
+| [laboratory assistant - applied chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50876746) | TC Scientific Inc. | Edmonton, AB | ~$40k/yr | 2026-12-07 |
+| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-27 |
 
 ## Manitoba
 

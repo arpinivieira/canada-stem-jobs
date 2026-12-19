@@ -1,25 +1,22 @@
 # Environmental & earth sciences jobs in Canada
 
-78 open postings, updated 2026-12-18. Grouped by province, newest first. [Back to all fields](../README.md)
+80 open postings, updated 2026-12-19. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (22)](#ontario) · [Alberta (12)](#alberta) · [British Columbia (10)](#british-columbia) · [New Brunswick (9)](#new-brunswick) · [Quebec (8)](#quebec) · [Nova Scotia (5)](#nova-scotia) · [Saskatchewan (4)](#saskatchewan) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (2)](#various-locations)
+[Ontario (18)](#ontario) · [Quebec (13)](#quebec) · [Alberta (11)](#alberta) · [British Columbia (11)](#british-columbia) · [New Brunswick (9)](#new-brunswick) · [Nova Scotia (5)](#nova-scotia) · [Newfoundland and Labrador (4)](#newfoundland-and-labrador) · [Saskatchewan (4)](#saskatchewan) · [Manitoba (3)](#manitoba) · [Various locations (2)](#various-locations)
 
 ## Ontario
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [obstetrician-gynecologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958060) | Peterborough Regional Health Centre | Peterborough, ON | ~$500k/yr | 2026-12-18 |
 | [environmental advisor (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50948156) | Ontario Public Service | Cochrane, ON | ~$1k/yr | 2026-12-17 |
 | [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50936454) | Upside Robotics | Waterloo, ON | ~$70k/yr | 2026-12-15 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50914277) | EllisDon | Toronto, ON | ~$66k/yr | 2026-12-12 |
-| [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50898325) | RWDI | Guelph, ON | ~$75k/yr | 2026-12-10 |
 | [ecologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50928907) | TULLOCH | Greater Sudbury, ON | ~$68k/yr | 2026-12-08 |
 | [meteorological aide](https://www.jobbank.gc.ca/jobsearch/jobposting/50877015) | Nav Services | Sault Ste. Marie, ON | ~$96k/yr | 2026-12-07 |
 | [environmental health and safety technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50876544) | Englobe Corp. | Ottawa, ON | ~$57k/yr | 2026-12-07 |
 | [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50868713) | Englobe Corp. | Etobicoke, ON (hybrid) | ~$78k/yr | 2026-12-05 |
 | [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50864531) | Englobe Corp. | Etobicoke, ON (hybrid) | ~$84k/yr | 2026-12-04 |
-| [environmental technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50900257) | RWDI | Windsor, ON | ~$55k/yr | 2026-12-03 |
-| [environmental technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50900227) | RWDI | Sarnia, ON | ~$55k/yr | 2026-12-03 |
-| [environmental technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50900049) | RWDI | London, ON | ~$55k/yr | 2026-12-03 |
 | [geophysical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50842542) | ClearView Geophysics Inc. | Kirkland Lake, ON (on the road) | ~$78k/yr | 2026-11-30 |
 | [environmental geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50833896) | GEMTEC Consulting Engineers and Scientists Limited | Mississauga, ON | ~$60k/yr | 2026-11-29 |
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50833895) | GEMTEC Consulting Engineers and Scientists Limited | Clarington, ON | ~$62k/yr | 2026-11-29 |
@@ -27,9 +24,26 @@
 | [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50940973) | Magna Mining Inc. | Greater Sudbury, ON | ~$90k/yr | 2026-11-23 |
 | [wildlife technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50918605) | AMW Pest Control | Hamilton, ON | ~$37k/yr | 2026-11-23 |
 | [forester](https://www.jobbank.gc.ca/jobsearch/jobposting/50786611) | Ontario Public Service | Sioux Lookout, ON | ~$1k/yr | 2026-11-23 |
-| [environmental planner](https://www.jobbank.gc.ca/jobsearch/jobposting/50771183) | Conservation Sudbury | Sudbury, ON (hybrid) | ~$80k/yr | 2026-11-20 |
 | [environmental health inspector](https://www.jobbank.gc.ca/jobsearch/jobposting/50769269) | Englobe Corp. | Sudbury, ON | ~$48k/yr | 2026-11-20 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50767747) | PCL Construction | Oakville, ON | ~$85k/yr | 2026-11-19 |
+
+## Quebec
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958185) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$58k/yr | 2026-12-18 |
+| [environmental services manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50958161) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$88k/yr | 2026-12-18 |
+| [soil science technician - mining](https://www.jobbank.gc.ca/jobsearch/jobposting/50958107) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$68k/yr | 2026-12-18 |
+| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958093) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$58k/yr | 2026-12-18 |
+| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958074) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$68k/yr | 2026-12-18 |
+| [environmental biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50947610) | Ville de Québec | Québec, QC | ~$73k/yr | 2026-12-17 |
+| [environmental safety advisor](https://www.jobbank.gc.ca/jobsearch/jobposting/50921501) | Laforge Environnement | Lévis, QC (on the road) | ~$68k/yr | 2026-12-14 |
+| [environmental advisor (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50914045) | Ville de Québec | Québec, QC | ~$73k/yr | 2026-12-11 |
+| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50914004) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$58k/yr | 2026-12-11 |
+| [environmental services manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50913992) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$88k/yr | 2026-12-11 |
+| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50913955) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$68k/yr | 2026-12-11 |
+| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50913947) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$58k/yr | 2026-12-11 |
+| [mine geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50741386) | Ressources minières Radisson inc. | Rouyn-Noranda, QC | ~$80k/yr | 2026-11-16 |
 
 ## Alberta
 
@@ -41,7 +55,6 @@
 | [Forest Officer](https://jobpostings.alberta.ca/job/Peace-River-Forest-Officer/608883617/) | Government of Alberta | Peace River, AB | ~$64k/yr | 2026-12-10 |
 | [Safety & Environment Training Advisor](https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Edmonton-AB-CAN/Safety---Environment-Training-Advisor_74059-1) | Enbridge | Edmonton, AB (remote) | – | 2026-12-10 |
 | [environmental project manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50956298) | Canacre | Calgary, AB | ~$75k/yr | 2026-12-08 |
-| [environmental project manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50881401) | Canacre | Calgary, AB | ~$75k/yr | 2026-12-08 |
 | [Senior Forester, Forest Management Policy](https://jobpostings.alberta.ca/job/Edmonton-Senior-Forester%2C-Forest-Management-Policy/608784617/) | Government of Alberta | Edmonton, AB | ~$88k/yr | 2026-12-08 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50872372) | EllisDon | Fort Saskatchewan, AB | ~$55k/yr | 2026-12-05 |
 | [Forest Officer](https://jobpostings.alberta.ca/job/Footner-Lake-Forest-Officer/608498717/) | Government of Alberta | Footner Lake, AB | ~$64k/yr | 2026-11-30 |
@@ -52,6 +65,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [environmental planner](https://www.jobbank.gc.ca/jobsearch/jobposting/50960243) | AtkinsRéalis | Vancouver, BC | ~$90k/yr | 2026-12-18 |
 | [environmental program coordinator](https://www.jobbank.gc.ca/jobsearch/jobposting/50922471) | Township of Langley | Langley, BC | ~$105k/yr | 2026-12-14 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50893850) | EllisDon | Surrey, BC | ~$80k/yr | 2026-12-10 |
 | [hydrological technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50882271) | Metro Vancouver | Burnaby, BC | $3,039.93 biweekly | 2026-12-08 |
@@ -77,19 +91,6 @@
 | [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50792140) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$60k/yr | 2026-11-24 |
 | [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50792139) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$50k/yr | 2026-11-24 |
 
-## Quebec
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [environmental biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50947610) | Ville de Québec | Québec, QC | ~$73k/yr | 2026-12-17 |
-| [environmental safety advisor](https://www.jobbank.gc.ca/jobsearch/jobposting/50921501) | Laforge Environnement | Lévis, QC (on the road) | ~$68k/yr | 2026-12-14 |
-| [environmental advisor (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50914045) | Ville de Québec | Québec, QC | ~$73k/yr | 2026-12-11 |
-| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50914004) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$58k/yr | 2026-12-11 |
-| [environmental services manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50913992) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$88k/yr | 2026-12-11 |
-| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50913955) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$68k/yr | 2026-12-11 |
-| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50913947) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$58k/yr | 2026-12-11 |
-| [mine geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50741386) | Ressources minières Radisson inc. | Rouyn-Noranda, QC | ~$80k/yr | 2026-11-16 |
-
 ## Nova Scotia
 
 | Job | Employer | Location | Salary | Posted |
@@ -99,6 +100,15 @@
 | [inspector, environmental health](https://www.jobbank.gc.ca/jobsearch/jobposting/50856184) | Public Service Commission, Government of Nova Scotia | Kentville, NS | ~$57k/yr | 2026-12-03 |
 | [environmental group director](https://www.jobbank.gc.ca/jobsearch/jobposting/50807966) | Confederacy of Mi?kmaw Nations | Truro, NS | ~$80k/yr | 2026-11-26 |
 | [environmental biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50807509) | Englobe Corp. | Dartmouth, NS | ~$50k/yr | 2026-11-26 |
+
+## Newfoundland and Labrador
+
+| Job | Employer | Location | Salary | Posted |
+| --- | --- | --- | --- | --- |
+| [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50962901) | GEMTEC Consulting Engineers and Scientists Limited | Mount Pearl, NL | ~$68k/yr | 2026-12-19 |
+| [hydrological engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50900968) | Englobe Corp. | Mount Pearl, NL | ~$66k/yr | 2026-12-11 |
+| [consulting geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50829662) | GEMTEC Consulting Engineers and Scientists Limited | Mount Pearl, NL | ~$60k/yr | 2026-11-28 |
+| [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50763067) | GEMTEC Consulting Engineers and Scientists Limited | Mount Pearl, NL | ~$60k/yr | 2026-11-19 |
 
 ## Saskatchewan
 
@@ -116,14 +126,6 @@
 | [environmental program manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50860332) | City of Portage la Prairie | Portage la Prairie, MB | ~$101k/yr | 2026-12-03 |
 | [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50920177) | 1911 Gold Corporation | Bissett, MB | ~$68k/yr | 2026-11-30 |
 | [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50920129) | 1911 Gold Corporation | Bissett, MB | ~$68k/yr | 2026-11-30 |
-
-## Newfoundland and Labrador
-
-| Job | Employer | Location | Salary | Posted |
-| --- | --- | --- | --- | --- |
-| [hydrological engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50900968) | Englobe Corp. | Mount Pearl, NL | ~$66k/yr | 2026-12-11 |
-| [consulting geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50829662) | GEMTEC Consulting Engineers and Scientists Limited | Mount Pearl, NL | ~$60k/yr | 2026-11-28 |
-| [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50763067) | GEMTEC Consulting Engineers and Scientists Limited | Mount Pearl, NL | ~$60k/yr | 2026-11-19 |
 
 ## Various locations
 

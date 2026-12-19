@@ -1,13 +1,16 @@
 # Physics, lab & quality jobs in Canada
 
-202 open postings, updated 2026-12-18. Grouped by province, newest first. [Back to all fields](../README.md)
+208 open postings, updated 2026-12-19. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Saskatchewan (45)](#saskatchewan) · [Ontario (44)](#ontario) · [Quebec (30)](#quebec) · [New Brunswick (26)](#new-brunswick) · [Newfoundland and Labrador (21)](#newfoundland-and-labrador) · [Various locations (13)](#various-locations) · [Alberta (9)](#alberta) · [British Columbia (7)](#british-columbia) · [Manitoba (4)](#manitoba) · [Nova Scotia (3)](#nova-scotia)
+[Saskatchewan (48)](#saskatchewan) · [Ontario (45)](#ontario) · [Quebec (31)](#quebec) · [New Brunswick (26)](#new-brunswick) · [Newfoundland and Labrador (22)](#newfoundland-and-labrador) · [Various locations (13)](#various-locations) · [Alberta (9)](#alberta) · [British Columbia (7)](#british-columbia) · [Manitoba (4)](#manitoba) · [Nova Scotia (3)](#nova-scotia)
 
 ## Saskatchewan
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958967) | Saskatchewan Health Authority | Oxbow, SK | ~$66k/yr | 2026-12-18 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958780) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-18 |
+| [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958654) | Saskatchewan Health Authority | Rosthern, SK | ~$66k/yr | 2026-12-18 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50943594) | Saskatchewan Health Authority | Kamsack, SK | ~$46k/yr | 2026-12-17 |
 | [technologist, medical radiation](https://www.jobbank.gc.ca/jobsearch/jobposting/50943536) | Saskatchewan Health Authority | Humboldt, SK | ~$74k/yr | 2026-12-17 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943519) | Saskatchewan Health Authority | Preeceville, SK | ~$66k/yr | 2026-12-17 |
@@ -36,11 +39,10 @@
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50915613) | Saskatchewan Health Authority | La Ronge, SK | ~$54k/yr | 2026-12-12 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50914921) | Rheumatology and Bone Health Centre - Saskatoon | Saskatoon, SK | ~$58k/yr | 2026-12-12 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930910) | Saskatchewan Health Authority | Outlook, SK | ~$66k/yr | 2026-12-11 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50902159) | Saskatchewan Health Authority | Wolseley, SK | ~$46k/yr | 2026-12-11 |
 | [technologist, medical radiation](https://www.jobbank.gc.ca/jobsearch/jobposting/50943607) | Saskatchewan Health Authority | Regina, SK | ~$74k/yr | 2026-12-10 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943552) | Saskatchewan Health Authority | Canora, SK | ~$66k/yr | 2026-12-10 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930776) | Saskatchewan Health Authority | Shellbrook, SK | ~$66k/yr | 2026-12-10 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50882802) | Saskatchewan Health Authority | La Loche, SK | ~$54k/yr | 2026-12-08 |
+| [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958636) | Saskatchewan Health Authority | Maidstone, SK | ~$66k/yr | 2026-12-07 |
 | [technologist, medical radiation](https://www.jobbank.gc.ca/jobsearch/jobposting/50943620) | Saskatchewan Health Authority | Regina, SK | ~$74k/yr | 2026-12-07 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943581) | Saskatchewan Health Authority | Meadow Lake, SK | ~$75k/yr | 2026-12-03 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943548) | St. Peter's Hospital | Melville, SK | ~$66k/yr | 2026-12-03 |
@@ -48,6 +50,7 @@
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50936632) | Saskatchewan Health Authority | Paradise Hill, SK | ~$66k/yr | 2026-12-03 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930804) | Saskatchewan Health Authority | Prince Albert, SK | ~$75k/yr | 2026-12-03 |
 | [production and quality control technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50856687) | Souris Valley Industries (1977) Ltd. | Weyburn, SK | ~$47k/yr | 2026-12-03 |
+| [technologist, medical radiation](https://www.jobbank.gc.ca/jobsearch/jobposting/50958737) | Saskatchewan Health Authority | Prince Albert, SK | ~$74k/yr | 2026-11-30 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943597) | Saskatchewan Health Authority | Île-à-la-Crosse, SK | ~$66k/yr | 2026-11-30 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50930893) | ST. JOSEPH'S HOSPITAL OF ESTEVAN | Estevan, SK | ~$75k/yr | 2026-11-30 |
 | [radiation therapist](https://www.jobbank.gc.ca/jobsearch/jobposting/50808406) | SASKATCHEWAN CANCER AGENCY | Regina, SK | ~$105k/yr | 2026-11-26 |
@@ -58,6 +61,8 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [research scientist, physics](https://www.jobbank.gc.ca/jobsearch/jobposting/50960932) | Perimeter Institute for Theoretical Physics | Waterloo, ON | ~$8k/yr | 2026-12-18 |
+| [medical radiation technologist (MRT)](https://www.jobbank.gc.ca/jobsearch/jobposting/50960015) | Guelph Medical Imaging | Guelph, ON | ~$72k/yr | 2026-12-18 |
 | [laser technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50953079) | Spark & Co | Waterloo, ON (on the road) | ~$78k/yr | 2026-12-18 |
 | [quality control technologist - industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50952480) | FGF Brands | North York, ON | ~$72k/yr | 2026-12-18 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50946208) | Longevity Whole Health | Coniston, ON | ~$55k/yr | 2026-12-17 |
@@ -101,12 +106,12 @@
 | [quality assurance technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50639010) | American Services Group / Hood Cleaners of America Inc. | Mississauga, ON | ~$67k/yr | 2026-11-02 |
 | [quality control technician - chemical processing](https://www.jobbank.gc.ca/jobsearch/jobposting/50593443) | Nostrum Biopharm Inc. | St. Thomas, ON | ~$58k/yr | 2026-10-27 |
 | [chemical processing quality control technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50541728) | Canlak Inc | Markham, ON | ~$54k/yr | 2026-10-20 |
-| [quality control technician (except chemical)](https://www.jobbank.gc.ca/jobsearch/jobposting/50532354) | Lempiala Sand & Gravel Limited | Thunder Bay, ON | ~$70k/yr | 2026-10-19 |
 
 ## Quebec
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [quality control checker - food and beverage processing](https://www.jobbank.gc.ca/jobsearch/jobposting/50962361) | Labplas | Sainte-Julie, QC | ~$40k/yr | 2026-12-19 |
 | [chemical laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50944594) | Laboratoire Expert Inc | Rouyn-Noranda, QC | ~$45k/yr | 2026-12-17 |
 | [quality control chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943765) | Laboratoire Expert Inc | Rouyn-Noranda, QC | ~$70k/yr | 2026-12-17 |
 | [demonstrator, laboratory - post-secondary teaching assistance](https://www.jobbank.gc.ca/jobsearch/jobposting/50937531) | Cégep de Sherbrooke | Sherbrooke, QC | ~$54k/yr | 2026-12-16 |
@@ -173,6 +178,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50958998) | NL Health Services | Carbonear, NL | ~$63k/yr | 2026-12-18 |
 | [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50921658) | NL Health Services | Grand Falls-Windsor, NL | ~$63k/yr | 2026-12-14 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50921653) | NL Health Services | Corner Brook, NL | ~$63k/yr | 2026-12-14 |
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50918458) | NL Health Services | Placentia, NL | ~$63k/yr | 2026-12-13 |
