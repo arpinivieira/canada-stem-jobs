@@ -1,8 +1,8 @@
 # Science data & research jobs in Canada
 
-41 open postings, updated 2026-12-19. Grouped by province, newest first. [Back to all fields](../README.md)
+42 open postings, updated 2026-12-20. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (11)](#ontario) · [Alberta (10)](#alberta) · [Quebec (9)](#quebec) · [British Columbia (6)](#british-columbia) · [New Brunswick (3)](#new-brunswick) · [Prince Edward Island (1)](#prince-edward-island) · [Saskatchewan (1)](#saskatchewan)
+[Ontario (11)](#ontario) · [Alberta (10)](#alberta) · [Quebec (9)](#quebec) · [British Columbia (7)](#british-columbia) · [New Brunswick (3)](#new-brunswick) · [Prince Edward Island (1)](#prince-edward-island) · [Saskatchewan (1)](#saskatchewan)
 
 ## Ontario
 
@@ -59,6 +59,7 @@
 | [research assistant, university](https://www.jobbank.gc.ca/jobsearch/jobposting/50886523) | University of British Columbia | Vancouver, BC | ~$80k/yr | 2026-12-08 |
 | [clinical research associate](https://www.jobbank.gc.ca/jobsearch/jobposting/50879342) | University of British Columbia | Vancouver, BC | ~$76k/yr | 2026-12-07 |
 | [geographic information systems (GIS) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50795642) | City of Revelstoke | Revelstoke, BC | ~$73k/yr | 2026-11-24 |
+| [data scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50723052) | Macropus IT Services | Victoria, BC | ~$104k/yr | 2026-11-13 |
 
 ## New Brunswick
 

@@ -1,6 +1,6 @@
 # Chemistry & materials jobs in Canada
 
-29 open postings, updated 2026-12-19. Grouped by province, newest first. [Back to all fields](../README.md)
+29 open postings, updated 2026-12-20. Grouped by province, newest first. [Back to all fields](../README.md)
 
 [Quebec (10)](#quebec) · [Ontario (7)](#ontario) · [British Columbia (5)](#british-columbia) · [Alberta (4)](#alberta) · [Manitoba (3)](#manitoba)
 

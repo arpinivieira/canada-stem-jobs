@@ -16,18 +16,18 @@ Each job links to the original posting, so apply there. Check the details first:
 
 <!-- JOBS:START -->
 
-**665 open postings** · updated 2026-12-19
+**655 open postings** · updated 2026-12-20
 
 | Field | Open jobs | Full list |
 | --- | --- | --- |
 | Chemistry & materials | 29 | [jobs/chemistry-materials.md](jobs/chemistry-materials.md) |
-| Life sciences & biotech | 81 | [jobs/life-sciences.md](jobs/life-sciences.md) |
-| Environmental & earth sciences | 80 | [jobs/environmental-earth.md](jobs/environmental-earth.md) |
-| Engineering (non-software) | 322 | [jobs/engineering.md](jobs/engineering.md) |
-| Physics, lab & quality | 208 | [jobs/physics-lab-qc.md](jobs/physics-lab-qc.md) |
-| Science data & research | 41 | [jobs/data-research.md](jobs/data-research.md) |
+| Life sciences & biotech | 83 | [jobs/life-sciences.md](jobs/life-sciences.md) |
+| Environmental & earth sciences | 75 | [jobs/environmental-earth.md](jobs/environmental-earth.md) |
+| Engineering (non-software) | 314 | [jobs/engineering.md](jobs/engineering.md) |
+| Physics, lab & quality | 211 | [jobs/physics-lab-qc.md](jobs/physics-lab-qc.md) |
+| Science data & research | 42 | [jobs/data-research.md](jobs/data-research.md) |
 
-By province: Ontario 172 · Quebec 108 · Alberta 92 · Saskatchewan 66 · British Columbia 63 · New Brunswick 59 · Newfoundland and Labrador 39 · Nova Scotia 30 · Various locations 20 · Manitoba 13 · Prince Edward Island 2 · Yukon 1
+By province: Ontario 169 · Quebec 99 · Alberta 88 · Saskatchewan 73 · British Columbia 63 · New Brunswick 58 · Newfoundland and Labrador 37 · Nova Scotia 32 · Various locations 20 · Manitoba 13 · Prince Edward Island 2 · Yukon 1
 
 In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-research-park.md), with links to every company's careers page.
 
@@ -57,6 +57,11 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50963224) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-19 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50963194) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-19 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50963174) | Saskatchewan Health Authority | Saskatoon, SK | ~$46k/yr | 2026-12-19 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50963123) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-19 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50963104) | Saskatchewan Health Authority | Saskatoon, SK | ~$46k/yr | 2026-12-19 |
 | [technologist, medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50958998) | NL Health Services | Carbonear, NL | ~$63k/yr | 2026-12-18 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958780) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-18 |
 | [clinical genetics technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958629) | Saskatchewan Health Authority | Saskatoon, SK | ~$78k/yr | 2026-12-18 |
@@ -67,19 +72,16 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943485) | Saskatchewan Health Authority | Humboldt, SK | ~$75k/yr | 2026-12-17 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50943422) | Saskatchewan Health Authority | Paradise Hill, SK | ~$46k/yr | 2026-12-17 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943415) | Saskatchewan Health Authority | Humboldt, SK | ~$75k/yr | 2026-12-17 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50943395) | Saskatchewan Health Authority | Saskatoon, SK | ~$46k/yr | 2026-12-17 |
-| [biological scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942415) | Charles River Laboratories | Laval, QC | ~$75k/yr | 2026-12-17 |
-| [Research Biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942372) | Agriculture and Agri-Food Canada - Science and Technology Branch | Lethbridge, AB | ~$74k/yr | 2026-12-17 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50941790) | Horizon Health Network | Saint John, NB | ~$54k/yr | 2026-12-17 |
-| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50941597) | Horizon Health Network | Perth-Andover, NB | ~$54k/yr | 2026-12-17 |
 
-[All 81 life sciences & biotech jobs →](jobs/life-sciences.md)
+[All 83 life sciences & biotech jobs →](jobs/life-sciences.md)
 
 ### Environmental & earth sciences
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50965635) | Groupe conseil UDA | Saint-Charles-sur-Richelieu, QC | ~$75k/yr | 2026-12-20 |
 | [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50962901) | GEMTEC Consulting Engineers and Scientists Limited | Mount Pearl, NL | ~$68k/yr | 2026-12-19 |
+| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50965473) | PCL Construction | Oakville, ON | ~$85k/yr | 2026-12-18 |
 | [environmental planner](https://www.jobbank.gc.ca/jobsearch/jobposting/50960243) | AtkinsRéalis | Vancouver, BC | ~$90k/yr | 2026-12-18 |
 | [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958185) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$58k/yr | 2026-12-18 |
 | [environmental services manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50958161) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$88k/yr | 2026-12-18 |
@@ -92,16 +94,21 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 | [forester, parks and recreation](https://www.jobbank.gc.ca/jobsearch/jobposting/50942837) | CITY OF HUMBOLDT | Humboldt, SK | ~$40k/yr | 2026-12-17 |
 | [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50936454) | Upside Robotics | Waterloo, ON | ~$70k/yr | 2026-12-15 |
 | [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50932184) | Bowron Environmental Group Ltd. | Calgary, AB | ~$58k/yr | 2026-12-15 |
-| [Junior Forest Ranger (JFR) Crew Leaders and Sub Leaders](https://jobpostings.alberta.ca/job/Various-Junior-Forest-Ranger-%28JFR%29-Crew-Leaders-and-Sub-Leaders/609017517/) | Government of Alberta | Various, AB | ~$50k/yr | 2026-12-15 |
-| [environmental program coordinator](https://www.jobbank.gc.ca/jobsearch/jobposting/50922471) | Township of Langley | Langley, BC | ~$105k/yr | 2026-12-14 |
 
-[All 80 environmental & earth sciences jobs →](jobs/environmental-earth.md)
+[All 75 environmental & earth sciences jobs →](jobs/environmental-earth.md)
 
 ### Engineering (non-software)
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966492) | Perfect Heating & Air-Conditioning | Drayton Valley, AB | ~$52k/yr | 2026-12-20 |
+| [bridge engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50966384) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$66k/yr | 2026-12-20 |
+| [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966370) | GEMTEC Consulting Engineers and Scientists Limited | Moncton, NB | ~$45k/yr | 2026-12-20 |
+| [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966368) | GEMTEC Consulting Engineers and Scientists Limited | Dartmouth, NS | ~$45k/yr | 2026-12-20 |
+| [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966337) | GEMTEC Consulting Engineers and Scientists Limited | Moncton, NB | ~$45k/yr | 2026-12-20 |
+| [aerospace engineer, structures](https://www.jobbank.gc.ca/jobsearch/jobposting/50965989) | IMP Aerospace and Defence | Halifax, NS | ~$66k/yr | 2026-12-20 |
 | [structural engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50962923) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$66k/yr | 2026-12-19 |
+| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50965473) | PCL Construction | Oakville, ON | ~$85k/yr | 2026-12-18 |
 | [electronics engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50960444) | UTEX Scientific Instruments Inc. | Mississauga, ON | ~$60k/yr | 2026-12-18 |
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50959982) | Contrôle RK | Matane, QC | ~$85k/yr | 2026-12-18 |
 | [structural engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50958378) | Western Mechanical Electrical Millwright Services Ltd. | Barrie, ON | ~$114k/yr | 2026-12-18 |
@@ -109,20 +116,19 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 | [civil engineering technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958032) | CIMA+ | Vancouver, BC (hybrid) | ~$75k/yr | 2026-12-18 |
 | [quality control technologist - industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50952480) | FGF Brands | North York, ON | ~$72k/yr | 2026-12-18 |
 | [quality assurance engineering manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50950141) | IMP Aerospace and Defence | Halifax, NS | ~$88k/yr | 2026-12-18 |
-| [supervisor, architectural and engineering technologists and technicians](https://www.jobbank.gc.ca/jobsearch/jobposting/50949799) | City of Edmonton | Edmonton, AB | ~$39k/yr | 2026-12-17 |
-| [environmental advisor (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50948156) | Ontario Public Service | Cochrane, ON | ~$1k/yr | 2026-12-17 |
-| [bridge engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50947656) | Ville de Québec | Québec, QC | ~$75k/yr | 2026-12-17 |
-| [transportation engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50947653) | Ville de Québec | Québec, QC | ~$75k/yr | 2026-12-17 |
-| [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50947153) | Phasor Engineering Inc | Burnaby, BC | ~$95k/yr | 2026-12-17 |
-| [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50947058) | Phasor Engineering Inc | Calgary, AB | ~$95k/yr | 2026-12-17 |
-| [construction project engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50943824) | Cégep de Sherbrooke | Sherbrooke, QC | ~$58k/yr | 2026-12-17 |
 
-[All 322 engineering (non-software) jobs →](jobs/engineering.md)
+[All 314 engineering (non-software) jobs →](jobs/engineering.md)
 
 ### Physics, lab & quality
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50963224) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-19 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50963194) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-19 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50963174) | Saskatchewan Health Authority | Saskatoon, SK | ~$46k/yr | 2026-12-19 |
+| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50963123) | Saskatchewan Health Authority | Saskatoon, SK | ~$75k/yr | 2026-12-19 |
+| [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50963104) | Saskatchewan Health Authority | Saskatoon, SK | ~$46k/yr | 2026-12-19 |
+| [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50963080) | Saskatchewan Health Authority | Rosthern, SK | ~$66k/yr | 2026-12-19 |
 | [quality control checker - food and beverage processing](https://www.jobbank.gc.ca/jobsearch/jobposting/50962361) | Labplas | Sainte-Julie, QC | ~$40k/yr | 2026-12-19 |
 | [research scientist, physics](https://www.jobbank.gc.ca/jobsearch/jobposting/50960932) | Perimeter Institute for Theoretical Physics | Waterloo, ON | ~$8k/yr | 2026-12-18 |
 | [medical radiation technologist (MRT)](https://www.jobbank.gc.ca/jobsearch/jobposting/50960015) | Guelph Medical Imaging | Guelph, ON | ~$72k/yr | 2026-12-18 |
@@ -132,14 +138,8 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 | [combined laboratory and x-ray technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958654) | Saskatchewan Health Authority | Rosthern, SK | ~$66k/yr | 2026-12-18 |
 | [laser technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50953079) | Spark & Co | Waterloo, ON (on the road) | ~$78k/yr | 2026-12-18 |
 | [quality control technician - food processing](https://www.jobbank.gc.ca/jobsearch/jobposting/50952506) | FGF Brands | Various locations | ~$69k/yr | 2026-12-18 |
-| [quality control technologist - industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50952480) | FGF Brands | North York, ON | ~$72k/yr | 2026-12-18 |
-| [quality assurance engineering manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50950141) | IMP Aerospace and Defence | Halifax, NS | ~$88k/yr | 2026-12-18 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50950124) | Vitalité Health Network | Campbellton, NB | ~$69k/yr | 2026-12-18 |
-| [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50946208) | Longevity Whole Health | Coniston, ON | ~$55k/yr | 2026-12-17 |
-| [quality control technician (except chemical)](https://www.jobbank.gc.ca/jobsearch/jobposting/50946097) | Tria Products LTD | Arborg, MB | ~$65k/yr | 2026-12-17 |
-| [quality assurance (qa) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50944742) | B and G industrial services | Thornloe, ON | ~$64k/yr | 2026-12-17 |
 
-[All 208 physics, lab & quality jobs →](jobs/physics-lab-qc.md)
+[All 211 physics, lab & quality jobs →](jobs/physics-lab-qc.md)
 
 ### Science data & research
 
@@ -161,7 +161,7 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 | [Oil Sands Monitoring Watershed Scientist](https://jobpostings.alberta.ca/job/Edmonton-Oil-Sands-Monitoring-Watershed-Scientist/608992717/) | Government of Alberta | Edmonton, AB | ~$88k/yr | 2026-12-15 |
 | [clinical research associate](https://www.jobbank.gc.ca/jobsearch/jobposting/50922394) | University of British Columbia | Vancouver, BC | ~$46k/yr | 2026-12-14 |
 
-[All 41 science data & research jobs →](jobs/data-research.md)
+[All 42 science data & research jobs →](jobs/data-research.md)
 
 <!-- JOBS:END -->
 

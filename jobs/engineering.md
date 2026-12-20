@@ -1,13 +1,14 @@
 # Engineering (non-software) jobs in Canada
 
-322 open postings, updated 2026-12-19. Grouped by province, newest first. [Back to all fields](../README.md)
+314 open postings, updated 2026-12-20. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (95)](#ontario) · [Alberta (60)](#alberta) · [Quebec (49)](#quebec) · [British Columbia (38)](#british-columbia) · [Nova Scotia (23)](#nova-scotia) · [New Brunswick (21)](#new-brunswick) · [Newfoundland and Labrador (14)](#newfoundland-and-labrador) · [Saskatchewan (11)](#saskatchewan) · [Various locations (6)](#various-locations) · [Manitoba (3)](#manitoba) · [Prince Edward Island (1)](#prince-edward-island) · [Yukon (1)](#yukon)
+[Ontario (94)](#ontario) · [Alberta (56)](#alberta) · [Quebec (43)](#quebec) · [British Columbia (37)](#british-columbia) · [Nova Scotia (25)](#nova-scotia) · [New Brunswick (24)](#new-brunswick) · [Newfoundland and Labrador (14)](#newfoundland-and-labrador) · [Saskatchewan (10)](#saskatchewan) · [Various locations (6)](#various-locations) · [Manitoba (3)](#manitoba) · [Prince Edward Island (1)](#prince-edward-island) · [Yukon (1)](#yukon)
 
 ## Ontario
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50965473) | PCL Construction | Oakville, ON | ~$85k/yr | 2026-12-18 |
 | [electronics engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50960444) | UTEX Scientific Instruments Inc. | Mississauga, ON | ~$60k/yr | 2026-12-18 |
 | [structural engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50958378) | Western Mechanical Electrical Millwright Services Ltd. | Barrie, ON | ~$114k/yr | 2026-12-18 |
 | [quality control technologist - industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50952480) | FGF Brands | North York, ON | ~$72k/yr | 2026-12-18 |
@@ -21,7 +22,6 @@
 | [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50934501) | TULLOCH | Sault Ste. Marie, ON | ~$62k/yr | 2026-12-15 |
 | [chief process engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50933961) | Egar Tool & Die | Milton, ON | ~$108k/yr | 2026-12-15 |
 | [automation engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50932226) | Corum Digital Corporation | Windsor, ON | ~$55k/yr | 2026-12-15 |
-| [network infrastructure engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50931855) | Matrix Infologics Inc. | Mississauga, ON | ~$60k/yr | 2026-12-15 |
 | [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50931387) | E-Lumen International iNC. | Woodbridge, ON | ~$72k/yr | 2026-12-15 |
 | [geotechnical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50930581) | GEMTEC Consulting Engineers and Scientists Limited | Ottawa, ON | ~$63k/yr | 2026-12-15 |
 | [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50922447) | Ontario Public Service | Toronto, ON | ~$81k/yr | 2026-12-14 |
@@ -72,7 +72,6 @@
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50833895) | GEMTEC Consulting Engineers and Scientists Limited | Clarington, ON | ~$62k/yr | 2026-11-29 |
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50833867) | Englobe Corp. | Owen Sound, ON | ~$66k/yr | 2026-11-29 |
 | [electrical engineering technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50833866) | Englobe Corp. | Owen Sound, ON | ~$47k/yr | 2026-11-29 |
-| [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50915054) | BRC Group Inc. | Brampton, ON | ~$65k/yr | 2026-11-28 |
 | [civil engineering technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50816377) | Steelcon Fabrication Inc. | Woodbridge, ON | ~$68k/yr | 2026-11-27 |
 | [geotechnical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50813300) | Englobe Corp. | London, ON | ~$61k/yr | 2026-11-27 |
 | [geotechnical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50928622) | TULLOCH | Greater Sudbury, ON | ~$98k/yr | 2026-11-26 |
@@ -108,10 +107,10 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966492) | Perfect Heating & Air-Conditioning | Drayton Valley, AB | ~$52k/yr | 2026-12-20 |
 | [supervisor, architectural and engineering technologists and technicians](https://www.jobbank.gc.ca/jobsearch/jobposting/50949799) | City of Edmonton | Edmonton, AB | ~$39k/yr | 2026-12-17 |
 | [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50947058) | Phasor Engineering Inc | Calgary, AB | ~$95k/yr | 2026-12-17 |
 | [Supplier Quality Engineer](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Supplier-Quality-Engineer_REQ32950) | Teledyne | Edmonton, AB | – | 2026-12-16 |
-| [geotechnical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50936125) | Englobe Corp. | Calgary, AB | ~$63k/yr | 2026-12-16 |
 | [dams engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50936115) | Englobe Corp. | Calgary, AB | ~$66k/yr | 2026-12-16 |
 | [consulting industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50934916) | PCL Construction | Edmonton, AB | ~$45k/yr | 2026-12-15 |
 | [transportation engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50934657) | City of Edmonton | Edmonton, AB | ~$55k/yr | 2026-12-15 |
@@ -120,12 +119,10 @@
 | [Pipeline Overpressure Protection Engineer](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Calgary-Alberta/Pipeline-Overpressure-Protection-Engineer_JR-11525) | TC Energy | Calgary, AB | – | 2026-12-14 |
 | [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50949792) | City of Calgary | Calgary, AB | ~$100k/yr | 2026-12-14 |
 | [engineering technologist - electrical power distribution](https://www.jobbank.gc.ca/jobsearch/jobposting/50929072) | PCL Construction | Edmonton, AB | ~$41k/yr | 2026-12-14 |
-| [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50928237) | City of Calgary | Calgary, AB | ~$100k/yr | 2026-12-14 |
 | [geotechnical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50921510) | Englobe Corp. | Calgary, AB | ~$63k/yr | 2026-12-14 |
 | [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50918280) | Englobe Corp. | Grande Prairie, AB | ~$66k/yr | 2026-12-13 |
 | [construction technician - civil engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50920314) | PCL Construction | Calgary, AB | ~$39k/yr | 2026-12-12 |
 | [traffic engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50949827) | City of Calgary | Calgary, AB | ~$102k/yr | 2026-12-11 |
-| [traffic engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50928260) | City of Calgary | Calgary, AB | ~$102k/yr | 2026-12-11 |
 | [municipal engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50914297) | City of Edmonton | Edmonton, AB | ~$55k/yr | 2026-12-11 |
 | [Site Operations Engineer-in-Training](https://cenovus.wd3.myworkdayjobs.com/careers/job/CA-AB-Christina-Lake-North/Site-Operations-Engineer-in-Training_R-411379-1) | Cenovus | Christina Lake North, AB | ~$10k/yr | 2026-12-10 |
 | [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50892649) | Mars Energy Resources Management Ltd. | Calgary, AB | ~$66k/yr | 2026-12-09 |
@@ -133,7 +130,6 @@
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50890018) | Englobe Corp. | Calgary, AB | ~$66k/yr | 2026-12-09 |
 | [Construction Engineer](https://jobpostings.alberta.ca/job/Lethbridge-Construction-Engineer/608833317/) | Government of Alberta | Lethbridge, AB | ~$92k/yr | 2026-12-09 |
 | [Electrical Engineer](https://suncor.wd1.myworkdayjobs.com/Suncor_External/job/Fort-McMurray-Base-Plant-AB-CAN/Electrical-Engineer_R0018285) | Suncor | Fort McMurray (Base Plant), AB | – | 2026-12-08 |
-| [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50927645) | Badger Daylighting | Red Deer, AB | ~$45k/yr | 2026-12-08 |
 | [acoustical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50928657) | RWDI | Calgary, AB | ~$68k/yr | 2026-12-07 |
 | [engineer, geotechnical](https://www.jobbank.gc.ca/jobsearch/jobposting/50887118) | METRO Testing + Engineering | Edmonton, AB | ~$70k/yr | 2026-12-07 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50872372) | EllisDon | Fort Saskatchewan, AB | ~$55k/yr | 2026-12-05 |
@@ -143,7 +139,6 @@
 | [Staff Operations Process Engineer - FC PDO](https://cenovus.wd3.myworkdayjobs.com/careers/job/CA-AB-Calgary/Staff-Operations-Process-Engineer---FC-PDO_R-411319) | Cenovus | Calgary, AB | ~$10k/yr | 2026-12-03 |
 | [Hydrocarbons Operations Performance Engineer](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Fort-Saskatchewan-AB-CAN/Hydrocarbons-Operations-Performance-Engineer_R2069338) | Dow | Fort Saskatchewan, AB | – | 2026-12-02 |
 | [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50949811) | City of Calgary | Calgary, AB | ~$115k/yr | 2026-12-01 |
-| [manufacturing engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50920296) | City of Calgary | Calgary, AB | ~$115k/yr | 2026-12-01 |
 | [engineering survey technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50847677) | Centerline Geomatics | Fort McMurray, AB | ~$100k/yr | 2026-12-01 |
 | [automation engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50846555) | KB1 Group Inc | Fort McMurray, AB | ~$58k/yr | 2026-12-01 |
 | [technologist, industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50837770) | Englobe Corp. | Lethbridge, AB | ~$41k/yr | 2026-11-30 |
@@ -190,9 +185,6 @@
 | [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50928467) | Entreprises G.N.P. inc. | Victoriaville, QC | ~$60k/yr | 2026-12-15 |
 | [traffic engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50925916) | Ville de Québec | Québec, QC | ~$75k/yr | 2026-12-14 |
 | [bridge engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50925892) | Ville de Québec | Québec, QC | ~$75k/yr | 2026-12-14 |
-| [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50921060) | Khrome Produit-Transport | Drummondville, QC | ~$65k/yr | 2026-12-14 |
-| [procurement engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50921052) | Khrome Produit-Transport | Drummondville, QC | ~$75k/yr | 2026-12-14 |
-| [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50918595) | Volts Energies | Laval, QC | ~$55k/yr | 2026-12-13 |
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50918662) | Conception D. Bédard | Longueuil, QC | ~$115k/yr | 2026-12-12 |
 | [automation engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50916602) | Match Point Solutions | Montréal, QC | ~$117k/yr | 2026-12-12 |
 | [environmental advisor (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50914045) | Ville de Québec | Québec, QC | ~$73k/yr | 2026-12-11 |
@@ -208,7 +200,6 @@
 | [automation engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50853961) | Dominic Quirion | Saint-Georges, QC | ~$70k/yr | 2026-12-02 |
 | [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50850076) | Les Entreprises C. Sauvé Inc. | Coteau-du-Lac, QC | ~$58k/yr | 2026-12-02 |
 | [Engineering Technician](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Laval-QB/Electronic-Technician_REQ32413) | Teledyne | Laval, QC | – | 2026-12-01 |
-| [engineering design and drafting technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50847512) | Théta groupe conseils | Longueuil, QC | ~$97500k/yr | 2026-12-01 |
 | [industrial safety engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50845603) | Groupe Sector Canada Incorporation | Montréal, QC (hybrid) | ~$70k/yr | 2026-12-01 |
 | [Mask Data Preparation Engineer/Professional](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Mask-Data-Preparation-Engineer-Professional_REQ33264-1) | Teledyne | Bromont, QC | – | 2026-11-27 |
 | [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50809267) | SII Canada | Montréal, QC | ~$75k/yr | 2026-11-26 |
@@ -217,8 +208,6 @@
 | [building systems engineering project manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50792870) | Centre de services scolaire de la riveraine | Nicolet, QC | ~$51k/yr | 2026-11-24 |
 | [manufacturing technician - industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50792077) | Pro Flex | Saint-Alphonse-de-Granby, QC | ~$81k/yr | 2026-11-24 |
 | [quality control technologist - industrial engineering](https://www.jobbank.gc.ca/jobsearch/jobposting/50778190) | Consulab Educatech inc. | Québec, QC | ~$70k/yr | 2026-11-21 |
-| [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50769704) | Cégep de Sept-Îles | Québec, QC | ~$57k/yr | 2026-11-20 |
-| [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50764301) | Société de développement de la Baie-James | Victoriaville, QC | $65,205.00 to $81,936.00 annually | 2026-11-19 |
 | [electronics engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50753072) | Aeponyx | Montréal, QC (hybrid) | ~$80k/yr | 2026-11-18 |
 | [industrial engineering technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50700813) | Outillage de précision Drummond Inc. | Drummondville, QC | ~$58k/yr | 2026-11-10 |
 | [cryogenics engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50635465) | Nord Quantique | Sherbrooke, QC | ~$110k/yr | 2026-11-02 |
@@ -234,7 +223,6 @@
 | [project engineer, construction](https://www.jobbank.gc.ca/jobsearch/jobposting/50937504) | Metro Vancouver | Burnaby, BC | $4,737.15 biweekly | 2026-12-16 |
 | [water systems engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50936889) | City of Vancouver | Vancouver, BC | ~$80k/yr | 2026-12-16 |
 | [control systems engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50933208) | OLYMPIC CONTROLS | North Vancouver, BC | ~$80k/yr | 2026-12-15 |
-| [network infrastructure engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50931458) | IT Blueprint Solutions Inc. | Vancouver, BC (hybrid) | ~$72k/yr | 2026-12-15 |
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50931112) | AML Oceanographic Ltd. | Saanichton, BC | ~$88k/yr | 2026-12-15 |
 | [structural engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50931134) | Bluerock Engineering Ltd. | Kimberley, BC | ~$100k/yr | 2026-12-14 |
 | [project engineer, construction](https://www.jobbank.gc.ca/jobsearch/jobposting/50903196) | City of Vancouver | Vancouver, BC | ~$103k/yr | 2026-12-11 |
@@ -270,6 +258,8 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966368) | GEMTEC Consulting Engineers and Scientists Limited | Dartmouth, NS | ~$45k/yr | 2026-12-20 |
+| [aerospace engineer, structures](https://www.jobbank.gc.ca/jobsearch/jobposting/50965989) | IMP Aerospace and Defence | Halifax, NS | ~$66k/yr | 2026-12-20 |
 | [quality assurance engineering manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50950141) | IMP Aerospace and Defence | Halifax, NS | ~$88k/yr | 2026-12-18 |
 | [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50943617) | GEMTEC Consulting Engineers and Scientists Limited | Dartmouth, NS | ~$45k/yr | 2026-12-17 |
 | [consulting industrial engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50941635) | IMP Aerospace and Defence | Halifax, NS | ~$58k/yr | 2026-12-17 |
@@ -298,6 +288,9 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [bridge engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50966384) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$66k/yr | 2026-12-20 |
+| [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966370) | GEMTEC Consulting Engineers and Scientists Limited | Moncton, NB | ~$45k/yr | 2026-12-20 |
+| [civil engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966337) | GEMTEC Consulting Engineers and Scientists Limited | Moncton, NB | ~$45k/yr | 2026-12-20 |
 | [structural engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50962923) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$66k/yr | 2026-12-19 |
 | [civil engineering technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50921513) | Englobe Corp. | Edmundston, NB | ~$45k/yr | 2026-12-14 |
 | [civil engineering technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50915492) | City of Saint John | Saint John, NB | ~$61k/yr | 2026-12-12 |
@@ -353,7 +346,6 @@
 | [civil engineering technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50865391) | Integrated Engineering Inc. | Saskatoon, SK | ~$62k/yr | 2026-12-04 |
 | [engineer, manufacturing](https://www.jobbank.gc.ca/jobsearch/jobposting/50807489) | Englobe Corp. | Saskatoon, SK | ~$57k/yr | 2026-11-26 |
 | [structural engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50786245) | Driftstone Consulting Inc. | Regina, SK | ~$75k/yr | 2026-11-23 |
-| [engineer, computer integrated manufacturing (CIM)](https://www.jobbank.gc.ca/jobsearch/jobposting/50780343) | NPA WorldWide | Rocanville, SK | ~$45k/yr | 2026-11-19 |
 
 ## Various locations
 
