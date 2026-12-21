@@ -1,8 +1,8 @@
 # Chemistry & materials jobs in Canada
 
-29 open postings, updated 2026-12-20. Grouped by province, newest first. [Back to all fields](../README.md)
+27 open postings, updated 2026-12-21. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Quebec (10)](#quebec) · [Ontario (7)](#ontario) · [British Columbia (5)](#british-columbia) · [Alberta (4)](#alberta) · [Manitoba (3)](#manitoba)
+[Quebec (9)](#quebec) · [Ontario (6)](#ontario) · [British Columbia (5)](#british-columbia) · [Alberta (4)](#alberta) · [Manitoba (3)](#manitoba)
 
 ## Quebec
 
@@ -17,13 +17,11 @@
 | [chemical technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50841569) | LABORATOIRES KABS INC. | Saint-Hubert, QC | ~$42k/yr | 2026-11-30 |
 | [chemical technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50753246) | Blue Solutions Canada Inc | Boucherville, QC | ~$70k/yr | 2026-11-18 |
 | [biochemistry laboratory technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50714791) | Les Pêcheries Marinard | Gaspé, QC | ~$55k/yr | 2026-11-12 |
-| [materials scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50548848) | Nord Quantique | Sherbrooke, QC | ~$114k/yr | 2026-10-21 |
 
 ## Ontario
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
-| [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50917897) | Mercor | Toronto, ON | ~$127k/yr | 2026-12-13 |
 | [chemical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50879524) | Asahi Refining Canada Limited | Brampton, ON | ~$90k/yr | 2026-12-07 |
 | [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50864972) | Future Transfer Co. Inc. | Tillsonburg, ON | ~$45k/yr | 2026-12-04 |
 | [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50814725) | Future Transfer Co. Inc. | Aylmer, ON | ~$43k/yr | 2026-11-27 |

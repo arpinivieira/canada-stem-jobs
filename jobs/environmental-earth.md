@@ -1,8 +1,8 @@
 # Environmental & earth sciences jobs in Canada
 
-75 open postings, updated 2026-12-20. Grouped by province, newest first. [Back to all fields](../README.md)
+77 open postings, updated 2026-12-21. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (19)](#ontario) · [Alberta (11)](#alberta) · [British Columbia (11)](#british-columbia) · [Quebec (10)](#quebec) · [New Brunswick (9)](#new-brunswick) · [Nova Scotia (5)](#nova-scotia) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (2)](#various-locations) · [Saskatchewan (2)](#saskatchewan)
+[Ontario (18)](#ontario) · [Alberta (13)](#alberta) · [British Columbia (12)](#british-columbia) · [Quebec (10)](#quebec) · [New Brunswick (9)](#new-brunswick) · [Nova Scotia (5)](#nova-scotia) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (2)](#various-locations) · [Saskatchewan (2)](#saskatchewan)
 
 ## Ontario
 
@@ -25,13 +25,14 @@
 | [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50940973) | Magna Mining Inc. | Greater Sudbury, ON | ~$90k/yr | 2026-11-23 |
 | [wildlife technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50918605) | AMW Pest Control | Hamilton, ON | ~$37k/yr | 2026-11-23 |
 | [forester](https://www.jobbank.gc.ca/jobsearch/jobposting/50786611) | Ontario Public Service | Sioux Lookout, ON | ~$1k/yr | 2026-11-23 |
-| [environmental health inspector](https://www.jobbank.gc.ca/jobsearch/jobposting/50769269) | Englobe Corp. | Sudbury, ON | ~$48k/yr | 2026-11-20 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50767747) | PCL Construction | Oakville, ON | ~$85k/yr | 2026-11-19 |
 
 ## Alberta
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50970587) | AtkinsRéalis Canada Inc. | Calgary, AB | ~$125k/yr | 2026-12-21 |
+| [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50971097) | RWDI | Calgary, AB | ~$90k/yr | 2026-12-18 |
 | [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50932184) | Bowron Environmental Group Ltd. | Calgary, AB | ~$58k/yr | 2026-12-15 |
 | [Junior Forest Ranger (JFR) Crew Leaders and Sub Leaders](https://jobpostings.alberta.ca/job/Various-Junior-Forest-Ranger-%28JFR%29-Crew-Leaders-and-Sub-Leaders/609017517/) | Government of Alberta | Various, AB | ~$50k/yr | 2026-12-15 |
 | [Forest Officer](https://jobpostings.alberta.ca/job/Calgary-Forest-Officer/608971517/) | Government of Alberta | Calgary, AB | ~$64k/yr | 2026-12-14 |
@@ -48,6 +49,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50970832) | RWDI | Vancouver, BC | ~$90k/yr | 2026-12-18 |
 | [environmental planner](https://www.jobbank.gc.ca/jobsearch/jobposting/50960243) | AtkinsRéalis | Vancouver, BC | ~$90k/yr | 2026-12-18 |
 | [environmental program coordinator](https://www.jobbank.gc.ca/jobsearch/jobposting/50922471) | Township of Langley | Langley, BC | ~$105k/yr | 2026-12-14 |
 | [environmental consultant (except engineer)](https://www.jobbank.gc.ca/jobsearch/jobposting/50893850) | EllisDon | Surrey, BC | ~$80k/yr | 2026-12-10 |
