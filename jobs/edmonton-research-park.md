@@ -1,13 +1,14 @@
 # Edmonton Research Park jobs
 
-Updated 2026-12-21. [Back to all fields](../README.md)
+Updated 2026-12-22. [Back to all fields](../README.md)
 
 The [Edmonton Research Park](https://edmontonresearchpark.com/) in south Edmonton has more than 50 science and technology companies. This page lists the open science and engineering jobs this project found at them. Most of these companies are small and post jobs only on their own website, so check their careers pages below too.
 
-## Open jobs (1)
+## Open jobs (2)
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior Technologist, Stable Isotope Laboratory](https://jobs.dayforcehcm.com/en-US/innovates/InnoTech/jobs/733) | InnoTech Alberta | Calgary, AB | – | 2026-12-22 |
 | [Supplier Quality Engineer](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Supplier-Quality-Engineer_REQ32950) | Teledyne | Edmonton, AB | – | 2026-12-16 |
 
 ## Companies in the park

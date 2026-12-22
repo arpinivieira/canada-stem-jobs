@@ -1,13 +1,14 @@
 # Chemistry & materials jobs in Canada
 
-27 open postings, updated 2026-12-21. Grouped by province, newest first. [Back to all fields](../README.md)
+30 open postings, updated 2026-12-22. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Quebec (9)](#quebec) · [Ontario (6)](#ontario) · [British Columbia (5)](#british-columbia) · [Alberta (4)](#alberta) · [Manitoba (3)](#manitoba)
+[Quebec (10)](#quebec) · [Ontario (7)](#ontario) · [British Columbia (6)](#british-columbia) · [Alberta (4)](#alberta) · [Manitoba (3)](#manitoba)
 
 ## Quebec
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50977053) | MediLumine Inc. | Montréal, QC | ~$75k/yr | 2026-12-22 |
 | [quality control chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50943765) | Laboratoire Expert Inc | Rouyn-Noranda, QC | ~$70k/yr | 2026-12-17 |
 | [chemistry researcher](https://www.jobbank.gc.ca/jobsearch/jobposting/50943107) | NuChem Sciences Inc. | Lévis, QC | ~$55k/yr | 2026-12-17 |
 | [chemical technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942704) | Laboratoires KABS Inc. | Saint-Hubert, QC | ~$43k/yr | 2026-12-17 |
@@ -22,6 +23,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50973479) | Mercor | Toronto, ON | ~$127k/yr | 2026-12-13 |
 | [chemical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50879524) | Asahi Refining Canada Limited | Brampton, ON | ~$90k/yr | 2026-12-07 |
 | [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50864972) | Future Transfer Co. Inc. | Tillsonburg, ON | ~$45k/yr | 2026-12-04 |
 | [formulation technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50814725) | Future Transfer Co. Inc. | Aylmer, ON | ~$43k/yr | 2026-11-27 |
@@ -33,6 +35,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [quality control chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50974280) | Trafa Pharmaceutical Inc. | Delta, BC | ~$75k/yr | 2026-12-21 |
 | [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50947138) | Careers in Ag - Agricultural Manufacturers of Canada | Surrey, BC | ~$78k/yr | 2026-12-17 |
 | [chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50922309) | Cloverdale Paint Inc. | Surrey, BC | ~$73k/yr | 2026-12-14 |
 | [analytical chemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50897685) | Dr. Ma's Laboratories Inc. | Burnaby, BC | ~$75k/yr | 2026-12-10 |
@@ -43,9 +46,9 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50977092) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-12-22 |
 | [External Corrosion Threat Lead - US East System](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Calgary-Alberta/External-Corrosion-Threat-Lead---US-East-System_JR-11487-1) | TC Energy | Calgary, AB | – | 2026-12-07 |
 | [analytical chemistry technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50879347) | Isobrine Solutions Inc | Edmonton, AB | ~$39k/yr | 2026-12-07 |
-| [laboratory assistant - applied chemistry](https://www.jobbank.gc.ca/jobsearch/jobposting/50876746) | TC Scientific Inc. | Edmonton, AB | ~$40k/yr | 2026-12-07 |
 | [medical biochemist](https://www.jobbank.gc.ca/jobsearch/jobposting/50593266) | Alberta Precision Laboratories | Calgary, AB | ~$152k/yr | 2026-10-27 |
 
 ## Manitoba
