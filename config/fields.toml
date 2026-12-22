@@ -11,8 +11,8 @@
 
 [exclude]
 titles = [
-  'software', 'developer', 'programmer', '\bweb\b', 'full.?stack', 'front.?end', 'back.?end',
-  'devops', '\bit\b', 'information technology', 'computer (systems|network)', 'network (engineer|administrator|technician)',
+  'software', 'developer', '(?<!statistical )programmer', '\bweb\b', 'full.?stack', 'front.?end', 'back.?end',
+  'dev(sec)?ops', 'site reliability', 'infrastructure solutions', '\bit\b', 'information technology', 'computer (systems|network)', 'network (engineer|administrator|technician)',
   'cyber', 'network', 'security analyst', 'database administrator', 'salesforce', '\bsap\b', '\berp\b', 'cloud', 'data engineer',
   'machine learning engineer', 'tester', 'help ?desk',
   # Trades and operator roles that share words with science titles
@@ -92,7 +92,8 @@ slug = "data-research"
 name = "Science data & research"
 titles = [
   'data (analyst|scientist)', 'statistic', 'biostatistic', 'epidemiolog', '\bgis\b', 'geomatic', 'research (associate|assistant|coordinator|scientist|analyst|officer|technician|manager|engineer)',
-  'scientist', 'applications? (scientist|specialist|chemist)', 'regulatory affairs', 'clinical research', 'r ?& ?d',
+  'scientist', 'applications? (scientist|specialist|chemist)', 'regulatory affairs', 'clinical (research|trial|data)', 'medical writer', 'scientific writer',
+  'medical science liaison', 'global study manager', 'r ?& ?d',
   'postdoc', 'research fellow', 'mathematician',
 ]
 keywords = [

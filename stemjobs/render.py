@@ -29,7 +29,9 @@ def _salary(job: dict) -> str:
 def _where(job: dict) -> str:
     place = ', '.join(p for p in (job.get('city'), job.get('province')) if p)
     work = job.get('work_location')
-    return _cell(f'{place} ({work})' if work and work != 'on-site' else place)
+    if work and work != 'on-site':
+        place = f'{place} ({work})' if place else f'{work.capitalize()}, Canada' if work == 'remote' else work
+    return _cell(place)
 
 
 def _table(jobs: list[dict]) -> list[str]:
@@ -72,7 +74,9 @@ def readme_section(all_fields, jobs: list[dict], today: date) -> str:
         lines.append(f'| {f.name} | {len(by_field[f.slug])} | [jobs/{f.slug}.md](jobs/{f.slug}.md) |')
     lines += ['', 'By province: ' + ' · '.join(f'{PROVINCES.get(p, "Various locations")} {n}' for p, n in provinces.most_common())]
     lines += ['', 'In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-research-park.md), '
-              'with links to every company\'s careers page.']
+              'with links to every company\'s careers page.',
+              '', 'Working from home? See [remote jobs open to people in Canada](jobs/remote.md), '
+              'including US employers that hire here.']
     for f in all_fields:
         lines += ['', f'### {f.name}', ''] + _table(_newest(by_field[f.slug])[:README_ROWS])
         lines += ['', f'[All {len(by_field[f.slug])} {f.name.lower()} jobs →](jobs/{f.slug}.md)']
@@ -111,6 +115,25 @@ def research_park_page(jobs: list[dict], today: date) -> str:
     return '\n'.join(lines) + '\n'
 
 
+def remote_page(jobs: list[dict], today: date) -> str:
+    """Remote jobs open to people in Canada, with US employers on their own."""
+    emps = tomllib.loads((CONFIG / 'employers.toml').read_text(encoding='utf-8'))['employer']
+    us = {e['name'] for e in emps if e.get('us')}
+    remote = [j for j in jobs if j.get('work_location') == 'remote']
+    groups = (('US employers hiring in Canada', [j for j in remote if j.get('source') in us]),
+              ('Other employers', [j for j in remote if j.get('source') not in us]))
+    lines = ['# Remote jobs open to people in Canada', '',
+             f'{len(remote)} open postings, updated {today.isoformat()}. [Back to all fields](../README.md)', '',
+             'Each posting lists Canada, or a place in Canada, as a location. Some are limited to certain '
+             'provinces, so check the posting before you apply.']
+    for title, group in groups:
+        lines += ['', f'## {title} ({len(group)})', '']
+        lines += _table(_newest(group)) if group else ['None found today.']
+    lines += ['', 'US employers checked: ' + ', '.join(sorted(us)) + '. '
+              'To add one, edit [`config/employers.toml`](../config/employers.toml).']
+    return '\n'.join(lines) + '\n'
+
+
 def render_all(jobs: list[dict], today: date) -> None:
     all_fields = fields()[0]
     JOBS_DIR.mkdir(exist_ok=True)
@@ -118,6 +141,7 @@ def render_all(jobs: list[dict], today: date) -> None:
         mine = [j for j in jobs if f.slug in j['fields']]
         (JOBS_DIR / f'{f.slug}.md').write_text(field_page(f, mine, today), encoding='utf-8')
     (JOBS_DIR / 'edmonton-research-park.md').write_text(research_park_page(jobs, today), encoding='utf-8')
+    (JOBS_DIR / 'remote.md').write_text(remote_page(jobs, today), encoding='utf-8')
     text = README.read_text(encoding='utf-8') if README.exists() else f'{START}\n{END}\n'
     section = readme_section(all_fields, jobs, today)
     if START in text and END in text:

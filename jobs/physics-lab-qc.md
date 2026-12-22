@@ -1,8 +1,8 @@
 # Physics, lab & quality jobs in Canada
 
-238 open postings, updated 2026-12-21. Grouped by province, newest first. [Back to all fields](../README.md)
+239 open postings, updated 2026-12-21. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Saskatchewan (79)](#saskatchewan) · [Ontario (43)](#ontario) · [Quebec (31)](#quebec) · [New Brunswick (27)](#new-brunswick) · [Newfoundland and Labrador (21)](#newfoundland-and-labrador) · [Various locations (13)](#various-locations) · [Alberta (9)](#alberta) · [British Columbia (7)](#british-columbia) · [Manitoba (5)](#manitoba) · [Nova Scotia (3)](#nova-scotia)
+[Saskatchewan (79)](#saskatchewan) · [Ontario (43)](#ontario) · [Quebec (31)](#quebec) · [New Brunswick (27)](#new-brunswick) · [Newfoundland and Labrador (21)](#newfoundland-and-labrador) · [Various locations (14)](#various-locations) · [Alberta (9)](#alberta) · [British Columbia (7)](#british-columbia) · [Manitoba (5)](#manitoba) · [Nova Scotia (3)](#nova-scotia)
 
 ## Saskatchewan
 
@@ -243,6 +243,7 @@
 | [cytotechnologist - medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50900546) | Horizon Health Network | Various locations | ~$58k/yr | 2026-12-11 |
 | [medical laboratory assistant](https://www.jobbank.gc.ca/jobsearch/jobposting/50892227) | Island Health | Various locations | ~$85k/yr | 2026-12-09 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50837038) | Horizon Health Network | Various locations | ~$49k/yr | 2026-11-30 |
+| [Manager, Professional Services - Lab Automation / Luma](https://www.dotmatics.com/jobs/apply?gh_jid=4753584005) | Dotmatics | Remote, Canada | – | 2026-11-25 |
 | [tissue technologist - medical laboratory](https://www.jobbank.gc.ca/jobsearch/jobposting/50790908) | Vitalité Health Network | Various locations | ~$58k/yr | 2026-11-24 |
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50649240) | Réseau de santé Vitalité | Various locations | ~$69k/yr | 2026-11-03 |
 | [physicist](https://www.jobbank.gc.ca/jobsearch/jobposting/50635473) | Nord Quantique | Various locations | ~$115k/yr | 2026-11-02 |

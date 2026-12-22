@@ -55,6 +55,29 @@ def collect(keyword_limit: int | None, max_pages: int, log, today: date,
     keywords = sorted({k for f in fields()[0] for k in f.keywords})
     if keyword_limit:
         keywords = keywords[:keyword_limit]
+
+    def read_employers(todo: list[dict]) -> list[dict]:
+        """Read each employer's site into `found`; return the ones that failed."""
+        broken = []
+        for emp in todo:
+            try:
+                results = employers.SYSTEMS[emp['system']][0](emp, today)
+            except Exception as err:
+                broken.append(emp)
+                log(f'  ! {emp["name"]} failed: {err}')
+                continue
+            kept = 0
+            for job in results:
+                slugs = classify(job['title'])
+                if slugs and job['id'] not in found:
+                    found[job['id']] = {**job, 'fields': slugs, 'system': emp['system']}
+                    kept += 1
+            log(f'  {emp["name"]}: {len(results)} postings in Canada, {kept} STEM')
+        return broken
+
+    # Employers go first, so that any that turn us away get a second try after
+    # the Job Bank searches, when their rate limit has had time to reset.
+    retry = read_employers(employers.employers() if with_employers else [])
     for i, kw in enumerate(keywords, 1):
         try:
             results = jobbank.search(kw, max_pages=max_pages)
@@ -71,21 +94,12 @@ def collect(keyword_limit: int | None, max_pages: int, log, today: date,
                 kept += 1
         log(f'  [{i}/{len(keywords)}] {kw}: {len(results)} results, {kept} new STEM postings')
 
-    for emp in (employers.employers() if with_employers else []):
-        list_jobs, _ = employers.SYSTEMS[emp['system']]
-        try:
-            results = list_jobs(emp, today)
-        except Exception as err:
-            failed.add(emp['name'])
-            log(f'  ! {emp["name"]} failed: {err}')
-            continue
-        kept = 0
-        for job in results:
-            slugs = classify(job['title'])
-            if slugs and job['id'] not in found:
-                found[job['id']] = {**job, 'fields': slugs, 'system': emp['system']}
-                kept += 1
-        log(f'  {emp["name"]}: {len(results)} postings in Canada, {kept} STEM')
+    if retry:
+        log('Trying again: ' + ', '.join(e['name'] for e in retry))
+        still_broken = read_employers(retry)
+        failed |= {e['name'] for e in still_broken}
+        if still_broken:  # shows as a warning on the GitHub Actions run page
+            log('::warning::Not updated today: ' + ', '.join(e['name'] for e in still_broken))
     return found, failed
 
 

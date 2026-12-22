@@ -29,6 +29,9 @@ from .config import CONFIG
 
 USER_AGENT = 'canada-stem-jobs/1.0 (public job list; +https://github.com/arpinivieira/canada-stem-jobs)'
 DELAY = 3.0
+# Workday counts requests from one address across every employer it hosts, so all
+# its sites share one, slower, queue.
+SHARED_DELAY = {'myworkdayjobs.com': 6.0}
 _last: dict[str, float] = {}
 
 PROVINCE_NAMES = {v.lower(): k for k, v in PROVINCES.items()}
@@ -40,7 +43,11 @@ def employers() -> list[dict]:
 
 def _request(url: str, data: dict | None = None) -> str:
     host = url.split('/')[2]
-    wait = _last.get(host, 0) + DELAY - time.monotonic()
+    delay = DELAY
+    for domain, seconds in SHARED_DELAY.items():
+        if host.endswith(domain):
+            host, delay = domain, seconds
+    wait = _last.get(host, 0) + delay - time.monotonic()
     if wait > 0:
         time.sleep(wait)
     headers = {'User-Agent': USER_AGENT, 'Accept': 'application/json, text/html'}
@@ -80,6 +87,9 @@ def parse_place(text: str | None) -> tuple[str | None, str | None]:
     if text.strip().upper() in PROVINCES:  # just a province, such as 'AB'
         return None, text.strip().upper()
     text = re.sub(r'^\s*Canada\s*-\s*', '', text)  # 'Canada - Edmonton, AB'
+    if re.search(r'\bremote\b', text, re.I):  # 'Canada-Ontario-Remote', 'Remote - Canada': no city
+        lower = text.lower()
+        return None, next((code for name, code in PROVINCE_NAMES.items() if name in lower), None)
     text = re.sub(r',\s*QB\b', ', QC', text)  # a common typo for Quebec
     m = re.match(r'\s*CA-([A-Z]{2})-(.+)', text)  # 'CA-AB-Calgary'
     if m and m.group(1) in PROVINCES:
@@ -174,10 +184,13 @@ def _canada_facet(facets: list[dict]) -> dict:
 def workday_details(job: dict) -> dict:
     info = json.loads(_request(job['api_url'])).get('jobPostingInfo', {})
     desc = _text(info.get('jobDescription'))
-    city, prov = parse_place(info.get('location'))
+    places = [info.get('location') or '', *(info.get('additionalLocations') or [])]
+    # Postings open in several countries: show the Canadian place, not the first one.
+    place = next((p for p in places if 'canada' in p.lower() or parse_place(p)[1]), places[0])
+    city, prov = parse_place(place)
     out = {
         'description': desc,
-        'work_location': _remote(info.get('remoteType')),
+        'work_location': _remote(info.get('remoteType')) or ('remote' if 'remote' in place.lower() else None),
         'expires': info.get('endDate'),
         'posted': info.get('startDate'),
         'employment_terms': info.get('timeType'),
@@ -299,6 +312,42 @@ def smartrecruiters_details(job: dict) -> dict:
     return out
 
 
+# --- Greenhouse (public job board API) ------------------------------------
+
+GH_API = 'https://boards-api.greenhouse.io/v1/boards'
+
+
+def greenhouse_jobs(emp: dict, today: date) -> list[dict]:
+    jobs = []
+    for p in json.loads(_request(f"{GH_API}/{emp['board']}/jobs")).get('jobs', []):
+        # 'Salt Lake City, Utah; Toronto, Ontario': keep the Canadian place, skip postings without one.
+        places = [x.strip() for x in ((p.get('location') or {}).get('name') or '').split(';')]
+        place = next((x for x in places if 'canada' in x.lower() or parse_place(x)[1]), None)
+        if not place:
+            continue
+        city, prov = parse_place(place)
+        jobs.append({
+            'id': f"{emp['slug']}-{p['id']}",
+            'source': emp['name'],
+            'url': p['absolute_url'],
+            'api_url': f"{GH_API}/{emp['board']}/jobs/{p['id']}",
+            'title': p.get('title', '').strip(),
+            'employer': emp['name'],
+            'city': None if (city or '').lower() == 'canada' else city,
+            'province': prov,
+            'posted': (p.get('first_published') or '')[:10] or None,
+            'work_location': _remote(place),
+        })
+    return jobs
+
+
+def greenhouse_details(job: dict) -> dict:
+    info = json.loads(_request(job['api_url']))
+    desc = _text(html.unescape(info.get('content') or ''))
+    return {'description': desc, 'expires': (info.get('application_deadline') or '')[:10] or None,
+            **salary_from_text(desc)}
+
+
 # --- XML job feeds published for job boards (Indeed format) ---------------
 
 _FEEDS: dict[str, list[dict]] = {}
@@ -387,5 +436,6 @@ SYSTEMS = {
     'workday': (workday_jobs, workday_details),
     'successfactors': (successfactors_jobs, successfactors_details),
     'smartrecruiters': (smartrecruiters_jobs, smartrecruiters_details),
+    'greenhouse': (greenhouse_jobs, greenhouse_details),
     'xmlfeed': (xmlfeed_jobs, xmlfeed_details),
 }

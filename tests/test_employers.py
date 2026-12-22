@@ -73,5 +73,44 @@ class NewSourcesTest(unittest.TestCase):
             e._FEEDS.pop('feed', None)
 
 
+class RemoteAbroadTest(unittest.TestCase):
+    def test_remote_places_have_no_city(self):
+        from stemjobs.employers import parse_place
+        self.assertEqual(parse_place('Canada-Ontario-Remote'), (None, 'ON'))
+        self.assertEqual(parse_place('Remote - Canada'), (None, None))
+
+    def test_greenhouse_keeps_only_postings_open_to_canada(self):
+        import json
+        from datetime import date
+        from unittest import mock
+        from stemjobs import employers as e
+        post = lambda n, place: {'id': n, 'title': 'Scientist', 'absolute_url': 'u', 'location': {'name': place},
+                                 'first_published': '2026-12-01T00:00:00-05:00'}
+        body = json.dumps({'jobs': [post(1, 'Remote - Canada'), post(2, 'Remote - USA'),
+                                    post(3, 'Salt Lake City, Utah; Toronto, Ontario')]})
+        with mock.patch.object(e, '_request', lambda url, data=None: body):
+            jobs = e.greenhouse_jobs({'slug': 'x', 'name': 'X', 'board': 'x'}, date(2026, 12, 21))
+        self.assertEqual([j['id'] for j in jobs], ['x-1', 'x-3'])
+        self.assertEqual(jobs[0]['work_location'], 'remote')
+        self.assertEqual((jobs[1]['city'], jobs[1]['province']), ('Toronto', 'ON'))
+
+    def test_workday_details_prefer_the_canadian_place(self):
+        import json
+        from unittest import mock
+        from stemjobs import employers as e
+        body = json.dumps({'jobPostingInfo': {'jobDescription': 'x', 'location': 'US-NC-Remote',
+                                              'additionalLocations': ['Canada-Ontario-Remote']}})
+        with mock.patch.object(e, '_request', lambda url, data=None: body):
+            d = e.workday_details({'api_url': 'u'})
+        self.assertEqual((d['province'], d['work_location']), ('ON', 'remote'))
+
+    def test_new_title_rules(self):
+        from stemjobs.classify import classify
+        self.assertTrue(classify('Statistical Programmer'))
+        self.assertTrue(classify('Principal Medical Writer'))
+        self.assertFalse(classify('DevSecOps Engineer'))
+        self.assertFalse(classify('Programmer Analyst'))
+
+
 if __name__ == '__main__':
     unittest.main()

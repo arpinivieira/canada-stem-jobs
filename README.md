@@ -8,7 +8,7 @@ You can also [match your resume](#match-your-resume-with-your-own-ai) against th
 
 ## How it works
 
-Every morning a [GitHub Action](.github/workflows/update.yml) runs about 70 science and engineering searches on [Job Bank Canada](https://www.jobbank.gc.ca), the federal government's public job board. It also checks the career sites of employers who post only there. So far that's the Government of Alberta, Dow, Suncor, Cenovus, Shell, TC Energy and Enbridge, listed in [`config/employers.toml`](config/employers.toml).
+Every morning a [GitHub Action](.github/workflows/update.yml) runs about 70 science and engineering searches on [Job Bank Canada](https://www.jobbank.gc.ca), the federal government's public job board. It also checks the career sites of employers who post only there. In Alberta that includes the provincial government, Dow, Suncor, Cenovus, Shell, TC Energy and Enbridge. It also covers some US employers with jobs open to people in Canada, and their remote jobs are on the [remote page](jobs/remote.md). The full list is in [`config/employers.toml`](config/employers.toml).
 
 It keeps the postings whose title fits one of the six fields, reads each new one for its details, and drops the ones that have closed. Everything it finds goes into [`data/jobs.json`](data/jobs.json) and [`data/jobs.csv`](data/jobs.csv).
 
@@ -16,20 +16,22 @@ Each job links to the original posting, so apply there. Check the details first:
 
 <!-- JOBS:START -->
 
-**690 open postings** · updated 2026-12-21
+**693 open postings** · updated 2026-12-21
 
 | Field | Open jobs | Full list |
 | --- | --- | --- |
 | Chemistry & materials | 27 | [jobs/chemistry-materials.md](jobs/chemistry-materials.md) |
 | Life sciences & biotech | 87 | [jobs/life-sciences.md](jobs/life-sciences.md) |
 | Environmental & earth sciences | 77 | [jobs/environmental-earth.md](jobs/environmental-earth.md) |
-| Engineering (non-software) | 326 | [jobs/engineering.md](jobs/engineering.md) |
-| Physics, lab & quality | 238 | [jobs/physics-lab-qc.md](jobs/physics-lab-qc.md) |
+| Engineering (non-software) | 328 | [jobs/engineering.md](jobs/engineering.md) |
+| Physics, lab & quality | 239 | [jobs/physics-lab-qc.md](jobs/physics-lab-qc.md) |
 | Science data & research | 39 | [jobs/data-research.md](jobs/data-research.md) |
 
-By province: Ontario 162 · Quebec 101 · Saskatchewan 95 · Alberta 93 · British Columbia 66 · New Brunswick 64 · Newfoundland and Labrador 39 · Nova Scotia 33 · Various locations 20 · Manitoba 14 · Prince Edward Island 2 · Yukon 1
+By province: Ontario 162 · Quebec 101 · Saskatchewan 95 · Alberta 93 · British Columbia 66 · New Brunswick 64 · Newfoundland and Labrador 39 · Nova Scotia 33 · Various locations 23 · Manitoba 14 · Prince Edward Island 2 · Yukon 1
 
 In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-research-park.md), with links to every company's careers page.
+
+Working from home? See [remote jobs open to people in Canada](jobs/remote.md), including US employers that hire here.
 
 ### Chemistry & materials
 
@@ -117,7 +119,7 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 | [electrical engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50966492) | Perfect Heating & Air-Conditioning | Drayton Valley, AB | ~$52k/yr | 2026-12-20 |
 | [bridge engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50966384) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$66k/yr | 2026-12-20 |
 
-[All 326 engineering (non-software) jobs →](jobs/engineering.md)
+[All 328 engineering (non-software) jobs →](jobs/engineering.md)
 
 ### Physics, lab & quality
 
@@ -139,7 +141,7 @@ In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-resear
 | [medical laboratory technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50969130) | Saskatchewan Health Authority | Yorkton, SK | ~$75k/yr | 2026-12-21 |
 | [nuclear medicine technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50969129) | Saskatchewan Health Authority | Saskatoon, SK | ~$71k/yr | 2026-12-21 |
 
-[All 238 physics, lab & quality jobs →](jobs/physics-lab-qc.md)
+[All 239 physics, lab & quality jobs →](jobs/physics-lab-qc.md)
 
 ### Science data & research
 

@@ -8,6 +8,7 @@
 #   SuccessFactors  the career site has /search/ and /job/ pages
 #                 (set `location` to narrow a big national site)
 #   SmartRecruiters `company` is the name in careers.smartrecruiters.com/<company>
+#   Greenhouse    `board` is the name in boards.greenhouse.io/<board>
 #   xmlfeed       an XML job feed the employer publishes for job boards (`url`)
 #
 # Sites that only load jobs through a path their robots.txt blocks (for
@@ -88,3 +89,19 @@ slug = "chandos"
 name = "Chandos Construction"
 system = "smartrecruiters"
 company = "Chandos"
+
+# US employers with jobs open to people in Canada (`us = true` lists their
+# remote jobs under "US employers" on jobs/remote.md).
+[[employer]]
+slug = "dotmatics"
+name = "Dotmatics"
+system = "greenhouse"
+board = "dotmatics"
+us = true
+
+[[employer]]
+slug = "planet"
+name = "Planet Labs"
+system = "greenhouse"
+board = "planetlabs"
+us = true

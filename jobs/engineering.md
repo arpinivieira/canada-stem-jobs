@@ -1,8 +1,8 @@
 # Engineering (non-software) jobs in Canada
 
-326 open postings, updated 2026-12-21. Grouped by province, newest first. [Back to all fields](../README.md)
+328 open postings, updated 2026-12-21. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (92)](#ontario) · [Alberta (60)](#alberta) · [Quebec (46)](#quebec) · [British Columbia (39)](#british-columbia) · [Nova Scotia (26)](#nova-scotia) · [New Brunswick (25)](#new-brunswick) · [Newfoundland and Labrador (16)](#newfoundland-and-labrador) · [Saskatchewan (11)](#saskatchewan) · [Various locations (6)](#various-locations) · [Manitoba (3)](#manitoba) · [Prince Edward Island (1)](#prince-edward-island) · [Yukon (1)](#yukon)
+[Ontario (92)](#ontario) · [Alberta (60)](#alberta) · [Quebec (46)](#quebec) · [British Columbia (39)](#british-columbia) · [Nova Scotia (26)](#nova-scotia) · [New Brunswick (25)](#new-brunswick) · [Newfoundland and Labrador (16)](#newfoundland-and-labrador) · [Saskatchewan (11)](#saskatchewan) · [Various locations (8)](#various-locations) · [Manitoba (3)](#manitoba) · [Prince Edward Island (1)](#prince-edward-island) · [Yukon (1)](#yukon)
 
 ## Ontario
 
@@ -366,9 +366,11 @@
 | [electrical engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50942652) | Englobe Corp. | Various locations (hybrid) | ~$68k/yr | 2026-12-17 |
 | [civil engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50942184) | Public Service Commission, Government of Nova Scotia | Various locations | ~$66k/yr | 2026-12-17 |
 | [chemical process technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50937669) | PEnG | Various locations | ~$70k/yr | 2026-12-16 |
+| [PCB Design Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8470546) | Planet Labs | Remote, Canada | – | 2026-12-09 |
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50868565) | Englobe Corp. | Various locations (hybrid) | ~$89k/yr | 2026-12-05 |
 | [Pipeline Integrity Engineer / Technologist - Class & HCA](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Houston-Office-TC-Energy-Center/Pipeline-Integrity-Engineer---Technologist---Class---HCA_JR-11450) | TC Energy | 2 Locations | – | 2026-12-04 |
 | [mining engineering technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50753358) | Orezone Québec Inc. | Various locations | ~$72k/yr | 2026-11-18 |
+| [Scientific Support Engineer / ELN/Luma](https://www.dotmatics.com/jobs/apply?gh_jid=4753150005) | Dotmatics | Remote, Canada | – | 2026-11-18 |
 
 ## Manitoba
 
