@@ -104,6 +104,21 @@ class RemoteAbroadTest(unittest.TestCase):
             d = e.workday_details({'api_url': 'u'})
         self.assertEqual((d['province'], d['work_location']), ('ON', 'remote'))
 
+    def test_sitemap_keeps_canadian_jobs(self):
+        from datetime import date
+        from unittest import mock
+        from stemjobs import employers as e
+        base = 'https://x.example/job/'
+        xml = ''.join(f'<url><loc>{base}{u}</loc></url>' for u in
+                      ('Canada-Ontario-Remote/Global-Study-Manager_R1', 'Poland-Remote/Biostatistician_R2'))
+        with mock.patch.object(e, '_request', lambda url, data=None: xml):
+            jobs = e.sitemap_jobs({'slug': 'x', 'name': 'X', 'url': 'u'}, date(2026, 12, 21))
+        self.assertEqual([(j['id'], j['title'], j['province'], j['work_location']) for j in jobs],
+                         [('x-R1', 'Global Study Manager', 'ON', 'remote')])
+        page = '<script type="application/ld+json">{"title":"Global Study Manager","datePosted":"2026-12-01","description":"Hi"}</script>'
+        with mock.patch.object(e, '_request', lambda url, data=None, accept=None: page):
+            self.assertEqual(e.sitemap_details(jobs[0])['posted'], '2026-12-01')
+
     def test_new_title_rules(self):
         from stemjobs.classify import classify
         self.assertTrue(classify('Statistical Programmer'))

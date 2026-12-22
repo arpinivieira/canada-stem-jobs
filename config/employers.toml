@@ -9,6 +9,7 @@
 #                 (set `location` to narrow a big national site)
 #   SmartRecruiters `company` is the name in careers.smartrecruiters.com/<company>
 #   Greenhouse    `board` is the name in boards.greenhouse.io/<board>
+#   sitemap       a job sitemap named in the site's robots.txt (`url`)
 #   xmlfeed       an XML job feed the employer publishes for job boards (`url`)
 #
 # Sites that only load jobs through a path their robots.txt blocks (for
@@ -104,4 +105,11 @@ slug = "planet"
 name = "Planet Labs"
 system = "greenhouse"
 board = "planetlabs"
+us = true
+
+[[employer]]
+slug = "parexel"
+name = "Parexel"
+system = "sitemap"
+url = "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/siteMap.xml"
 us = true

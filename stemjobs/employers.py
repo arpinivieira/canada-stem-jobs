@@ -31,7 +31,7 @@ USER_AGENT = 'canada-stem-jobs/1.0 (public job list; +https://github.com/arpiniv
 DELAY = 3.0
 # Workday counts requests from one address across every employer it hosts, so all
 # its sites share one, slower, queue.
-SHARED_DELAY = {'myworkdayjobs.com': 6.0}
+SHARED_DELAY = {'myworkdayjobs.com': 6.0, 'myworkdaysite.com': 6.0}
 _last: dict[str, float] = {}
 
 PROVINCE_NAMES = {v.lower(): k for k, v in PROVINCES.items()}
@@ -41,7 +41,8 @@ def employers() -> list[dict]:
     return tomllib.loads((CONFIG / 'employers.toml').read_text(encoding='utf-8'))['employer']
 
 
-def _request(url: str, data: dict | None = None) -> str:
+def _request(url: str, data: dict | None = None,
+             accept: str = 'application/json, text/html, */*;q=0.8') -> str:
     host = url.split('/')[2]
     delay = DELAY
     for domain, seconds in SHARED_DELAY.items():
@@ -50,7 +51,7 @@ def _request(url: str, data: dict | None = None) -> str:
     wait = _last.get(host, 0) + delay - time.monotonic()
     if wait > 0:
         time.sleep(wait)
-    headers = {'User-Agent': USER_AGENT, 'Accept': 'application/json, text/html'}
+    headers = {'User-Agent': USER_AGENT, 'Accept': accept}
     body = None
     if data is not None:
         body = json.dumps(data).encode()
@@ -348,6 +349,42 @@ def greenhouse_details(job: dict) -> dict:
             **salary_from_text(desc)}
 
 
+# --- Sitemaps that employers publish for crawlers (listed in robots.txt) ---
+
+def sitemap_jobs(emp: dict, today: date) -> list[dict]:
+    jobs = []
+    for url in re.findall(r'<loc>(.*?)</loc>', _request(emp['url'])):
+        # .../job/Canada-Ontario-Remote/Global-Study-Manager_R0000048718
+        m = re.search(r'/job/([^/]+)/([^/]+)_([\w-]+)$', html.unescape(url).strip())
+        if not m or 'canada' not in m.group(1).lower():
+            continue
+        city, prov = parse_place(m.group(1))
+        jobs.append({
+            'id': f"{emp['slug']}-{m.group(3)}",
+            'source': emp['name'],
+            'url': html.unescape(url).strip(),
+            'title': re.sub(r'-+', ' ', m.group(2)).strip(),  # the page's own title replaces this
+            'employer': emp['name'],
+            'city': city,
+            'province': prov,
+            'posted': None,
+            'work_location': _remote(m.group(1)),
+        })
+    return jobs
+
+
+def sitemap_details(job: dict) -> dict:
+    page = _request(job['url'], accept='text/html')  # asked for JSON, Workday sends only a redirect
+    m = re.search(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        raise ValueError('no job data on the page')
+    info = json.loads(m.group(1), strict=False)
+    desc = _text(info.get('description'))
+    return {'title': html.unescape(info.get('title') or job['title']), 'description': desc,
+            'posted': (info.get('datePosted') or '')[:10] or None,
+            'expires': (info.get('validThrough') or '')[:10] or None, **salary_from_text(desc)}
+
+
 # --- XML job feeds published for job boards (Indeed format) ---------------
 
 _FEEDS: dict[str, list[dict]] = {}
@@ -437,5 +474,6 @@ SYSTEMS = {
     'successfactors': (successfactors_jobs, successfactors_details),
     'smartrecruiters': (smartrecruiters_jobs, smartrecruiters_details),
     'greenhouse': (greenhouse_jobs, greenhouse_details),
+    'sitemap': (sitemap_jobs, sitemap_details),
     'xmlfeed': (xmlfeed_jobs, xmlfeed_details),
 }

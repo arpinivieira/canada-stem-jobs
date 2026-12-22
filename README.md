@@ -16,7 +16,7 @@ Each job links to the original posting, so apply there. Check the details first:
 
 <!-- JOBS:START -->
 
-**693 open postings** · updated 2026-12-21
+**695 open postings** · updated 2026-12-21
 
 | Field | Open jobs | Full list |
 | --- | --- | --- |
@@ -25,9 +25,9 @@ Each job links to the original posting, so apply there. Check the details first:
 | Environmental & earth sciences | 77 | [jobs/environmental-earth.md](jobs/environmental-earth.md) |
 | Engineering (non-software) | 328 | [jobs/engineering.md](jobs/engineering.md) |
 | Physics, lab & quality | 239 | [jobs/physics-lab-qc.md](jobs/physics-lab-qc.md) |
-| Science data & research | 39 | [jobs/data-research.md](jobs/data-research.md) |
+| Science data & research | 41 | [jobs/data-research.md](jobs/data-research.md) |
 
-By province: Ontario 162 · Quebec 101 · Saskatchewan 95 · Alberta 93 · British Columbia 66 · New Brunswick 64 · Newfoundland and Labrador 39 · Nova Scotia 33 · Various locations 23 · Manitoba 14 · Prince Edward Island 2 · Yukon 1
+By province: Ontario 164 · Quebec 101 · Saskatchewan 95 · Alberta 93 · British Columbia 66 · New Brunswick 64 · Newfoundland and Labrador 39 · Nova Scotia 33 · Various locations 23 · Manitoba 14 · Prince Edward Island 2 · Yukon 1
 
 In Edmonton? See [jobs at Edmonton Research Park companies](jobs/edmonton-research-park.md), with links to every company's careers page.
 
@@ -149,6 +149,7 @@ Working from home? See [remote jobs open to people in Canada](jobs/remote.md), i
 | --- | --- | --- | --- | --- |
 | [clinical research associate](https://www.jobbank.gc.ca/jobsearch/jobposting/50971511) | Queen's University | Kingston, ON (hybrid) | ~$81k/yr | 2026-12-21 |
 | [statistician](https://www.jobbank.gc.ca/jobsearch/jobposting/50970228) | insporos | Vancouver, BC | ~$100k/yr | 2026-12-21 |
+| [Senior Regulatory Affairs Associate/Consultant - Canadian Regulatory Strategy](https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Associate-Consultant---Canadian-Regulatory-Strategy_R0000043953-1) | Parexel | ON (remote) | – | 2026-12-18 |
 | [research scientist, physics](https://www.jobbank.gc.ca/jobsearch/jobposting/50960932) | Perimeter Institute for Theoretical Physics | Waterloo, ON | ~$8k/yr | 2026-12-18 |
 | [geomatics officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50958183) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$60k/yr | 2026-12-18 |
 | [geomatics officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50958172) | GROUPE CONSEIL UDA INC. | Beloeil, QC | ~$60k/yr | 2026-12-18 |
@@ -159,11 +160,10 @@ Working from home? See [remote jobs open to people in Canada](jobs/remote.md), i
 | [education research officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50942413) | Université du Québec | Québec, QC (hybrid) | ~$115k/yr | 2026-12-17 |
 | [Senior Data Analyst](https://jobpostings.alberta.ca/job/Edmonton-Senior-Data-Analyst/609094117/) | Government of Alberta | Edmonton, AB | ~$82k/yr | 2026-12-17 |
 | [Marketing Operations Data Analyst](https://cenovus.wd3.myworkdayjobs.com/careers/job/CA-AB-Calgary/Marketing-Operations-Data-Analyst_R-411429) | Cenovus | Calgary, AB | ~$10k/yr | 2026-12-17 |
+| [Global Study Manager](https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Canada-Ontario-Remote/Global-Study-Manager_R0000048718) | Parexel | ON (remote) | – | 2026-12-16 |
 | [data scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50937213) | Vestcor | Fredericton, NB | ~$83k/yr | 2026-12-16 |
-| [Epidemiologist](https://jobpostings.alberta.ca/job/Edmonton-Epidemiologist/609052217/) | Government of Alberta | Edmonton, AB | ~$82k/yr | 2026-12-16 |
-| [Data Analyst](https://jobpostings.alberta.ca/job/Edmonton-Data-Analyst/609016417/) | Government of Alberta | Edmonton, AB | ~$82k/yr | 2026-12-15 |
 
-[All 39 science data & research jobs →](jobs/data-research.md)
+[All 41 science data & research jobs →](jobs/data-research.md)
 
 <!-- JOBS:END -->
 
