@@ -1,6 +1,6 @@
 # Remote jobs open to people in Canada
 
-8 open postings, updated 2026-12-22. [Back to all fields](../README.md)
+8 open postings, updated 2026-12-23. [Back to all fields](../README.md)
 
 Each posting lists Canada, or a place in Canada, as a location. Some are limited to certain provinces, so check the posting before you apply.
 

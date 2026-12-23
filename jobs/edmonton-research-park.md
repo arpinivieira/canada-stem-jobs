@@ -1,6 +1,6 @@
 # Edmonton Research Park jobs
 
-Updated 2026-12-22. [Back to all fields](../README.md)
+Updated 2026-12-23. [Back to all fields](../README.md)
 
 The [Edmonton Research Park](https://edmontonresearchpark.com/) in south Edmonton has more than 50 science and technology companies. This page lists the open science and engineering jobs this project found at them. Most of these companies are small and post jobs only on their own website, so check their careers pages below too.
 
