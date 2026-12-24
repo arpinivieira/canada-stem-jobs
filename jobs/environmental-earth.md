@@ -1,8 +1,8 @@
 # Environmental & earth sciences jobs in Canada
 
-81 open postings, updated 2026-12-23. Grouped by province, newest first. [Back to all fields](../README.md)
+84 open postings, updated 2026-12-24. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Quebec (18)](#quebec) · [Ontario (17)](#ontario) · [British Columbia (12)](#british-columbia) · [Alberta (11)](#alberta) · [New Brunswick (9)](#new-brunswick) · [Nova Scotia (5)](#nova-scotia) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (2)](#various-locations) · [Saskatchewan (1)](#saskatchewan)
+[Quebec (18)](#quebec) · [Ontario (16)](#ontario) · [British Columbia (13)](#british-columbia) · [Alberta (12)](#alberta) · [New Brunswick (12)](#new-brunswick) · [Nova Scotia (4)](#nova-scotia) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (2)](#various-locations) · [Saskatchewan (1)](#saskatchewan)
 
 ## Quebec
 
@@ -46,13 +46,13 @@
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50833895) | GEMTEC Consulting Engineers and Scientists Limited | Clarington, ON | ~$62k/yr | 2026-11-29 |
 | [ecologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50803228) | MTE Consultants Inc. | Kitchener, ON | ~$64k/yr | 2026-11-25 |
 | [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50940973) | Magna Mining Inc. | Greater Sudbury, ON | ~$90k/yr | 2026-11-23 |
-| [wildlife technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50918605) | AMW Pest Control | Hamilton, ON | ~$37k/yr | 2026-11-23 |
 | [forester](https://www.jobbank.gc.ca/jobsearch/jobposting/50786611) | Ontario Public Service | Sioux Lookout, ON | ~$1k/yr | 2026-11-23 |
 
 ## British Columbia
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [environmental technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50982711) | Regional District of North Okanagan | Coldstream, BC | ~$47k/yr | 2026-12-23 |
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50970832) | RWDI | Vancouver, BC | ~$90k/yr | 2026-12-18 |
 | [environmental planner](https://www.jobbank.gc.ca/jobsearch/jobposting/50960243) | AtkinsRéalis | Vancouver, BC | ~$90k/yr | 2026-12-18 |
 | [environmental program coordinator](https://www.jobbank.gc.ca/jobsearch/jobposting/50922471) | Township of Langley | Langley, BC | ~$105k/yr | 2026-12-14 |
@@ -70,6 +70,7 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50983027) | TRIUM Environmental Inc. | Calgary, AB | ~$75k/yr | 2026-12-23 |
 | [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50970587) | AtkinsRéalis Canada Inc. | Calgary, AB | ~$125k/yr | 2026-12-21 |
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50971097) | RWDI | Calgary, AB | ~$90k/yr | 2026-12-18 |
 | [wildlife biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50932184) | Bowron Environmental Group Ltd. | Calgary, AB | ~$58k/yr | 2026-12-15 |
@@ -86,6 +87,9 @@
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50986480) | GEMTEC Consulting Engineers and Scientists Limited | Saint John, NB | ~$52k/yr | 2026-12-24 |
+| [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50986453) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$68k/yr | 2026-12-24 |
+| [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50986451) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$52k/yr | 2026-12-24 |
 | [environmental geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50921702) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$68k/yr | 2026-12-14 |
 | [environmental geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50921672) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$68k/yr | 2026-12-14 |
 | [environmental health officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50881380) | Department of Health | Fredericton, NB | ~$57k/yr | 2026-12-08 |
@@ -102,7 +106,6 @@
 | --- | --- | --- | --- | --- |
 | [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50918430) | Englobe Corp. | Dartmouth, NS | ~$68k/yr | 2026-12-13 |
 | [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50868279) | Nova Scotia Power Inc. | Sydney, NS | ~$52k/yr | 2026-12-05 |
-| [inspector, environmental health](https://www.jobbank.gc.ca/jobsearch/jobposting/50856184) | Public Service Commission, Government of Nova Scotia | Kentville, NS | ~$57k/yr | 2026-12-03 |
 | [environmental group director](https://www.jobbank.gc.ca/jobsearch/jobposting/50807966) | Confederacy of Mi?kmaw Nations | Truro, NS | ~$80k/yr | 2026-11-26 |
 | [environmental biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50807509) | Englobe Corp. | Dartmouth, NS | ~$50k/yr | 2026-11-26 |
 
