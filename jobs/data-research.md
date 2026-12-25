@@ -1,8 +1,8 @@
 # Science data & research jobs in Canada
 
-50 open postings, updated 2026-12-24. Grouped by province, newest first. [Back to all fields](../README.md)
+45 open postings, updated 2026-12-25. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Ontario (13)](#ontario) · [Quebec (13)](#quebec) · [Alberta (9)](#alberta) · [British Columbia (9)](#british-columbia) · [New Brunswick (3)](#new-brunswick) · [Various locations (1)](#various-locations) · [Prince Edward Island (1)](#prince-edward-island) · [Saskatchewan (1)](#saskatchewan)
+[Ontario (12)](#ontario) · [Quebec (11)](#quebec) · [Alberta (8)](#alberta) · [British Columbia (8)](#british-columbia) · [New Brunswick (3)](#new-brunswick) · [Various locations (1)](#various-locations) · [Prince Edward Island (1)](#prince-edward-island) · [Saskatchewan (1)](#saskatchewan)
 
 ## Ontario
 
@@ -11,7 +11,6 @@
 | [clinical research associate](https://www.jobbank.gc.ca/jobsearch/jobposting/50971511) | Queen's University | Kingston, ON (hybrid) | ~$81k/yr | 2026-12-21 |
 | [Senior Regulatory Affairs Associate/Consultant - Canadian Regulatory Strategy](https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Associate-Consultant---Canadian-Regulatory-Strategy_R0000043953-1) | Parexel | ON (remote) | – | 2026-12-18 |
 | [research scientist, physics](https://www.jobbank.gc.ca/jobsearch/jobposting/50960932) | Perimeter Institute for Theoretical Physics | Waterloo, ON | ~$8k/yr | 2026-12-18 |
-| [Global Study Manager](https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Canada-Ontario-Remote/Global-Study-Manager_R0000048718) | Parexel | ON (remote) | – | 2026-12-16 |
 | [data scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50974185) | Mercor | Toronto, ON | ~$117k/yr | 2026-12-13 |
 | [data scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50973206) | Mercor | Toronto, ON | $120.00 to $180.00 daily | 2026-12-13 |
 | [mathematician](https://www.jobbank.gc.ca/jobsearch/jobposting/50973200) | Mercor | Toronto, ON | ~$136k/yr | 2026-12-13 |
@@ -31,8 +30,6 @@
 | [geomatics officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50977124) | GROUPE CONSEIL UDA INC. | Beloeil, QC | ~$60k/yr | 2026-12-22 |
 | [data scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50976709) | Boutique linen chest (phase ii) inc | Laval, QC | ~$60k/yr | 2026-12-22 |
 | [crop-research scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50973184) | Agrinova | Alma, QC | ~$60k/yr | 2026-12-21 |
-| [geomatics officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50958183) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$60k/yr | 2026-12-18 |
-| [geomatics officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50958172) | GROUPE CONSEIL UDA INC. | Beloeil, QC | ~$60k/yr | 2026-12-18 |
 | [data scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50955927) | Cegep de Sept-Îles | Sept-Îles, QC | ~$66k/yr | 2026-12-18 |
 | [biological scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942415) | Charles River Laboratories | Laval, QC | ~$75k/yr | 2026-12-17 |
 | [education research officer](https://www.jobbank.gc.ca/jobsearch/jobposting/50942413) | Université du Québec | Québec, QC (hybrid) | ~$115k/yr | 2026-12-17 |
@@ -51,7 +48,6 @@
 | [Oil Sands Monitoring Watershed Scientist](https://jobpostings.alberta.ca/job/Edmonton-Oil-Sands-Monitoring-Watershed-Scientist/608992717/) | Government of Alberta | Edmonton, AB | ~$88k/yr | 2026-12-15 |
 | [geographic information systems (GIS) technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50885928) | Town of Westlock | Westlock, AB | ~$80k/yr | 2026-12-08 |
 | [business data analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50878273) | INNTECH FUTURE | Beaumont, AB | ~$95k/yr | 2026-12-07 |
-| [business data analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50860597) | Prime Floor Distribution Inc | Edmonton, AB | ~$88k/yr | 2026-12-03 |
 | [data analyst - informatics and systems](https://www.jobbank.gc.ca/jobsearch/jobposting/50593295) | Beima Global Inc. | Calgary, AB | ~$82k/yr | 2026-10-27 |
 
 ## British Columbia
@@ -65,7 +61,6 @@
 | [geographic information systems (GIS) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50904651) | City of Castlegar | Castlegar, BC | ~$98k/yr | 2026-12-11 |
 | [research assistant, university](https://www.jobbank.gc.ca/jobsearch/jobposting/50886523) | University of British Columbia | Vancouver, BC | ~$80k/yr | 2026-12-08 |
 | [clinical research associate](https://www.jobbank.gc.ca/jobsearch/jobposting/50879342) | University of British Columbia | Vancouver, BC | ~$76k/yr | 2026-12-07 |
-| [geographic information systems (GIS) technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50795642) | City of Revelstoke | Revelstoke, BC | ~$73k/yr | 2026-11-24 |
 | [data scientist](https://www.jobbank.gc.ca/jobsearch/jobposting/50723052) | Macropus IT Services | Victoria, BC | ~$104k/yr | 2026-11-13 |
 
 ## New Brunswick

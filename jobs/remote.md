@@ -1,15 +1,14 @@
 # Remote jobs open to people in Canada
 
-8 open postings, updated 2026-12-24. [Back to all fields](../README.md)
+7 open postings, updated 2026-12-25. [Back to all fields](../README.md)
 
 Each posting lists Canada, or a place in Canada, as a location. Some are limited to certain provinces, so check the posting before you apply.
 
-## US employers hiring in Canada (5)
+## US employers hiring in Canada (4)
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
 | [Senior Regulatory Affairs Associate/Consultant - Canadian Regulatory Strategy](https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Canada-Ontario-Remote/Senior-Regulatory-Affairs-Associate-Consultant---Canadian-Regulatory-Strategy_R0000043953-1) | Parexel | ON (remote) | – | 2026-12-18 |
-| [Global Study Manager](https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Canada-Ontario-Remote/Global-Study-Manager_R0000048718) | Parexel | ON (remote) | – | 2026-12-16 |
 | [PCB Design Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8470546) | Planet Labs | Remote, Canada | – | 2026-12-09 |
 | [Manager, Professional Services - Lab Automation / Luma](https://www.dotmatics.com/jobs/apply?gh_jid=4753584005) | Dotmatics | Remote, Canada | – | 2026-11-25 |
 | [Scientific Support Engineer / ELN/Luma](https://www.dotmatics.com/jobs/apply?gh_jid=4753150005) | Dotmatics | Remote, Canada | – | 2026-11-18 |

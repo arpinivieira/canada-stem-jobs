@@ -1,13 +1,14 @@
 # Environmental & earth sciences jobs in Canada
 
-84 open postings, updated 2026-12-24. Grouped by province, newest first. [Back to all fields](../README.md)
+79 open postings, updated 2026-12-25. Grouped by province, newest first. [Back to all fields](../README.md)
 
-[Quebec (18)](#quebec) · [Ontario (16)](#ontario) · [British Columbia (13)](#british-columbia) · [Alberta (12)](#alberta) · [New Brunswick (12)](#new-brunswick) · [Nova Scotia (4)](#nova-scotia) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (2)](#various-locations) · [Saskatchewan (1)](#saskatchewan)
+[Quebec (17)](#quebec) · [Ontario (15)](#ontario) · [British Columbia (13)](#british-columbia) · [Alberta (12)](#alberta) · [New Brunswick (9)](#new-brunswick) · [Nova Scotia (4)](#nova-scotia) · [Manitoba (3)](#manitoba) · [Newfoundland and Labrador (3)](#newfoundland-and-labrador) · [Various locations (2)](#various-locations) · [Saskatchewan (1)](#saskatchewan)
 
 ## Quebec
 
 | Job | Employer | Location | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [geological mapping technician](https://www.jobbank.gc.ca/jobsearch/jobposting/50987424) | Services Technominex Inc. | Rouyn-Noranda, QC | ~$55k/yr | 2026-12-24 |
 | [geological technologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50977744) | Wesdome Gold Mines Ltd. | Val-d'Or, QC | ~$61k/yr | 2026-12-22 |
 | [environmental services manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50977156) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$88k/yr | 2026-12-22 |
 | [soil science technician - mining](https://www.jobbank.gc.ca/jobsearch/jobposting/50977147) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$68k/yr | 2026-12-22 |
@@ -17,10 +18,8 @@
 | [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50976746) | Laurentia Exploration | Jonquière, QC (on the road) | ~$83k/yr | 2026-12-22 |
 | [environmental project manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50973009) | Agrinova | Alma, QC | ~$57k/yr | 2026-12-21 |
 | [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50965635) | Groupe conseil UDA | Saint-Charles-sur-Richelieu, QC | ~$75k/yr | 2026-12-20 |
-| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958185) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$58k/yr | 2026-12-18 |
 | [environmental services manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50958161) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$88k/yr | 2026-12-18 |
 | [soil science technician - mining](https://www.jobbank.gc.ca/jobsearch/jobposting/50958107) | GROUPE CONSEIL UDA INC. | Québec, QC | ~$68k/yr | 2026-12-18 |
-| [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958093) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$58k/yr | 2026-12-18 |
 | [agronomist](https://www.jobbank.gc.ca/jobsearch/jobposting/50958074) | GROUPE CONSEIL UDA INC. | Saint-Charles-sur-Richelieu, QC | ~$68k/yr | 2026-12-18 |
 | [environmental biologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50947610) | Ville de Québec | Québec, QC | ~$73k/yr | 2026-12-17 |
 | [environmental safety advisor](https://www.jobbank.gc.ca/jobsearch/jobposting/50921501) | Laforge Environnement | Lévis, QC (on the road) | ~$68k/yr | 2026-12-14 |
@@ -45,7 +44,6 @@
 | [environmental geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50833896) | GEMTEC Consulting Engineers and Scientists Limited | Mississauga, ON | ~$60k/yr | 2026-11-29 |
 | [environmental engineer](https://www.jobbank.gc.ca/jobsearch/jobposting/50833895) | GEMTEC Consulting Engineers and Scientists Limited | Clarington, ON | ~$62k/yr | 2026-11-29 |
 | [ecologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50803228) | MTE Consultants Inc. | Kitchener, ON | ~$64k/yr | 2026-11-25 |
-| [geologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50940973) | Magna Mining Inc. | Greater Sudbury, ON | ~$90k/yr | 2026-11-23 |
 | [forester](https://www.jobbank.gc.ca/jobsearch/jobposting/50786611) | Ontario Public Service | Sioux Lookout, ON | ~$1k/yr | 2026-11-23 |
 
 ## British Columbia
@@ -96,9 +94,6 @@
 | [consulting agrologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50875837) | Department of Agriculture, Aquaculture and Fisheries | Fredericton, NB | ~$50k/yr | 2026-12-07 |
 | [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50833885) | GEMTEC Consulting Engineers and Scientists Limited | Moncton, NB | ~$60k/yr | 2026-11-29 |
 | [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50828604) | GEMTEC Consulting Engineers and Scientists Limited | Saint John, NB | ~$60k/yr | 2026-11-28 |
-| [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50792209) | GEMTEC Consulting Engineers and Scientists Limited | Moncton, NB | ~$50k/yr | 2026-11-24 |
-| [hydrogeologist](https://www.jobbank.gc.ca/jobsearch/jobposting/50792140) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$60k/yr | 2026-11-24 |
-| [environmental science manager](https://www.jobbank.gc.ca/jobsearch/jobposting/50792139) | GEMTEC Consulting Engineers and Scientists Limited | Fredericton, NB | ~$50k/yr | 2026-11-24 |
 
 ## Nova Scotia
 
